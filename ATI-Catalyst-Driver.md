@@ -1,0 +1,1 @@
+I will post some notes how to implement the ATI Catalyst driver into TS 5.1
