@@ -1,0 +1,1 @@
+some short notes about adding a new package from a crux port
