@@ -9,6 +9,7 @@
  - `package ghostscript`
 
 ### Configuration
+***
 
 The boot-time conf files are simply scripts that are fetched and run during boot. To add a printer, just add a line invoking `lpadmin` at the end of one of your conf files:
 
@@ -39,6 +40,6 @@ The boot-time conf files are simply scripts that are fetched and run during boot
 
 - Where is the printer located?
 
-###Notes
+####Notes
 
 - If you include `package terminal` in `build.conf`, you can test the lpadmin command prior to adding it to your config file by running the command in the terminal on the thinstation client.
