@@ -1,5 +1,4 @@
-### Prerequisites
-***
+## Prerequisites
 
 In an effort to speed up booting for systems and networks that don't require it, _thinstation clients do not request conf files during boot_ by default. To enable boot-time configuration of thinstations, you must enable and disable the following packages in your `build.conf`:
 
@@ -12,10 +11,9 @@ In an effort to speed up booting for systems and networks that don't require it,
  * networkmanager
  * udisks-glue
 
-### Configuration
-***
+## Configuration
 
-#### `build.conf`
+### `build.conf`
 
 `param defaultconfig`
 
@@ -33,7 +31,7 @@ In an effort to speed up booting for systems and networks that don't require it,
 
 - This is the url to conf files on your server. It is used when `NET_FILE_METHOD` is set to either `wget`.
 
-#### `thinstation.conf.buildtime`
+### `thinstation.conf.buildtime`
 
 `NET_FILE_ENABLED=[On|Off]`
 
@@ -51,8 +49,8 @@ In an effort to speed up booting for systems and networks that don't require it,
 
 - The default server used to fetch conf files from is the tftp server specified in DHCP. This option allows you to specify an alternate server to fetch the conf files from.
 
-### Request Order
-***
+## Request Order
+
 All client configuration is done in a `thinstation.conf.<something>` file. It is possible to have multiple `thinstation.conf.<something>`s. Each file that is found is downloaded (except for `thinstation.conf.buildtime`, which is built into the image) and then the client looks for the next file in the list. So a client will start with whatever you had defined in `thinstation.conf.buildtime` when you built the image; during boot it will look for `thinstation.conf.network`, then `thinstation.hosts`, and so on down the list in the following order:
 
 **Read during build** (provides defaults for the image)
@@ -69,7 +67,7 @@ All client configuration is done in a `thinstation.conf.<something>` file. It is
 1. `thinstation.conf-<MAC ADDRESS>` (e.g. thinstation.conf-112233445566)
 1. `$STORAGE_PATH/thinstation.profile/thinstation.conf.user` (locally stored configuration. $STORAGE_PATH is a conf file option)
 
-#### Notes
+### Notes
 
 - `thinstation.conf.buildtime` is part of the Thinstation distribution; it only gets read when the boot image is first created. The directives in this file become the defaults for Thinstation clients.
 - Every conf file that is read will overwrite the values defined in previously read conf files.
