@@ -13,6 +13,8 @@
 
 The boot-time conf files are simply scripts that are fetched and run during boot. To add a printer, just add a line invoking `lpadmin` at the end of one of your conf files:
 
+WARNING!!!!! Not the recommended approach. Only variables should be defined in .conf files. Anything else is asking for trouble!
+
     lpadmin -p "<printer_name>" -v socket://<printer_ip> -m <printer_driver> -L "<printer_location>" -E
 
 **\<printer_name\>**
