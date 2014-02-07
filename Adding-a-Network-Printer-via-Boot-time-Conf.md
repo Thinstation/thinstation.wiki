@@ -1,5 +1,10 @@
 ### Prerequisites
 ***
+##These directions are incorrect and will be updated soon
+
+The boot-time conf files are run multiple times during boot. The method described here is therefore discouraged. Instead, it is better to create a simple package to run the lpadmin command.
+***
+
 
 - [Custom Boot-time Configs](https://github.com/Thinstation/thinstation/wiki/Custom-Boot-time-Configs) must be enabled and working for this method to work.
 - required `build.conf` packages
