@@ -1,12 +1,6 @@
 ### Prerequisites
 ***
-##These directions are incorrect and will be updated soon
 
-The boot-time conf files are run multiple times during boot. The method described here is therefore discouraged. Instead, it is better to create a simple package to run the lpadmin command.
-***
-
-
-- [Custom Boot-time Configs](https://github.com/Thinstation/thinstation/wiki/Custom-Boot-time-Configs) must be enabled and working for this method to work.
 - required `build.conf` packages
  - `package lprng`
  - `package hpijs`
@@ -16,11 +10,11 @@ The boot-time conf files are run multiple times during boot. The method describe
 ### Configuration
 ***
 
-The boot-time conf files are simply scripts that are fetched and run during boot. To add a printer, just add a line invoking `lpadmin` at the end of one of your conf files:
+1. Create a [custom package](https://github.com/Thinstation/thinstation/wiki/Creating-a-Custom-Package). The only files needed are `etc/init.d/your_start_up_script` and the corresponding `rc5.d` symlink.
+1. Change the name of `your_start_up_script` to something appropriate (`printers`?).
+1. Add the following line to the `init)` case:
 
-WARNING!!!!! Not the recommended approach. Only variables should be defined in .conf files. Anything else is asking for trouble!
-
-    lpadmin -p "<printer_name>" -v socket://<printer_ip> -m <printer_driver> -L "<printer_location>" -E
+        lpadmin -p "<printer_name>" -v socket://<printer_ip> -m <printer_driver> -L "<printer_location>" -E
 
 **\<printer_name\>**
 
