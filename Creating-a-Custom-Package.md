@@ -16,7 +16,7 @@ You have the opportunity to initialize your package during the [Thinstation clie
 
 ##### `etc/init.d/your_start_up_script` sections
 
-**init**
+**init)**
 
 - Run during boot. You'll need to create a symlink to the init.d script in order to make it work.
 
@@ -26,23 +26,23 @@ You have the opportunity to initialize your package during the [Thinstation clie
 
 - Any variable you use here may be defined in one of your thinstation.conf.\<something\> files.
 
-**console**
+**console)**
 
 - contributions welcome!
 
-**window**
+**window)**
 
 - contributions welcome!
 
-**fullscreen**
+**fullscreen)**
 
 - contributions welcome!
 
-**help**
+**help)**
 
 - contributions welcome!
 
-__*__
+__*)__
 
 - contributions welcome!
 
