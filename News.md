@@ -178,3 +178,136 @@ have a sourceforge login and ask to be given edit permissions......)
 
 We have lost a bit of the news as well.....
 ![](Example.jpg "fig:Example.jpg")
+
+### 13-Oct-2007
+
+**Marcos Amorim** has produced an [snmp client
+package](http://downloads.sourceforge.net/thinstation/snmp_TS2.x.tar.gz)
+for Thinstation. It's available from the sourceforge download site under
+Thinstation packages contrib for Thinstation 2.2 (but also works for
+2.2.1).
+
+### 3-Oct-2007
+
+A note from **Technical gs** to the developers list that we thought we'd
+like to share with you... DEAR DEVELOPERS AND ALL THE CONTRIBUTORY TO
+THIN STATION...... ITS ABOUT TWO YEARS SINCE OUR SCHOOL NETWORK IS
+RUNNING ON THIN CLIENT TECHNOLOGY BY THINSTATION CONSISTING OF ABOUT 150
+TERMINALS. ITS LINUX PLATFORM - UBUNTU LINUX SERVER ON SERVER SIDE -
+WORKING ALL 24 HOURS \* 365 DAYS. ON BEHALF OF ALL STUDENTS, TEACHERS I
+CONGRATULATE EVERYONE FOR THEIR SUCCESSFUL EFFORTS WITHOUT WHICH OUR
+SCHOOL COULD NOT HAVE GIVEN THE VITAL IT EDUCATION ( ITS FREE OF CHARGE
+) TO ALL THE STUDENTS. AS A IMPLEMENTOR OF THINSTATION, I ALSO HAVE NOT
+CHARGED ANYTHING. LONG LIVE THINSTATION.
+
+### 23-Sep-2007
+
+Firefox 2.0.0.6 is now available for Thinstation as a contributed
+package for the 2.2 series. Just look in thinstation package contribs \>
+thinstation packages 2.2 on the sourceforge download site.
+
+### 5-Sep-2007
+
+Sick and tired of the original OS in **IGEL Winestra 416** thin clients?
+Well, here is [how to change it to
+Thinstation](http://lkenhagen.de/projekt_igel) (In German).
+
+Oh, you want to run Thinstation on your **Netvista**. [No
+problem](http://www.eazytek.com/netvista/thinstation.php) (In English).
+
+### 23-Aug-2007
+
+The Swedish IDG magazine
+[Techworld](http://techworld.idg.se/2.2524/1.111171) recently had a
+review of Thinstation (in Swedish). They were fairly happy about
+Thinstation and thought TS-O-Matic was "almost painfully simple", if my
+Swedish understanding is correct ;-) Final rating: PRO: "Easy
+installation, great flexibility". CON: "Nothing in particular".
+
+### 18-Aug-2007
+
+The poll "Which SESSION\_0 type is most important for you? " is closed.
+See the [results](http://thinstation.net/poll/poll-august2007.xhtml).
+
+### 3-Jun-2007
+
+The TS-O-Matics now speak French and Portuguese too.
+
+### 15-Apr-2007
+
+Thinstation has gotten an IRC channel. Come visit us at
+***\#thinstation*** on **irc.freenode.net**. Please character encode
+into iso-8859-15. As this is a new service, don't expect a lot of trafic
+- before you create it yourself! :-)
+
+### 7-Feb-2007
+
+The highly regarded German computer magazine **C't** has a very
+comprehensive presentation of Thinstation in its third issue 2007, page
+202. It's four full, ad-free pages in color, and a very careful
+walk-through on setting up Thinstation.
+
+### 6-Dec-2006
+
+More contribs! This time **Patrick Rock** has contributed the **elinks**
+text web browser for both Thinstation 2.1.3 and Thinstation 2.2. Get it
+from the download page.
+
+### 2-Dec-2006
+
+A little something to make time until Christmas pass... **Mike** has
+contributed **conky**, a system and performance monitor for Thinstation
+2.2. Not very useful, but nice to look at. A picture says more than a
+1000 words, so look for yourself:
+[image](http://thinstation.sf.net/images/conky.jpg)
+
+### 4-Nov-2006
+
+**Ludo Kleinholte** has written a new document on [Building Thinstation
+under coLinux on your Windows
+box](http://thinstation.sourceforge.net/Thinstation_and_CoLinux.pdf).
+
+### 3-Nov-2006
+
+The prebuilts of Thinstation ver. 2.2 are here. A LiveCD and and a
+netboot prebuilt is ready for your download pleasure (see the download
+section). Thanks to Paolo for the effort!
+
+### 19-Oct-2006
+
+New TS-O-Matic mirror: **Gerrie Brokke**, The Netherlands, has opened a
+new TS-O-Matic mirror for the pleasure for all of you. Go visit it at
+[<http://tsom.retail-ict.nl/>](http://tsom.retail-ict.nl/). We could
+still use a mirror in Asia and in North America...
+
+### 17-Oct-2006
+
+Our sponsor 2X has good news again:
+
+Up until now, investing in an application publishing solution such as
+Citrix was too costly for most companies. The release of 2X
+ApplicationServer v.4 is set to change this by providing a Citrix
+alternative at a fraction of the price.
+
+2X ApplicationServer v.4, allows seamless publishing of Windows
+applications on remote desktops, significantly reducing administration
+overheads and security risks. The new version adds integrated load
+balancing, Linux & Mac client support, support for server farms, SSL
+tunneling and more.// Read more about ApplicationServer on [2X's home
+page](http://www.2x.com/applicationserver/). Naturally Thinstation 2.2
+has a 2X client as we support any major application!
+
+### 16-Oct-2006
+
+*YAHOOO! Hold your horses. Thinstation 2.2 is here!*
+
+Finally, Thinstation 2.2 was released today. It took a while since ver.
+2.1.3 as Miles decided (actually his wife did ;-) to get a baby in the
+middle of the process! Now the second baby is here: Linux kernel
+2.6.16.5 (the kernel of the real, first baby is custom), X.org 6.9.0,
+Firefox 1.5, ICA client ver. 9, rdesktop client ver. 1.5, unionFS,
+NoMachine NX client, Cendio Thinlinc client, 2X ApplicationServer
+client, USB support, client side sound, printing, storage... the lot!
+Grap it on the download page. Expect the TS-O-Matics to catch up during
+the week. [Original
+announcement](http://sourceforge.net/mailarchive/forum.php?thread_id=30757497&forum_id=43674).
