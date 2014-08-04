@@ -27,7 +27,7 @@ Disk File: Default
 1. Power on Virtual machine.
 2. Select "Installer for DevStation" menu option.  
     Syslinux will load a little over 100mb into memory.
-3. Read all notes shown during startup. Select OK.
+3. Read all notes shown after startup. Select OK.
 4. Select Disk to use for installation. Select OK.
 5. Select native resolution of the display. Select OK.
 6. Select your time zone. Select OK.
