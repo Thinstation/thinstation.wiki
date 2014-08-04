@@ -114,28 +114,6 @@ may download both precompiled images (for use in MS Windows-only
 environments), a fully configurable Linux version and the entire source
 for all Open Source parts.
 
-How to install Thinstation
---------------------------
-
-Thinstation offers [prebuilt](http://www.thinstation.org/LiveCD/) images
-or a fully configurable setup over the web (via the
-[TS-O-Matics](TSoM "wikilink")) for use in a MS Windows-only
-environment, or a build environment on [your own Linux
-box](build "wikilink") (any current distribution will do).
-
-If you build on your own Linux box, you will need to be an administrator
-or have similar knowledge (or plenty of time!).
-
-The prebuilt MS Windows solution allow you to connect Thinstation
-clients to one or more MS Windows server (NT4TSE, win2k, win2k3, win2k8)
-without the need of any UNIX/Linux knowledge, but still get all the
-client-server benefits.
-
-What to do next depends on how you want to boot Thinstation:\
-(NOTE: thinstation.conf is a generic term - the is no file just named
-thinstation.conf. See the details in the section Configuring
-Thinstation).
-
 ### boot without a network:
 
 If you want to boot a workstation running **Thinstation** without a
