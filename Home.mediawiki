@@ -15,6 +15,7 @@ Whilst '''Thinstation''' is based on Linux, users may actually never see Linux a
 The latest stable release is [http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/ version 5.2] Please be aware that not all docs have been updated yet but all basic concepts apply.
 
 To learn more about '''Thinstation''', please
+* see [[Getting Started with Thinstation]],
 * read the [[FAQ]],
 * look at the [[Q&A|FAQ + (Common Questions & Answers)]],
 * explore the [[thinstation:Community_Portal|Community Portal]], and
