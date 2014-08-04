@@ -12,7 +12,7 @@ Whilst '''Thinstation''' is based on Linux, users may actually never see Linux a
 
 '''Thinstation''' can be booted from network (e.g. diskless) using Etherboot/PXE or from a local floppy/CD/HD/flash-disk, and prebuilt images and a Live CD are available. The thin client configuration can be local or centralized to simplify management.
 
-The latest stable release is [http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/ version 5.0] Please be aware that not all docs have been updated yet but all basic concepts apply.
+The latest stable release is [http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/ version 5.2] Please be aware that not all docs have been updated yet but all basic concepts apply.
 
 To learn more about '''Thinstation''', please
 * read the [[FAQ]],
