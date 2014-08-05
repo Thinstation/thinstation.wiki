@@ -50,7 +50,7 @@ This will build a default image that is bootable in a virtual machine. The image
 * Chromium - Web Browser
 * NetworkManager - Networking Stack
 * Gnome Media Packages and Plugins
-* Xorg Drivers for Most Vendors
+* Xorg Drivers for Most Vendors **(Not the kernel modules though!)**
 * FreeRDP - Remote Access Application
 * Open VM Tools - Copy & Paste
 * Terminal - Shell Utility
