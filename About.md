@@ -1,5 +1,3 @@
-![Connectivity](Ani.gif "Connectivity")
-
 **Thinstation** is a basic and small, yet very powerful, Open Source
 "[thin client](http://en.wikipedia.org/wiki/Thin_client)" operating
 system supporting all major connectivity protocols:
