@@ -43,17 +43,15 @@ images and a Live CD are available. The thin client configuration can be
 local or centralized to simplify management.
 
 The latest stable release is [version
-5.0](http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/)
+5.2](http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/)
 Please be aware that not all docs have been updated yet but all basic
 concepts apply.
 
 To learn more about **Thinstation**, please
 
--   read the [Getting Started with Thinstation](Getting Started with Thinstation "wikilink"),
+-   review [Getting Started with Thinstation](Getting Started with Thinstation "wikilink"),
 -   read the [FAQ](FAQ "wikilink"),
 -   look at the [FAQ + (Common Questions & Answers)](Q&A "wikilink"),
--   explore the [Community
-    Portal](thinstation:Community_Portal "wikilink"), and
 -   search through the
     [thinstation-general](http://sourceforge.net/mailarchive/forum.php?forum_name=thinstation-general)
     mailing list archive and even

@@ -34,3 +34,28 @@ Disk File: Default
 7. Select your locale(language, symbols and keyboard layout). Select OK.
 8. Confirm all warnings.  
     The installer will download a bootable OS image and several gigabytes via git.
+9. Read all notes shown after installation. Select OK, to acknoledge each one.
+    Remove the CD when instructed to do so. click OK to reboot.
+
+###First Boot:
+The system should automaticly boot the 'Standard' image upon rebooting within a 15 second timeout. A 'Backup' image is available in the instance that a web update is defective, or a local build of the DevStation image does not behave as expected.
+
+###Building Your First Image:
+Click the following sequence. 
+
+Start -> DevStation -> Build  
+
+This will build a default image that is bootable in a virtual machine. The image will have the following software packages by default.  
+* XFWM4 - Window manager
+* Chromium - Web browser
+* NetworkManager - Networking stack
+* Gnome media packages and plugins
+* Xorg drivers for most vendors **(Not the kernel modules though!)**
+* FreeRDP - Remote access application
+* Open VM Tools - copy & paste
+* Terminal - shell utility
+* Thunar - file manager
+* Samba - smb client
+* CUPS - printing system
+* All available time zones
+* All available locales
