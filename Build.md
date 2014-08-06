@@ -2,7 +2,7 @@
   
 The build.conf file supports a new directive in 5.x to complement module, package, pkg, firmware and param. It's called "machine" and it is supposed to satisfy kernel module, Xorg driver and other hardware dependencies for a particular hardware platform. The machine files are placed in the *machine/* folder. You can add multiple machines to build.conf to accommodate multiple hardware profiles.
 
-Your first challenge is determining which modules (drivers) you need to add to your machine file. Remember TS is a minimalist distro so it takes more interaction from you than a typical fat include-everything-and-the-kitchen-sink type of ditros. Running Linux 3.x and x.org 7.x in 64 MB diskless comes at a price.
+Your first challenge is determining which modules (drivers) you need to add to your machine profile. Remember TS is a minimalist distro, so it takes more interaction from you than a typical fat include-everything-and-the-kitchen-sink type of ditros. Running Linux 3.x and x.org 7.x in 64 MB diskless comes with a little effort, TS makes it easy enough.
 
 It's done like this:
 
