@@ -9,7 +9,7 @@ you post. We will growl, but only when people don't try to help themselves... :-
 
 Questions on installation & setup (including which drivers to use or settings for applications), should be directed to the ['General' mailing list](http://sourceforge.net/mailarchive/forum.php?forum_name=thinstation-general).
 
-Throughout this section, you may be asked to look at various log files. If you are unable to start your desktop (or don't use one), you won't be able to use any gui tools, so you will need to get to a console. Ctrl+Alt+F2
+Throughout this section, you may be asked to look at various log files. If you are unable to start your desktop (or don't use one), you won't be able to use any gui tools, so you will need to [get to a console](Console).
 
 Common Symptoms
 ===============
