@@ -174,7 +174,7 @@ What has been picked up from the various thinstation.con<files> can be found in:
     thinstation.conf.user
 -   **/etc/thinstation.runtime** contains the TS calculated settings
 
-To look at these files you will need to [get to a console](thinstation:Console "wikilink") or use a filemanager.
+To look at these files you will need to [get to a console](Console) or use a filemanager.
 
 `more /var/log/boot.log`
 
