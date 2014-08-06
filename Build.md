@@ -8,7 +8,7 @@ It's done like this:
 
 -   Add *package extensions* to build.conf, as well as any potential Xorg targets that may be used by a platform. 
 -   Build using the command: *./build --allmodules*. This generates a rather big image with everything driverwise.
--   Boot the client with this image and run *hwlister.sh* included in *package extensions*. This will generate one, two or three files. If you are running a tftp server they'll automatically get uploaded. Otherwise they'll be in / on the TS client and you'll have to transfer them manually by a USB stick or network.
+-   Boot the client with this image and run */bin/hwlister.sh*. This will generate one, two or three files. If you are running a tftp server they'll automatically get uploaded. Otherwise they'll be in / on the TS client and you'll have to transfer them manually by a USB stick or network.
     1. *module.list* (always)
     2. *vbe\_modes.list* (probably)
     3. *firmware.list* (maybe).
