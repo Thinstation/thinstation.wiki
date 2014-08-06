@@ -14,7 +14,7 @@ Throughout this section, you may be asked to look at various log files. If you a
 Common Symptoms
 ===============
 
-This is a list of common symptoms that people encounter. It may help you work out what to do, if not you will need to look at [Thinstation doesn't start, so how can I see the debug information?](thinstation:Debugging#Thinstation_doesn't_start,_so_how_can_I_see_the_debug_information? "wikilink").
+This is a list of common symptoms that people encounter. It may help you work out what to do, if not you will need to look at [Thinstation doesn't start, so how can I see the debug information?](Debugging).
 
 DHCP server not found! Network not initialized
 ----------------------------------------------
