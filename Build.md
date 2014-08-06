@@ -20,7 +20,7 @@ It's done like this:
 
 That's it! Now you have a much slimmer image for that exact hardware profile. You can have several machines defined in build.conf to have one boot image that covers several hardware profiles.
 
-Make sure not to include too many fonts in TS. Also Firefox and Java are extremely RAM demanding.
+Make sure not to include too many fonts in your build. Also Firefox and Java are extremely RAM demanding.
 
 A word of advise: Use a sensible thinstation.conf.buildtime. If TS somehow fails to find any other config file, all it has to fall back onto is thinstation.conf.buildtime, so it better make sense. Make it as simple as possible in the beginning, and then fine tune it and make it more complete once it basically works.
 
