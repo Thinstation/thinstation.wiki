@@ -18,11 +18,6 @@ gemalto pc twin usb smart card reader:\
 simple usb smart card reader.\
 <http://tinyurl.com/33qjsyg>
 
-thinstation 2.2.2d:\
-thinstation is a basic and small, yet very powerful, open source thin
-client operating system supporting all major connectivity protocols.\
-<http://www.thinstation.net/>
-
 you will need:\
 \* a microsoft terminal server
 
@@ -53,24 +48,10 @@ card logon to active directory, as well as installing certificates
 
 #### step 2:
 
-once you have a working smart card setup, download and setup
-thinstation. it is a good idea to familiarize yourself with the
-thinstation documentation to assist in later steps. use the latest
-version, 2.2.2d. there are a few ways to download thinstation: you can
-use pre-built images, you can use the "ts-o-matic" to generate custom
-images, or you can download and build your own images from the
-thinstation source code. for now, i would recommend using the ts-o-matic
-to first get a working thinstation setup; later on you will have to
-build the images from source. there are also multiple ways you can boot
-into thinstation, this guide should work for all of them. for reference,
-i use the pxe boot method, as no media is required to boot a machine
-into thinstation. verify that you can boot into thinstation and connect
-to a terminal server using rdesktop.
+once you have a working smart card setup, download and setup thinstation. it is a good idea to familiarize yourself with the thinstation documentation to assist in later steps. use the latest version. 
 
-the following links should help:\
-thinstation: <http://www.thinstation.net/>\
-ts-o-matic: <http://www.thinstation.org/TSoM/>\
-thinstation documentation: <http://tinyurl.com/387gup7>\
+There are also multiple ways you can boot into thinstation, this guide should work for all of them. for reference,
+I use the pxe boot method, as no media is required to boot a machine into thinstation. Verify that you can boot a client machine into thinstation and connect to a terminal server using rdesktop.
 
 #### step 3:
 
@@ -87,15 +68,7 @@ patch the pcscd package, configure the ccid package to work with the
 gemalto pc twin usb smart card reader, and then compile the boot images.
 
 **3a:**\
-set up a linux machine with a current build environment. i used ubuntu
-9.10. you should be able to get most of the build tools with the
-build-essential package.
-
-**3b:**\
-download and unzip the thinstation 2.2.2d source:
-
-`wget `[`http://downloads.sourceforge.net/project/thinstation/thinstation/thinstation-2.2/Thinstation-2.2.2d.tar.gz`](http://downloads.sourceforge.net/project/thinstation/thinstation/thinstation-2.2/Thinstation-2.2.2d.tar.gz)\
-`tar xfz Thinstation-2.2.2d.tar.gz`
+Set up a linux machine with a current build environment. DevStation is excellent for this, but you can use any distro you want.
 
 **3c:**\
 download patched version of pcscd and update thinstation source:
