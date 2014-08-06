@@ -44,12 +44,12 @@ it should show the module name of the driver loaded. Include just that one in yo
 If none of this helps, then you may need to
 
 -   [Include the debug
-    package](thinstation:Debugging#Include_the_debug_package "wikilink")
+    package](Debugging)
     and then investigate the issue
 -   [Stop Thinstation from halting too
-    early](thinstation:Debugging#Stop_Thinstation_from_halting_too_early "wikilink")
+    early](Debugging)
 -   Setup you **Thinstation** for [non-network
-    operation](FAQ#boot_without_a_network: "wikilink")
+    operation](FAQ)
 
 or any combination of the above :-)
 
@@ -75,7 +75,7 @@ I select my application, the screen blinks and I return to the menu
 
 You have been trying to start an application that uses the X Window system and this has been unable to start.
 
-[Get to a console](thinstation:Console "wikilink") and look at the var/log/boot.log file.
+[Get to a console](Console) and look at the var/log/boot.log file.
 
 Thinstation doesn't start, so how can I see the debug information?
 ==================================================================
