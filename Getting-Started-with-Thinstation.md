@@ -8,7 +8,7 @@ Allthough it is possible to install the DevStation image onto real hardware. Mos
 ### Specs:
 Type: Custom  
 Compatibility: Default  
-Installer disc: Installer disc dowloaded from sourceforge.net ex. TS-5.2.3-Installer-0804.iso  
+Installer disc: Installer disc dowloaded from sourceforge.net ex. TS-5.2.4-Installer-0812.iso  
 Guest OS: Linux  
 Verstion: Other Linux 2.6.x kernel 64-bit  
 Name: DevStation  
