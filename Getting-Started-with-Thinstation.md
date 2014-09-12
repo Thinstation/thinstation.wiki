@@ -13,7 +13,7 @@ Guest OS: Linux
 Verstion: Other Linux 2.6.x kernel 64-bit  
 Name: DevStation  
 Location: Default  
-Processors: 1  
+Processors: 1 (Enable PAE)  
 Cores: 2  
 Memory: 2gb  
 Network Connection: Bridged  
