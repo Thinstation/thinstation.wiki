@@ -77,6 +77,30 @@ You have been trying to start an application that uses the X Window system and t
 
 [Get to a console](Console) and look at the var/log/boot.log file.
 
+USB drives not auto mounting
+-------------------------------------------------------------------
+
+The first thing to check is your build.conf, make sure these two lines are uncommented
+
+`module autofs4`
+
+`package automount`
+
+Boot this newly created image and run the `df` command, you should see something like:
+
+`/dev/sda1      32523532  33467722 3322   1% /mnt/mnt/usbdevice/<label of your usb device>`
+
+If you still do not see your USB devices showing up, remove the USB and reinsert it, and run the command `dmesg | tail -20` look for any error messages, you may be missing the necessary driver.
+
+If you need USB to work with xfreerdp, add the following to your thinstation.conf.buildtime:
+
+`SESSION_X_FREERDP_OPTIONS="<existing options> /drive:USB,\/mnt\/mnt\/usbdevice"`
+
+This will pass through any USB devices that show up in /mnt/mnt/usbdevice/ dynamically, and will show up as a System Folder:
+
+![USB through xfreerdp](http://i.imgur.com/olJtxkN.png)
+
+
 Thinstation doesn't start, so how can I see the debug information?
 ==================================================================
 
