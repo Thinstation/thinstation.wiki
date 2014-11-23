@@ -41,7 +41,7 @@ images and a Live CD are available. The thin client configuration can be
 local or centralized to simplify management.
 
 The latest stable release is [version
-5.2](http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/)
+5.3](http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/)
 Please be aware that not all docs have been updated yet but all basic
 concepts apply.
 
