@@ -53,6 +53,11 @@ If none of this helps, then you may need to
 
 or any combination of the above :-)
 
+DevStation installer crashes with cpucheck
+------------------------------------------
+Change processor type to [qemu64] for the guest.
+
+
 A blank screen with an X on it
 ------------------------------
 
