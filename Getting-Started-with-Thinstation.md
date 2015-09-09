@@ -1,3 +1,7 @@
+First of all you have to set up a Thinstation build environment for boot images. You can choose between either
+* a pre-configured, dedicated Linux installation called “DevStation” and
+* a standard Linux installation of your choice that meets a few requirements (e.g. git).
+
 # Install the DevStation Image
 Use of the DevStation image is not required to use the thinstation build system. It's a nice place to start, as it helps establish the work flow for building embedded linux images.
 
