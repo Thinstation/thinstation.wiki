@@ -1,1 +1,1 @@
-Welcome to the thinstation wiki!
+Welcome to the thinstation wiki!Start reading [[here|About]].
