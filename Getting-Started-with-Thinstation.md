@@ -14,12 +14,17 @@ Start up a shell window and run:
 This will clone the current stable Thinstation branch into a newly created directory `thinstation`.
 
 ## Building a boot image
-Let’s move on with building your first Thinstation boot image. Run:
+Enter the [chroot](https://en.wikipedia.org/wiki/Chroot) building environment:
 ```
 cd thinstation
 ./setup-chroot
 ```
-This will take some time. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/5.4-Stable/README.md). Leave the pager application by pressing `q`.
+This will take some time. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/5.4-Stable/README.md). Leave the pager application by pressing `q`. 
 
+Let’s move on with building your first Thinstation boot image:
+```
+cd build
+./build
+```
 
 *More to follow soon…*
