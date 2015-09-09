@@ -7,7 +7,7 @@ NX, *[2X](http://2x.com)* ThinClient,
 RDesktop), *[VMWare](http://vmware.com/products/view/)* View [Open
 client](http://code.google.com/p/vmware-view-open-client/),
 *[Cendio](http://cendio.com)* ThinLinc,
-[<http://en.wikipedia.org/wiki/Tarantella,_Inc>. Tarantella],
+[Tarantella](http://en.wikipedia.org/wiki/Tarantella,_Inc),
 [X](http://xorg.freedesktop.org/wiki/),
 [telnet](http://en.wikipedia.org/wiki/Telnet),
 [tn5250](http://en.wikipedia.org/wiki/Tn5250),
