@@ -35,8 +35,8 @@ be a perfectly useful workstation. And you don't need a hard disk - you
 can boot off the network and even have a silent workstation. Workstation
 devices (floppy/HD/CD/USB) and printers (LPT/USB) are supported.
 
-**Thinstation** can be booted from network (e.g. diskless) using
-Etherboot/PXE or from a local floppy/CD/HD/flash-disk, and prebuilt
+**Thinstation** can be booted from network using
+PXE or from a local floppy/CD/HD/flash-disk, and prebuilt
 images and a Live CD are available. The thin client configuration can be
 local or centralized to simplify management.
 
