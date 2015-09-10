@@ -439,4 +439,4 @@ So how do we find out what has happened and really discover the problem
 
 Due to the number of different software packages involved in
 Thinstation, this is a topic that requires it's own
-[Section](thinstation:debugging "wikilink").
+[[Section|Debugging]].
