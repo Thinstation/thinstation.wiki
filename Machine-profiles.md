@@ -4,7 +4,7 @@ Running Linux 3.x and X.org 7.x in 64 MB diskless is not trivial. Thinstation is
 ## What is a machine profile and how do I use it?
 Technically spoken, a machine profile is a subdirectory of `thinstation/build/machine` containing files like `module.list` or `vbe_modes.list`.
 
-The `build.conf` file directive `machine` complements `module`, `package`, `pkg`, `firmware` and `param` directives:
+The `build.conf` file directive `machine` complements `module`, `package`, `pkg`, `firmware` and `param` directives. For example:
 ```
 machine myPC
 ```
