@@ -36,7 +36,7 @@ You could now go and boot either of these images. They probably will be of no re
 ## What’s next?
 After having seen how to build Thinstation boot images, it is time for you to adapt the configuration to your needs. This involves
 * analysing the **target hardware** (where your boot image is intended to be run on),
-* choosing the **applications** (or protocols) to be used and
+* choosing the **applications** (or protocols) to be used by the end user and 
 * for each application defining the **parameters** (details), i.e. how it should operate.
 
 *More to follow soon…*
