@@ -18,28 +18,25 @@ Name: DevStation
 Location: Default  
 Processors: 1 (Enable PAE)  
 Cores: 2  
-Memory: 2gb  
+Memory: 2 GiB
 Network Connection: Bridged  
 SCSI Controller: Default  
 Disk: Default  
 Disk Type: Default  
-Maximum disk size: 20gb for a shallow single branch checkout. 40+ for deep history and branch comparison.  
+Maximum disk size: 20 GB for a shallow single branch checkout. \> 40 GB for deep history and branch comparison.  
 Store virtual disk as a single file!  
 Disk File: Default  
 
 ### Installation steps
 1. Power on Virtual machine.
-2. Select "Installer for DevStation" menu option.  
-    Syslinux will load a little over 100mb into memory.
+2. Select "Installer for DevStation" menu option. Syslinux will load a little over 100 MB into memory.
 3. Read all notes shown after startup. Select OK.
 4. Select Disk to use for installation. Select OK.
 5. Select native resolution of the display. Select OK.
 6. Select your time zone. Select OK.
 7. Select your locale(language, symbols and keyboard layout). Select OK.
-8. Confirm all warnings.  
-    The installer will download a bootable OS image and several gigabytes via git.
-9. Read all notes shown after installation. Select OK, to acknoledge each one.
-    Remove the CD when instructed to do so. click OK to reboot.
+8. Confirm all warnings. The installer will download a bootable OS image and several GB via Git.
+9. Read all notes shown after installation. Select OK, to acknoledge each one. Remove the CD when instructed to do so. click OK to reboot.
 
 ## Booting
 The system should automaticly boot the 'Standard' image upon rebooting within a 15 second timeout. A 'Backup' image is available in the instance that a web update is defective, or a local build of the DevStation image does not behave as expected.
