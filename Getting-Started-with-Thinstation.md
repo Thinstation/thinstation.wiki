@@ -31,15 +31,24 @@ This will again take some time (up to a few minutes, depending on your system). 
 * a set of files suitable for booting with [SYSLINUX](http://www.syslinux.org/wiki/index.php/SYSLINUX) and
 * a set of files suitable for booting with [PXELINUX](http://www.syslinux.org/wiki/index.php/PXELINUX).
 
-You could now go and boot either of these images. They probably will be of no real use to you, because the standard configuration will not suite your needs.
+You could now go and [[boot|Getting Started with Thinstation#Deployment]] either of these images. They probably will be of no real use to you, because the standard configuration will not suite your needs.
 
 ## What’s next?
-After having seen how to build Thinstation boot images, it is time for you to adapt the configuration to your needs. This involves
+After having seen how to build Thinstation boot images, it is time for you to adapt the configuration to your requirements. This involves
 * analysing the **target hardware** (where your boot image is intended to be run on),
-* choosing the **[[applications|Applications]]** (or protocols) to be used by the end user and 
-* for each application defining the **parameters** (details), i.e. how it should operate.
+* choosing the **[[applications|Applications]]** (or protocols) to be used by the end user and
+* for each application defining the **parameters** (details on how it should operate).
 
+### Deployment
+Which medium will a thin client use to load the Thinstation boot image?
+
+Option | network | internal storage devices | removable media |
+:-------|:---------|:--------------------------|:-----------------|
+**Initial setup effort** | (very) high | medium | low |
+**effort of boot image update** | low | high | medium |
+**massive parallel booting** | network bottleneck | no problem | no problem |
+
+### Machine profiles
 Thinstation uses so called **machine profiles** to represent hardware configurations. There are a couple of [predefined machine profiles](https://github.com/Thinstation/thinstation/tree/5.4-Stable/ts/build/machine), but you probably have to [[create your own|Machine profiles]].
-
 
 *More to follow soon…*
