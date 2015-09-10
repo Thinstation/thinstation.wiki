@@ -26,5 +26,9 @@ Let’s move on with building your first Thinstation boot image:
 cd build
 ./build
 ```
+This will create three flavours of boot images in the subdirectory `boot-images`:
+* a single [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso`,
+* a set of files suitable for booting with [SYSLINUX](http://www.syslinux.org/wiki/index.php/SYSLINUX) and
+* a set of files suitable for booting with [PXELINUX](http://www.syslinux.org/wiki/index.php/PXELINUX).
 
 *More to follow soon…*
