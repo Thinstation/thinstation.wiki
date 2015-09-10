@@ -39,4 +39,7 @@ After having seen how to build Thinstation boot images, it is time for you to ad
 * choosing the **applications** (or protocols) to be used by the end user and 
 * for each application defining the **parameters** (details), i.e. how it should operate.
 
+Thinstation uses so called **machine profiles** to represent hardware configurations. There are a couple of [predefined machine profiles](https://github.com/Thinstation/thinstation/tree/5.4-Stable/ts/build/machine), but you probably have to create your own.
+
+
 *More to follow soon…*
