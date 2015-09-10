@@ -19,14 +19,14 @@ Enter the [chroot](https://en.wikipedia.org/wiki/Chroot) building environment:
 cd thinstation
 ./setup-chroot
 ```
-This will take some time. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/5.4-Stable/README.md). Leave the pager application by pressing `q`. 
+This will take a few seconds. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/5.4-Stable/README.md). Leave the pager application by pressing `q`. 
 
 Let’s move on with building your first Thinstation boot image:
 ```
 cd build
 ./build
 ```
-This will create three flavours of boot images in the subdirectory `boot-images`:
+This will again take some time (up to a few minutes, depending on your system). In the subdirectory `boot-images` three flavours of boot images get created:
 * a single [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso`,
 * a set of files suitable for booting with [SYSLINUX](http://www.syslinux.org/wiki/index.php/SYSLINUX) and
 * a set of files suitable for booting with [PXELINUX](http://www.syslinux.org/wiki/index.php/PXELINUX).
