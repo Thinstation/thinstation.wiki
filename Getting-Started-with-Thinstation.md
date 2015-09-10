@@ -31,4 +31,12 @@ This will again take some time (up to a few minutes, depending on your system). 
 * a set of files suitable for booting with [SYSLINUX](http://www.syslinux.org/wiki/index.php/SYSLINUX) and
 * a set of files suitable for booting with [PXELINUX](http://www.syslinux.org/wiki/index.php/PXELINUX).
 
+You could now go and boot either of these images. They probably will be of no real use to you, because the standard configuration will not suite your needs.
+
+## What’s next?
+After having seen how to build Thinstation boot images, it is time for you to adapt the configuration to your needs. This involves
+* analysing the **target hardware** (where your boot image is intended to be run on),
+* choosing the **applications** (or protocols) to be used and
+* for each application defining the **parameters** (details), i.e. how it should operate.
+
 *More to follow soon…*
