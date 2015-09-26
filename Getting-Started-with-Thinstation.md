@@ -35,6 +35,7 @@ You could now go and [[boot|Getting Started with Thinstation#Deployment]] either
 
 ## What’s next?
 After having seen how to build Thinstation boot images, it is time for you to adapt the configuration to your requirements. This involves
+* deciding how to **deploy** Thinstation (how to boot up your thin clients),
 * analysing the **target hardware** (where your boot image is intended to be run on),
 * choosing the **[[applications|Applications]]** (or protocols) to be used by the end user and
 * for each application defining the **parameters** (details on how it should operate).
@@ -42,7 +43,7 @@ After having seen how to build Thinstation boot images, it is time for you to ad
 ### Deployment
 Which medium will a thin client use to load the Thinstation boot image?
 
-Option | network | internal storage devices | removable media |
+Medium: | network | internal storage devices | removable media |
 :-------|:---------|:--------------------------|:-----------------|
 **Initial setup effort** | (very) high | medium | low |
 **effort of boot image update** | low | high | medium |
