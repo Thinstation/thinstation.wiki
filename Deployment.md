@@ -3,7 +3,7 @@ You have to decide which medium and appropriate boot loader a thin client will u
 
 1. [[CD/DVD|Deployment#Booting from CD]] with [ISOLINUX][]
 2. [[Removable media or internal storage devices|Deployment#Booting with SYSLINUX]] with [SYSLINUX][]
-3. [[Network|Booting from network via PXE]] with [PXELINUX][]
+3. [[Network|Deployment#Booting from network via PXE]] with [PXELINUX][]
 
 [ISOLINUX]: http://www.syslinux.org/wiki/index.php/ISOLINUX
 [SYSLINUX]: http://www.syslinux.org/wiki/index.php/SYSLINUX
