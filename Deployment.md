@@ -23,15 +23,28 @@ Please note that the way of deploying Thinstation is independant of its configur
 A very easy way to boot Thinstation is from CD or DVD.
 
 ### Pros and Cons
-**Pro:** almost no setup required (only BIOS/UEFI); reliable boot process
+**Pro:** little setup required (only BIOS/UEFI); reliable boot process
 
 **Con:** tedious process of (erasing and) writing an optical medium; does not scale (work well) for lots of thin clients (lots of CDs have to be written)
 
 ### How to
-Set `param bootimages "iso"` in `build.conf` and rebuild Thinstation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application.
+Set `param bootimages "iso"` in `build.conf` and rebuild Thinstation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application. Now put this CD/DVD into the thin client optical drive and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
+
 
 ## Booting with SYSLINUX
-*To be written*
+If you plan to boot from either removable media or internal storage devices you will probably be using the same bootloader: [SYSLINUX][]. Although there are other bootloaders available (e.g. [GRUB](http://www.gnu.org/software/grub/)) it is best to start with SYSLINUX because of its simplicity.
+
+### Pros and Cons
+**Pro:** little setup required (only BIOS/UEFI); reliable boot process; scales (works) well for lots of thin clients if you have a stable boot image in place
+
+**Con:** tediuous process of writing the boot image to the drive (USB stick, Compact Flash card, SD card, hard disk)
+
+### How to
+1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation. 
+2. In the meantime get and prepare your drive. Create a [FAT16 or FAT32](https://en.wikipedia.org/wiki/File_Allocation_Table) type parition and format it accordingly. Don't forget to set the boot flag. Finally mount the newly created partition (e.g. `/dev/sdb1`).
+3. Then fetch the files from the subdirectory `build/boot-images/syslinux/boot` of you build environment, copy them onto your mounted partition and unmount it.
+4. For a Linux machine now run: `syslinux --install /dev/sdb1` where `/dev/sdb1` is the device name of your target partition (see above, change if necessary).
+5. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
 ## Booting from network via PXE
 Although there are other ways of booting Thinstation from network the easiest and most common methode is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). 
