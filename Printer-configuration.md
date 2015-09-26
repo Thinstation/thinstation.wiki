@@ -1,3 +1,5 @@
+This page describes how to add a network printer.
+
 ### Prerequisites
 ***
 
