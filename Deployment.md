@@ -25,7 +25,7 @@ A very easy way to boot Thinstation is from CD or DVD.
 ### Pros and Cons
 **Pro:** almost no setup required (only BIOS/UEFI); reliable boot process
 
-**Con:** tedious process of (erasing and) writing an optical medium; does not scale (work well) for lots of thin clients
+**Con:** tedious process of (erasing and) writing an optical medium; does not scale (work well) for lots of thin clients (lots of CDs have to be written)
 
 ### How to
 Set `param bootimages "iso"` in `build.conf` and rebuild Thinstation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application.
@@ -34,4 +34,10 @@ Set `param bootimages "iso"` in `build.conf` and rebuild Thinstation. Then fetch
 *To be written*
 
 ## Booting from network via PXE
-*To be written*
+Although there are other ways of booting Thinstation from network the easiest and most common methode is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). 
+PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting.
+
+### Pros and Cons
+**Pro:** on the client side almost no setup (only BIOS/UEFI) and no storage device is required 
+
+**Con:** in your network a set of services (DHCP, TFTP) is required that is not trivial to set up; does not scale (work well) for lots of thin clients (the delivering server is a bottleneck)
