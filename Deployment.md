@@ -9,6 +9,8 @@ You have to decide which medium and appropriate boot loader a thin client will u
 [SYSLINUX]: http://www.syslinux.org/wiki/index.php/SYSLINUX
 [PXELINUX]: http://www.syslinux.org/wiki/index.php/PXELINUX
 
+A comparison:
+
         | CD/DVD | removable media | internal storage devices | network |
 :-------|:---------|:--------------------------|:-----------------|:----|
 **Initial setup effort** | very low | low | medium | (very) high |
