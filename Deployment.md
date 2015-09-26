@@ -3,7 +3,7 @@ You have to decide which medium and appropriate boot loader a thin client will u
 
 1. [[CD/DVD|Deployment#Booting from CD]] with [ISOLINUX][]
 2. [[Removable media or internal storage devices|Deployment#Booting with SYSLINUX]] with [SYSLINUX][]
-3. network with [PXELINUX][]
+3. [[Network|Booting from network via PXE]] with [PXELINUX][]
 
 [ISOLINUX]: http://www.syslinux.org/wiki/index.php/ISOLINUX
 [SYSLINUX]: http://www.syslinux.org/wiki/index.php/SYSLINUX
@@ -18,12 +18,12 @@ A comparison:
 **massive parallel booting** | no problem | no problem | no problem | network bottleneck |
 
 ## Booting from CD
-A very easy way to boot Thinstation is from CDs or DVDs.
+A very easy way to boot Thinstation is from CD or DVD.
 
 ### Pros and Cons
-**Pro:** almost no setup required; reliable boot process
+**Pro:** almost no setup required (only BIOS/UEFI); reliable boot process
 
-**Con:** tedious process of (erasing and) writing an optical medium; does not scale (work well for lots of thin clients)
+**Con:** tedious process of (erasing and) writing an optical medium; does not scale (work well) for lots of thin clients
 
 ### How to
 Set `param bootimages "iso"` in `build.conf` and rebuild Thinstation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application.
