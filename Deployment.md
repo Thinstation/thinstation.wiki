@@ -1,5 +1,5 @@
 ## Introduction
-You have to decide which medium and appropriate boot loader a thin client will use to load the Thinstation boot image? We call this boot process deployment. You have three options:
+You have to decide which medium and appropriate boot loader a thin client will use to load the Thinstation boot image (“deployment”). You have three options:
 
 1. [[CD/DVD|Deployment#Booting from CD]] with [ISOLINUX][]
 2. [[Removable media or internal storage devices|Deployment#Booting with SYSLINUX]] with [SYSLINUX][]
@@ -9,13 +9,11 @@ You have to decide which medium and appropriate boot loader a thin client will u
 [SYSLINUX]: http://www.syslinux.org/wiki/index.php/SYSLINUX
 [PXELINUX]: http://www.syslinux.org/wiki/index.php/PXELINUX
 
-**General comparison:**
-
-Medium: | network | internal storage devices | removable media | CD/DVD |
+        | CD/DVD | removable media | internal storage devices | network |
 :-------|:---------|:--------------------------|:-----------------|:----|
-**Initial setup effort** | (very) high | medium | low | very low |
-**effort of boot image update** | low | high | medium | medium |
-**massive parallel booting** | network bottleneck | no problem | no problem | no problem |
+**Initial setup effort** | very low | low | medium | (very) high |
+**effort of boot image update** | medium | medium | high | low |
+**massive parallel booting** | no problem | no problem | no problem | network bottleneck |
 
 ## Booting from CD
 A very easy way to boot Thinstation is from CDs or DVDs.
