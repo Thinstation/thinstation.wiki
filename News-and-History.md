@@ -1,5 +1,5 @@
-News
-====
+## News
+
 ### 4 August 2014
 
 **Thinstation 5.2.3 released**
@@ -7,6 +7,8 @@ News
 As usual you get it from here:
 [<http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/>](http://sourceforge.net/projects/thinstation/files/thinstation/thinstation-5/)
 or from git.
+
+## History
 
 ### 6 May 2012
 
