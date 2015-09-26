@@ -2,8 +2,8 @@
 You have to decide which medium and appropriate boot loader a thin client will use to load the Thinstation boot image (“deployment”). You have three options:
 
 1. [[CD/DVD|Deployment#booting-from-cd]] with [ISOLINUX][]
-2. [[Removable media or internal storage devices|Deployment#Booting with SYSLINUX]] with [SYSLINUX][]
-3. [[Network|Deployment#Booting from network via PXE]] with [PXELINUX][]
+2. [[Removable media or internal storage devices|Deployment#booting-with-syslinux]] with [SYSLINUX][]
+3. [[Network|Deployment#booting-from-network-via-pxe]] with [PXELINUX][]
 
 [ISOLINUX]: http://www.syslinux.org/wiki/index.php/ISOLINUX
 [SYSLINUX]: http://www.syslinux.org/wiki/index.php/SYSLINUX
