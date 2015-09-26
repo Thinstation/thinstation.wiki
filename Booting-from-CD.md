@@ -1,4 +1,4 @@
-A very easy way to boot Thinstation is by writing CDs or DVDs.
+A very easy way to boot Thinstation is from CDs or DVDs.
 
 ## Pros and Cons
 **Pro:** almost no setup required; reliable boot process
