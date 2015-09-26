@@ -17,6 +17,8 @@ A comparison:
 **effort of boot image update** | medium | medium | high | low |
 **massive parallel booting** | no problem | no problem | no problem | network bottleneck |
 
+Please note that the way of deploying Thinstation is independant of its configuration. E.g. you can boot Thinstation from CD and load configuration details over the network.
+
 ## Booting from CD
 A very easy way to boot Thinstation is from CD or DVD.
 
