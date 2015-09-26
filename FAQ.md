@@ -1,16 +1,15 @@
 ### Disclaimer
 
-Neither this author nor the project contributors are in any way
+> Neither this author nor the project contributors are in any way
 responsible for physical, financial, moral or any other type of damage
 incurred by following the suggestions in this text or using the
 programs. Both this document and the Thinstation program and supporting
 programs are presented "as is" without any warranty concerning
 functionality or security.
 
-Any trademark belongs to the respective owners.
+> Any trademark belongs to the respective owners.
 
-What is Thinstation
--------------------
+## What is Thinstation
 
 Thinstation is a basic and small yet very powerful Open Source "thin
 client" operating system and some programs which make it possible to
