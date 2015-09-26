@@ -427,8 +427,7 @@ as a service in MS Windows
 server](http://thinstation.sourceforge.net/tftpd-service.html)
 concerning this.
 
-Debugging
----------
+## Debugging
 
 OK, you have a problem and you have read the FAQ & FAQ + and can't seem
 to see what is wrong.
@@ -439,3 +438,12 @@ So how do we find out what has happened and really discover the problem
 Due to the number of different software packages involved in
 Thinstation, this is a topic that requires it's own
 [[Section|Debugging]].
+
+## How does a thinstation thinclient get bootet?
+1. The kernel gets loaded.
+2. The kernel loads initrd and starts from it.
+3. Busybox init process gets started -- `/etc/inittab`
+4. Runlevel scripts get started -> `rc2.d` `rc5.d` package scripts 
+5. Autologin on console with `TERM` set to `xinit`
+6. `/etc/profile` starts xinit for X GUI.
+7. Window manager comes up.
