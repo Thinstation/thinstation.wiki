@@ -5,27 +5,28 @@ DevStation is the name for a pre-configured Linux system primarily used for buil
 You can obtain DevStation by downloading the installer disc at <http://sourceforge.net/projects/thinstation/files/latest/download>.
 
 ## Installing DevStation
-Allthough it is possible to install the DevStation image onto real hardware, most find it considerably faster to develop on a workstation capable of hosting multiple virtual machines (Servers, Clients and other Net Appliances).
+Allthough it is possible to install the DevStation image onto real hardware, most find it considerably faster to develop on a workstation capable of hosting multiple virtual machines (servers, clients and other net appliances).
 
 ### Specifications for creating a new virtual machine
 
-Type: Custom  
-Compatibility: Default  
-Installer disc: Installer disc dowloaded from sourceforge.net ex. TS-5.4.0-Installer-0321.iso  
-Guest OS: Linux  
-Verstion: Other Linux 2.6.x kernel 64-bit  
-Name: DevStation  
-Location: Default  
-Processors: 1 (Enable PAE)  
-Cores: 2  
-Memory: 2 GiB
-Network Connection: Bridged  
-SCSI Controller: Default  
-Disk: Default  
-Disk Type: Default  
-Maximum disk size: 20 GB for a shallow single branch checkout. \> 40 GB for deep history and branch comparison.  
-Store virtual disk as a single file!  
-Disk File: Default  
+Option | Value
+-------|------
+Type: | Custom  
+Compatibility: | Default  
+Installer disc: | Installer disc dowloaded from sourceforge.net ex. TS-5.4.0-Installer-0321.iso  
+Guest OS: | Linux  
+Verstion: | Other Linux 2.6.x kernel 64-bit  
+Name: | DevStation  
+Location: | Default  
+Processors: | 1 (Enable PAE)  
+Cores: | 2  
+Memory: | 2 GiB
+Network Connection: | Bridged  
+SCSI Controller: | Default  
+Disk: | Default  
+Disk Type: | Default  
+Maximum disk size: | 20 GB for a shallow single branch checkout. \> 40 GB for deep history and branch comparison.  
+Disk File: | Default (Store virtual disk as a single file!)
 
 ### Installation steps
 1. Power on Virtual machine.
