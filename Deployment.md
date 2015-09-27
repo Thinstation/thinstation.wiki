@@ -47,10 +47,34 @@ If you plan to boot from either removable media or internal storage devices you 
 5. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
 ## Booting from network via PXE
-Although there are other ways of booting Thinstation from network the easiest and most common methode is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). 
+Although there are other ways of booting Thinstation from network the easiest and most common method is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). 
 PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting.
 
 ### Pros and Cons
 **Pro:** on the client side almost no setup (only BIOS/UEFI) and no storage device is required 
 
 **Con:** in your network a set of services (DHCP, TFTP) is required that is not trivial to set up; does not scale (work well) for lots of thin clients (the delivering server is a bottleneck)
+
+### Prerequisites
+#### DHCP
+PXE requires you to have a working [DHCP] service for assigning IP adresses to thin clients. In addition to that you have to configure two so called DHCP options for requesting thin clients:
+
+1. To tell a thin client where to boot from you have to set option number 66 to the hostname or the IP adress of the TFTP file server (serving the boot loader).
+2. Each thin client has to know which file to request as a boot loader from the TFTP server. You have to set option number 67 to the exact file name of the PXE boot loader on the server. This is `pxelinux.0` if you use [PXELINUX][] (recommended).
+
+[DHCP]: https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol
+[TFTP]: https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol
+
+#### TFTP
+
+You also need to set up a [TFTP][] file service to deliver
+
+1. the PXE boot loader file (mandatory),
+2. the PXE boot loader configuration files (optional but *very common*),
+3. the Linux kernel (optional but *very common*),
+4. the initial RAM disk (initrd) for system boot up (optional but *very common*) and
+5. boot time configuration files for Thinstation thin clients (optional but *common*).
+
+Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This needs special configuration of PXELINUX that is not covered here. See [here](http://www.syslinux.org/wiki/index.php/PXELINUX#HTTP_and_FTP) for a starting point.
+
+All of the above files need to reside in the TFTP server root directory (“TFTP root”) tree that is served to thin clients.
