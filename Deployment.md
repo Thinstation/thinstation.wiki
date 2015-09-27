@@ -41,7 +41,7 @@ If you plan to boot from either removable media or internal storage devices you 
 
 ### How to
 1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation. 
-2. In the meantime get and prepare your drive. Create a [FAT16 or FAT32](https://en.wikipedia.org/wiki/File_Allocation_Table) type parition and format it accordingly. Don't forget to set the boot flag. Finally mount the newly created partition (e.g. `/dev/sdb1`).
+2. In the meantime get and prepare your drive. Create a [FAT16 or FAT32](https://en.wikipedia.org/wiki/File_Allocation_Table) type partition and format it accordingly. Don't forget to set the boot flag. Finally mount the newly created partition (e.g. `/dev/sdb1`).
 3. Then fetch the files from the subdirectory `build/boot-images/syslinux/boot` of you build environment, copy them onto your mounted partition and unmount it.
 4. For a Linux machine now run: `syslinux --install /dev/sdb1` where `/dev/sdb1` is the device name of your target partition (see above, change if necessary).
 5. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
