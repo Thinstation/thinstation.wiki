@@ -7,6 +7,9 @@ To allow for a certain degree of flexibility Thinstation can be configured at bu
 
 ## Build time configuration
 
+*To be continued …*
 
 ## Boot time configuration
 For now see [[here|Custom-Boot-time-Configs]].
+
+*To be continued …*
