@@ -1,5 +1,5 @@
 ## Introduction
-You have to decide which medium and appropriate boot loader a thin client will use to load the Thinstation boot image (“deployment”). You have three options:
+You have to decide which **medium** and appropriate **boot loader** a thin client will use to load the Thinstation boot image (“deployment”). You have three options:
 
 1. [[CD/DVD|Deployment#booting-from-cd]] with [ISOLINUX][]
 2. [[Removable media or internal storage devices|Deployment#booting-with-syslinux]] with [SYSLINUX][]
@@ -11,7 +11,7 @@ You have to decide which medium and appropriate boot loader a thin client will u
 
 A comparison:
 
-        | CD/DVD | removable media | internal storage devices | network 
+Medium  | CD/DVD | removable media | internal storage devices | network 
 :-------|:---------|:--------------------------|:-----------------|:----
 **Initial setup effort** | very low | low | medium | (very) high 
 **effort of boot image update** | medium | medium | high | low 
