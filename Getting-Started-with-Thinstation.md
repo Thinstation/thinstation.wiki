@@ -33,9 +33,4 @@ After having seen how to build Thinstation boot images, it is time for you to ad
 * deciding how to **[[deploy|Deployment]]** Thinstation (how to boot up your thin clients),
 * analysing the **target hardware** (where your boot image is intended to be run on),
 * choosing the **[[applications|Applications]]** (or protocols) to be used by the end user and
-* for each application defining the **parameters** (details on how it should operate).
-
-### Machine profiles
-Thinstation uses so called **machine profiles** to represent hardware configurations. There are a couple of [predefined machine profiles](https://github.com/Thinstation/thinstation/tree/5.4-Stable/ts/build/machine), but you probably have to [[create your own|Machine profiles]].
-
-*More to follow soon…*
+* for each application defining the **parameters** (details on how it should operate). See [[here|Configuration]] for further instructions.
