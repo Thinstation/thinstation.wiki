@@ -1,8 +1,6 @@
 ## Introduction
 
-Thinstation can be tailored to a variety of use cases by changing its configuration and then [[rebuilding|Getting-Started-with-Thinstation#building-a-boot-image]] the boot image.
-
-To allow for a certain degree of flexibility Thinstation can be configured at build time&mdash;all files need to be in your `build` directory for that&mdash;and later at boot time.
+Thinstation can be tailored to a variety of use cases. To allow for a certain degree of flexibility Thinstation can be configured at build time *and* later at boot time.
 
 
 ## Build time configuration
@@ -12,9 +10,11 @@ Two main questions are important here:
 - Which **applications** are part of the boot image? This is defined in a file called `build.conf`.
 - How are these applications **configured by default**? This is defined in a file called `thinstation.conf.buildtime`. Thinstation usually is used to drive a mass of thin clients that share some configuration details. These common settings can be made default at build time to increase fault tolerance. 
 
+All files mentioned so far need to be in your `build` directory. You also need to [[rebuild|Getting-Started-with-Thinstation#building-a-boot-image]] the boot image to make changes effective.
+
 
 ## Boot time configuration
-Note that the *default* configuration (see above) can be overwritten at *boot* time to allow for a specialized behaviour. Individual settings for a thin client are usually delivered through the network.
+The *default* configuration (see above) can be overwritten at *boot* time to allow for a specialized behaviour. Individual settings for a thin client are usually delivered through the network.
 
 In *classic* mode Thinstation thin clients look for special configuration files in a subdirectory `conf` of the TFTP root directory. In there you can adress several sets of devices:
 - The whole network. A file named `thinstation.conf.network` will be read by all Thinstation clients. In a file named `thinstation.hosts` you can define a mapping from MAC addresses to hostnames and **groups** (see below).
