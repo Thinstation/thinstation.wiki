@@ -1,5 +1,5 @@
 ## Introduction
-Running Linux 3.x and X.org 7.x in 64 MB diskless is not trivial. Thinstation is a minimalist Linux distribution, so it takes more interaction from you than a typical fat “include-everything-and-the-kitchen-sink” type of distribution (like e.g. RedHat). In order to keep the boot image small, you have to define which hardware will be supported by it. This is done with machine profiles.
+Running Linux 3.x and X.org 7.x in 64 MB diskless is not trivial. Thinstation is a minimalist Linux distribution, so it takes more interaction from you than a typical fat “include-everything-and-the-kitchen-sink” type of distribution (like e.g. RedHat). In order to keep the boot image small, you have to define which hardware will be supported by it. Thinstation uses so called **machine profiles** to represent hardware configurations. There are a couple of [predefined machine profiles](https://github.com/Thinstation/thinstation/tree/5.4-Stable/ts/build/machine), but you probably have to create your own.
 
 ## What is a machine profile and how do I use it?
 Technically spoken, a machine profile is a subdirectory of `thinstation/build/machine` containing files like `module.list` or `vbe_modes.list`.
