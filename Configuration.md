@@ -7,6 +7,9 @@ To allow for a certain degree of flexibility Thinstation can be configured at bu
 
 ## Build time configuration
 
+
+The most basic part of configuration is about hardware support. Most of it is included in a [[machine profile|Machine-profiles]] suitable for your thin client hardware.
+
 *To be continued …*
 
 ## Boot time configuration
