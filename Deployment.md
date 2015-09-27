@@ -79,11 +79,19 @@ You also need to set up a [TFTP][] file service to deliver
 1. the PXE boot loader file (mandatory),
 2. the PXE boot loader configuration files (optional but *very common*),
 3. the Linux kernel (optional but *very common*),
-4. the initial RAM disk (initrd) for system boot up (optional but *very common*) and
+4. the initial ramdisk ([initrd](https://en.wikipedia.org/wiki/Initrd)) for system boot up (optional but *very common*) and
 5. boot time configuration files for Thinstation thin clients (optional but *common*).
 
 Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This needs special configuration of PXELINUX that is not covered here. See [here](http://www.syslinux.org/wiki/index.php/PXELINUX#HTTP_and_FTP) for a starting point.
 
 All of the above files need to reside in the TFTP server root directory (“TFTP root”) tree that is served to thin clients.
 
-*To be continued …*
+### How to
+1. Set `param bootimages "pxe"` in `build.conf` and rebuild Thinstation.
+2. Copy the following files from the subdirectory `build/boot-images/pxe/boot` of you build environment into your TFTP root directory:
+ - `vmlinuz` (Linux kernel)
+ - `initrd` (initial ramdisk)
+ - and all files and subdirectories in the subdirectory `pxelinux` (PXELINUX configuration files).
+3. Boot your thin client via PXE.
+
+By default all devices booting via PXE will now load your most recent Thinstation boot image. To change that  behaviour please rename the file `pxelinux/default` in your TFTP root directory to something [more appropriate](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).
