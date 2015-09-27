@@ -32,7 +32,9 @@ Set `param bootimages "iso"` in `build.conf` and rebuild Thinstation. Then fetch
 
 
 ## Booting with SYSLINUX
-If you plan to boot from either removable media or internal storage devices you will probably be using the same bootloader: [SYSLINUX][]. Although there are other bootloaders available (e.g. [GRUB](http://www.gnu.org/software/grub/)) it is best to start with SYSLINUX because of its simplicity.
+If you plan to boot from either removable media or internal storage devices you will probably be using the same bootloader: [SYSLINUX][]. Although there are other bootloaders available (e.g. [GRUB][]) it is best to start with SYSLINUX because of its simplicity.
+
+[GRUB]: http://www.gnu.org/software/grub/
 
 ### Pros and Cons
 **Pro:** little setup required (only BIOS/UEFI); reliable boot process; scales (works) well for lots of thin clients if you have a stable boot image in place
@@ -46,9 +48,14 @@ If you plan to boot from either removable media or internal storage devices you 
 4. For a Linux machine now run: `syslinux --install /dev/sdb1` where `/dev/sdb1` is the device name of your target partition (see above, change if necessary).
 5. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
+
 ## Booting from network via PXE
-Although there are other ways of booting Thinstation from network the easiest and most common method is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). 
-PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting.
+The easiest and most common method of booting Thinstation from network is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting. We advise against using older techniques like Etherboot.
+
+Although it would be possible to use [GRUB][] for PXE booting, we recommend that you use [PXELINUX][] for two reasons:
+
+1. PXELINUX is the most tried and tested way to do it. Thinstation supports it out of the box. 
+2. PXELINUX has a flexible [configuration mechanism](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).
 
 ### Pros and Cons
 **Pro:** on the client side almost no setup (only BIOS/UEFI) and no storage device is required 
@@ -60,7 +67,7 @@ PXE is implemented in virtually every modern networking card (including onboard 
 PXE requires you to have a working [DHCP] service for assigning IP adresses to thin clients. In addition to that you have to configure two so called DHCP options for requesting thin clients:
 
 1. To tell a thin client where to boot from you have to set option number 66 to the hostname or the IP adress of the TFTP file server (serving the boot loader).
-2. Each thin client has to know which file to request as a boot loader from the TFTP server. You have to set option number 67 to the exact file name of the PXE boot loader on the server. This is `pxelinux.0` if you use [PXELINUX][] (recommended).
+2. Each thin client has to know which file to request as a boot loader from the TFTP server. You have to set option number 67 to the exact file name of the PXE boot loader on the server. This is `pxelinux.0` if you use PXELINUX.
 
 [DHCP]: https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol
 [TFTP]: https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol
@@ -78,3 +85,5 @@ You also need to set up a [TFTP][] file service to deliver
 Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This needs special configuration of PXELINUX that is not covered here. See [here](http://www.syslinux.org/wiki/index.php/PXELINUX#HTTP_and_FTP) for a starting point.
 
 All of the above files need to reside in the TFTP server root directory (“TFTP root”) tree that is served to thin clients.
+
+*To be continued …*
