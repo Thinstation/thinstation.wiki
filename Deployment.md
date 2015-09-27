@@ -11,11 +11,11 @@ You have to decide which medium and appropriate boot loader a thin client will u
 
 A comparison:
 
-        | CD/DVD | removable media | internal storage devices | network |
-:-------|:---------|:--------------------------|:-----------------|:----|
-**Initial setup effort** | very low | low | medium | (very) high |
-**effort of boot image update** | medium | medium | high | low |
-**massive parallel booting** | no problem | no problem | no problem | network bottleneck |
+        | CD/DVD | removable media | internal storage devices | network 
+:-------|:---------|:--------------------------|:-----------------|:----
+**Initial setup effort** | very low | low | medium | (very) high 
+**effort of boot image update** | medium | medium | high | low 
+**massive parallel booting** | no problem | no problem | no problem | network bottleneck 
 
 Please note that the way of deploying Thinstation is independant of its configuration. For example you can boot Thinstation from CD and load configuration details over the network.
 
