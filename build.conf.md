@@ -3,3 +3,5 @@
 You can customize/limit the possibilities in the thinstation.conf files later.
 
 Anything after a `#` is a comment. You activate “things” by removing the `#` and remove “things” by putting a `#` in front of them. First we define which modules to include. Modules are hardware drivers. NEVER include more than necessary - the more modules, the longer boot time.
+
+Make sure not to include too many fonts in your build. Also Firefox and Java are extremely RAM demanding.
