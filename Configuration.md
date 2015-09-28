@@ -10,7 +10,9 @@ The **applications** included in the boot image are defined in a file called [[b
 
 Thinstation is typically used to drive a mass of thin clients that share some configuration details. To increase fault tolerance these **common runtime settings** can be **made default at build time** in a file called `thinstation.conf.buildtime`.  
 
-All files mentioned so far need to be in your `build` directory. You also need to [[rebuild|Getting-Started-with-Thinstation#building-a-boot-image]] the boot image to make changes effective.
+**A word of advise:** Use a sensible `thinstation.conf.buildtime`. If Thinstation somehow fails to find any other config file, all it has to fall back onto is `thinstation.conf.buildtime`, so it better make sense. Make it as simple as possible in the beginning, and then fine tune it and make it more complete once it basically works.
+
+All files mentioned so far need to be located in your `build` directory. You also need to [[rebuild|Getting-Started-with-Thinstation#building-a-boot-image]] the boot image to make changes effective.
 
 
 ## Boot time configuration
