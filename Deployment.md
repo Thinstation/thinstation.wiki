@@ -50,9 +50,11 @@ If you plan to boot from either removable media or internal storage devices you 
 
 
 ## Booting from network via PXE
-The easiest and most common method of booting Thinstation from network is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting. We advise against using older techniques like Etherboot.
+The easiest and most common method of booting Thinstation from network is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting.
 
-Although it would be possible to use [GRUB][] for PXE booting, we recommend that you use [PXELINUX][] for two reasons:
+
+Although it would be possible to use [GRUB][] or [Etherboot][] for PXE booting, we recommend that you use [PXELINUX][] for two reasons:
+[Etherboot]: http://www.etherboot.org/wiki/start
 
 1. PXELINUX is the most tried and tested way to do it. Thinstation supports it out of the box. 
 2. PXELINUX has a flexible [configuration mechanism](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).
