@@ -6,9 +6,9 @@ Thinstation can be tailored to a variety of use cases. To allow for a certain de
 ## Build time configuration
 The most basic part of build time configuration is about hardware support. Most of it is included in a [[machine profile|Machine-profiles]] suitable for your thin client hardware.
 
-Two main questions are important here:
-- Which **applications** are part of the boot image? This is defined in a file called `build.conf`.
-- How are these applications **configured by default**? This is defined in a file called `thinstation.conf.buildtime`. Thinstation usually is used to drive a mass of thin clients that share some configuration details. These common settings can be made default at build time to increase fault tolerance. 
+The **applications** included in the boot image are defined in a file called [[build.conf|build.conf]].
+
+Thinstation is typically used to drive a mass of thin clients that share some configuration details. To increase fault tolerance these **common runtime settings** can be **made default at build time** in a file called `thinstation.conf.buildtime`.  
 
 All files mentioned so far need to be in your `build` directory. You also need to [[rebuild|Getting-Started-with-Thinstation#building-a-boot-image]] the boot image to make changes effective.
 
