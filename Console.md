@@ -1,1 +1,0 @@
-Ctrl+Alt+F2
