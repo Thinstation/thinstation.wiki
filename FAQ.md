@@ -113,6 +113,10 @@ may download both precompiled images (for use in MS Windows-only
 environments), a fully configurable Linux version and the entire source
 for all Open Source parts.
 
+
+### How do I change to the console?
+Please press Ctrl Alt F2.
+
 ### boot without a network:
 
 If you want to boot a workstation running **Thinstation** without a
