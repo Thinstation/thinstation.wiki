@@ -40,10 +40,10 @@ Disk File: | Default (Store virtual disk as a single file!)
 9. Read all notes shown after installation. Select OK, to acknoledge each one. Remove the CD when instructed to do so. click OK to reboot.
 
 ## Booting
-The system should automaticly boot the 'Standard' image upon rebooting within a 15 second timeout. A 'Backup' image is available in the instance that a web update is defective, or a local build of the DevStation image does not behave as expected.
+The system should automaticly boot the “Standard” image upon rebooting within a 15 second timeout. A “Backup” image is available in the instance that a web update is defective or a local build of the DevStation image does not behave as expected.
 
 ## Building Your First Image
-Click the following sequence: *Start -> DevStation -> Build*
+Click the following sequence: *Start › DevStation › Build*
 
 This will build a default image that is bootable in a virtual machine. The image will have the following software packages by default.  
 * XFWM4 - Window manager
