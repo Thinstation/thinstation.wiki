@@ -13,14 +13,14 @@ Option | Value
 -------|------
 Type: | Custom  
 Compatibility: | Default  
-Installer disc: | Installer disc dowloaded from sourceforge.net ex. TS-5.4.0-Installer-0321.iso  
+Installer disc: | Installer disc image dowloaded from sourceforge.net e.g. TS-5.4.2-Installer-0503.iso  
 Guest OS: | Linux  
 Verstion: | Other Linux 2.6.x kernel 64-bit  
 Name: | DevStation  
 Location: | Default  
 Processors: | 1 (Enable PAE)  
 Cores: | 2  
-Memory: | 2 GiB
+Memory: | **minimal value 2 GiB**
 Network Connection: | Bridged  
 SCSI Controller: | Default  
 Disk: | Default  
