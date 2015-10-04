@@ -82,7 +82,7 @@ You also need to set up a [TFTP][] file service to deliver
 2. the PXE boot loader configuration files (optional but *very common*),
 3. the Linux kernel (optional but *very common*),
 4. the initial ramdisk ([initrd](https://en.wikipedia.org/wiki/Initrd)) for system boot up (optional but *very common*) and
-5. boot time configuration files for Thinstation thin clients (optional but *common*).
+5. [[boot time configuration|Configuration#boot-time-configuration]] files for Thinstation thin clients (optional but *common*).
 
 Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This needs special configuration of PXELINUX that is not covered here. See [here](http://www.syslinux.org/wiki/index.php/PXELINUX#HTTP_and_FTP) for a starting point.
 
