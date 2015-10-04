@@ -32,5 +32,5 @@ This will again take some time (up to a few minutes, depending on your system). 
 After having seen how to build Thinstation boot images, it is time for you to adapt the configuration to your requirements. This involves
 * deciding how to **[[deploy|Deployment]]** Thinstation (how to boot up your thin clients),
 * analysing the **target hardware** (where your boot image is intended to be run on),
-* choosing the **[[applications|Applications]]** (or protocols) to be used by the end user and
+* choosing the **applications** (or protocols) to be used by the end user and
 * for each application defining the **parameters** (details on how it should operate). See [[here|Configuration]] for further instructions.
