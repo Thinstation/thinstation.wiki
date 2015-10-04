@@ -17,7 +17,7 @@ Medium  | CD/DVD | removable media | internal storage devices | network
 **effort of boot image update** | medium | medium | high | low 
 **massive parallel booting** | no problem | no problem | no problem | network bottleneck 
 
-Please note that the way of deploying Thinstation is independant of its configuration. For example you can boot Thinstation from CD and load configuration details over the network.
+No matter which way you deploy Thinstation you can always [[fetch configuration files|Configuration#boot-time-configuration]] through the network.
 
 ## Booting from CD
 A very easy way to boot Thinstation is from CD or DVD.
