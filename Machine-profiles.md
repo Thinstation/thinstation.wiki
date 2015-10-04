@@ -8,7 +8,7 @@ The `build.conf` file directive `machine` complements `firmware`, `module`, `pac
 ```
 machine myPC
 ```
-It’s supposed to satisfy firmware, kernel module and X.org driver dependencies for a particular hardware platform in one go. You can have several machines defined in `build.conf` to create a boot image that covers several hardware profiles.
+It’s supposed to satisfy firmware, kernel module and X.org driver dependencies for a particular hardware platform in one go. You can have several machines defined in `build.conf` to create a boot image that runs on several types of hardware.
 
 ## How do I create a new machine profile?
 **Short summary:** Create a “fat” boot image, boot it and note which kernel modules were loaded.
