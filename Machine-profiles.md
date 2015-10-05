@@ -1,14 +1,18 @@
 ## Introduction
 Running Linux 3.x and X.org 7.x in 64 MB diskless is not trivial. Thinstation is a minimalist Linux distribution, so it takes more interaction from you than a typical fat “include-everything-and-the-kitchen-sink” type of distribution (like e.g. RedHat). In order to keep the boot image small, you have to define which hardware will be supported by it. Thinstation uses so called **machine profiles** to represent hardware configurations. There are a couple of [predefined machine profiles](https://github.com/Thinstation/thinstation/tree/5.4-Stable/ts/build/machine), but you probably have to create your own.
 
-## What is a machine profile and how do I use it?
-Technically spoken, a machine profile is a subdirectory of `build/machine` containing the files  `module.list`, `firmware.list`, `vbe_modes.list` or `package.list`.
 
-The `build.conf` file directive `machine` complements `firmware`, `module`, `package` and `param` directives. Example:
+## What is a machine profile and how do I use it?
+Technically spoken, a machine profile is a subdirectory of `build/machine` containing the files  `module.list`, `firmware.list` (optional), `vbe_modes.list` or `package.list` (optional).
+
+A machine profile is used with the `machine` directive in `build.conf`. For example:
 ```
 machine myPC
 ```
-It’s supposed to satisfy firmware, kernel module and X.org driver dependencies for a particular hardware platform in one go. You can have several machines defined in `build.conf` to create a boot image that runs on several types of hardware.
+It’s supposed to satisfy firmware, kernel module and X.org driver dependencies for a particular hardware platform in one go. You can have several machines defined in `build.conf` to create a boot image that runs on multiple types of hardware.
+
+The `machine` directive  abstracts `firmware`, `module` and even `package` directives. It complements `module`, `package` and `param` directives.
+
 
 ## How do I create a new machine profile?
 **Short summary:** Create a “fat” boot image, boot it and note which kernel modules were loaded.
@@ -24,4 +28,3 @@ It’s supposed to satisfy firmware, kernel module and X.org driver dependencies
 6. If you want to include a certain X.org driver in your machine profile, you have to create a `package.list` file containing the appropriate `package` line.
 
 You probably will want to edit `build.conf` and remove `package extensions` afterwards. Remember to omit `--allmodules` on your next build.
-
