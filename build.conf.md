@@ -6,14 +6,21 @@ cp build.conf.example build.conf
 ```
 before you start. 
 
-The file itself is *verbosely* commented so **don’t hesitate to directly dive into the source before reading this page**.
+The file itself is *verbosely* commented so **don’t hesitate to directly dive into the source *before* reading this page**.
 
 Thinstation uses and incorporates many [OSS](http://en.wikipedia.org/wiki/Open_source_software) applications and even includes installers for some proprietary applications. Make sure not to include too many fonts in your build. Also Firefox and Java are extremely RAM demanding.
 
 
 ## Syntax
-Anything after a `#` is a comment. You “activate things” by removing the `#` and “remove things” by putting a `#` in front of them. 
+Anything *after* a `#` is a comment. You “deactivate” whole lines by putting a `#` in front of them and “reactivate” them by removing the `#` again. Empty lines are also allowed.
 
-This file consists of multiple lines, each containing exactly one directive.
+Apart from the above `build.conf` consists of lines containing exactly one of the following keywords (“directives”) 
+
+- `machine`
+- `firmware`
+- `module` 
+- `package` 
+
+followed by (any amount of) whitespace and a keyword specific string (value). The `param` keyword is also valid, but it needs to be followed by a key value pair of strings.
 
 First we define which modules to include. Modules are hardware drivers. NEVER include more than necessary. The more modules, the longer boot time.
