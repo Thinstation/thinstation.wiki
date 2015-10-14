@@ -1,11 +1,12 @@
 ## Choosing a build environment
 First of all you have to set up a **[Thinstation](http://thinstation.github.io/thinstation/) build environment** for boot images. You can choose between either
 * a pre-configured, dedicated Linux installation called **[[“DevStation”|DevStation setup]]** and
-* a **standard Linux installation** of your choice that meets a few requirements (e.g. Git). See below for further instructions.
+* a **standard Linux installation** of your choice that meets a few requirements (e.g. [Git]). See below for further instructions.
 
 
 ## Cloning the Thinstation Git repository
-Let’s assume you chose the second option from above. Then you need a reasonably modern Linux installation with [Git](http://git-scm.com/) installed.
+Let’s assume you chose the second option from above. Then you need a reasonably modern Linux installation with [Git][] installed.
+[Git]: http://git-scm.com/
 
 Start up a shell window and run:
 
@@ -35,7 +36,7 @@ After having seen how to build Thinstation boot images, it is time for you to ad
 * choosing the **applications** (or protocols) to be used by the end user and
 * for each application defining the **parameters** (details on how it should operate). See [[here|Configuration]] for further instructions.
 
-After some time you will certainly want to **update your clone of the Thinstation repository**. Before you start you should save a copy of your `build.conf` and `thinstation.conf.*` files outside the repository.
+After some time you will certainly want to **update your clone of the Thinstation repository**. Before you start with this, you should save a copy of your `build.conf` and `thinstation.conf.*` files outside the repository. Then enter these lines:
 ```
 cd thinstation
 ./setup-chroot
@@ -43,3 +44,6 @@ clean_chroot
 exit
 git pull
 ```
+This could take some time, depending on your internet connection and the activity of Thinstation development since your last update. After Git has finished you are free to reenter the chroot environment (`./setup-chroot`), restore your config files and continue development.
+
+**Please note**: Copying config files around is not necessary if you created a new Git branch for your local changes (e.g. on config files). This is highly advisable, but outside the scope of this wiki. You can learn more about this topic from the [Git] homepage.
