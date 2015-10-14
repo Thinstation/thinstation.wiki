@@ -34,3 +34,12 @@ After having seen how to build Thinstation boot images, it is time for you to ad
 * analysing the **target hardware** (where your boot image is intended to be run on),
 * choosing the **applications** (or protocols) to be used by the end user and
 * for each application defining the **parameters** (details on how it should operate). See [[here|Configuration]] for further instructions.
+
+After some time you will certainly want to **update your clone of the Thinstation repository**. Before you start you should save a copy of your `build.conf` and `thinstation.conf.*` files outside the repository.
+```
+cd thinstation
+./setup-chroot
+clean_chroot
+exit
+git pull
+```
