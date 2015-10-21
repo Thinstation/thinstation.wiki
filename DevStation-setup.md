@@ -2,7 +2,7 @@
 DevStation is the name of a pre-configured Linux system primarily used for building Thinstation boot images. DevStation is not required in order to use the Thinstation build system, but it's a nice place to start because it helps establish the work flow for building boot images.
 
 ## Where to get it
-You can obtain DevStation by downloading the installer disc at <http://sourceforge.net/projects/thinstation/files/latest/download>.
+You can obtain DevStation by downloading the installer disc ISO image at <http://sourceforge.net/projects/thinstation/files/latest/download>.
 
 ## Installing DevStation
 Allthough it is possible to install the DevStation image onto real hardware, most find it considerably faster to develop on a workstation capable of hosting multiple virtual machines (servers, clients and other network appliances).
@@ -13,7 +13,7 @@ Option | Value
 -------|------
 Type: | Custom  
 Compatibility: | Default  
-Installer disc: | [[dowloaded|DevStation setup#Where to get it]] ISO file
+Installer disc: | dowloaded ISO image file (see above)
 Guest OS: | Linux  
 Version: | Other Linux 2.6.x kernel 64-bit  
 Name: | DevStation  
@@ -39,10 +39,11 @@ Disk File: | Default (Store virtual disk as a single file!)
 8. Confirm all warnings. The installer will download a bootable OS image and several GB via Git.
 9. Read all notes shown after installation. Select OK, to acknowledge each one. Remove the CD when instructed to do so. Click OK to reboot.
 
-## Booting
+## Usage
+###  Booting
 Upon rebooting the system should automaticly boot the “Standard” image within a 15 second timeout. A “Backup” image is available in the case that a web update is defective or a local build of the DevStation image does not behave as expected.
 
-## Building Your First Image
+### Building Your First Image
 Click *Start › DevStation › Build Image*. This will build a default image that is bootable in a virtual machine. The image will include:
 * XFWM4 (Window manager)
 * Chromium (Web browser)
