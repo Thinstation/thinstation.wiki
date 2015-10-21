@@ -43,9 +43,7 @@ Disk File: | Default (Store virtual disk as a single file!)
 Upon rebooting the system should automaticly boot the “Standard” image within a 15 second timeout. A “Backup” image is available in the case that a web update is defective or a local build of the DevStation image does not behave as expected.
 
 ## Building Your First Image
-Click *Start › DevStation › Build*.
-
-This will build a default image that is bootable in a virtual machine. The image will include:
+Click *Start › DevStation › Build Image*. This will build a default image that is bootable in a virtual machine. The image will include:
 * XFWM4 (Window manager)
 * Chromium (Web browser)
 * NetworkManager (Networking stack)
