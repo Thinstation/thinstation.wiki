@@ -30,13 +30,15 @@ cd build
 This will again take some time (up to a few minutes, depending on your system). In the subdirectory `boot-images` three flavours of boot images get created. You could now go and [[boot|Deployment]] either of these images, but they probably will be of no real use to you, because the standard configuration will not suite your needs.
 
 ## What’s next?
+### Configuration
 After having seen how to build Thinstation boot images, it is time for you to adapt the configuration to your requirements. This involves
 * deciding how to **[[deploy|Deployment]]** Thinstation (how to boot up your thin clients),
 * analysing the **target hardware** (where your boot image is intended to be run on),
 * choosing the **applications** (or protocols) to be used by the end user and
 * for each application defining the **parameters** (details on how it should operate). See [[here|Configuration]] for further instructions.
 
-After some time you will certainly want to **update your clone of the Thinstation repository**. Before you start with this, you should save a copy of your `build.conf` and `thinstation.conf.*` files outside the repository. Then enter these lines:
+### Updating the repository
+After some time you will certainly want to update your clone of the Thinstation repository. Before you start with this, you should save a copy of your `build.conf` and `thinstation.conf.*` files outside the repository. Then enter these lines:
 ```
 cd thinstation
 ./setup-chroot
