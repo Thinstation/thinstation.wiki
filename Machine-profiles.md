@@ -19,7 +19,7 @@ The `machine` directive  abstracts `firmware`, `module` and even `package` direc
 
 1. Uncomment (or add) `package extensions` and `package extensions-x` in `build.conf`, as well as any potential X.org targets (`package xorg7-*`) that may be used by a platform.
 2. Build using the command `./build --allmodules`. This generates a rather big image with everything driverwise.
-3. Boot the client with this image and run `/bin/hwlister.sh`. This will generate one, two or three files:
+3. [[Boot|Deployment]] the client with this image and run `/bin/hwlister.sh`. This will generate one, two or three files:
     - `module.list` (always), 
     - `vbe_modes.list` (probably) and
     - `firmware.list` (maybe).
