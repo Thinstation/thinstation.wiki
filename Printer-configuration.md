@@ -1,6 +1,8 @@
-This page describes how to add a network printer.
+This page describes how to add printers:
+- option A: custom package (network printer)
+- option B: config on boot (network printer, usb printer and lpt)
 
-### Prerequisites
+### Prerequisites (option A and B)
 ***
 
 - required `build.conf` packages
@@ -9,7 +11,7 @@ This page describes how to add a network printer.
  - `package cups`
  - `package ghostscript`
 
-### Configuration
+### Configuration option A (custom package)
 ***
 
 1. Create a [custom package](https://github.com/Thinstation/thinstation/wiki/Creating-a-Custom-Package). The only files needed are `etc/init.d/your_start_up_script` and the corresponding `rc5.d` symlink.
@@ -47,3 +49,27 @@ This page describes how to add a network printer.
 
 - If you include `package terminal` in `build.conf`, you can test the lpadmin command prior to adding it to your config file by running the command in the terminal on the thinstation client.
 - This is not the only way to add a network printer. Another possible method includes (on the thinstation client) adding a printer using the CUPS GUI (<http://localhost:631>) and creating a package from `/etc/cups`. This method does not require boot-time conf files.
+
+
+### Configuration option B (config on boot)
+***
+
+1. Only define in thinstation.conf.buildtime or any config group:
+
+##### Example network printer
+- CUPS_PRINTER_0_NAME="sample network printer 0"
+- CUPS_PRINTER_0_DEVICEURI="socket://ip_address"
+- CUPS_PRINTER_0_DRIVER="drv:///sample.drv/generpcl.ppd"
+
+##### Example usb printer
+- CUPS_PRINTER_1_NAME="sample usb printer 1"
+- CUPS_PRINTER_1_DEVICEURI="file:///dev/usb/lp0"
+- CUPS_PRINTER_1_DRIVER="drv:///sample.drv/generpcl.ppd"
+
+##### Example lpt printer
+- CUPS_PRINTER_2_NAME="sample lpt printer 2"
+- CUPS_PRINTER_2_DEVICEURI="file:///dev/lp0"
+- CUPS_PRINTER_2_DRIVER="drv:///sample.drv/generpcl.ppd"
+
+
+Driver used "drv:///sample.drv/generpcl.ppd" is a generic pcl driver useful for laser printers, it can be modified with any other driver.
