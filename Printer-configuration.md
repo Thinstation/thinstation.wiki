@@ -10,6 +10,7 @@ This page describes how to add printers:
  - `package hpijs`
  - `package cups`
  - `package ghostscript`
+- FileDevice Yes in cupsd.conf (only option B, by default in thinstation included)
 
 ### Configuration option A (custom package)
 ***
