@@ -42,11 +42,13 @@ If you plan to boot from either removable media or internal storage devices you 
 **Con:** tediuous process of writing the boot image to the drive (USB stick, Compact Flash card, SD card, hard disk)
 
 ### How to
-1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation. 
-2. In the meantime get and prepare your drive. Create a [FAT16 or FAT32](https://en.wikipedia.org/wiki/File_Allocation_Table) type partition and format it accordingly. Don't forget to set the boot flag. Finally mount the newly created partition (e.g. `/dev/sdb1`).
-3. Then fetch the files from the subdirectory `build/boot-images/syslinux/boot` of you build environment, copy them onto your mounted partition and unmount it.
-4. For a Linux machine now run: `syslinux --install /dev/sdb1` where `/dev/sdb1` is the device name of your target partition (see above, change if necessary).
-5. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
+1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation.
+2. Identify the drive that you want to be bootable.
+   fdisk -l |grep -e "Disk /"
+   Will list all block devices attached to the system.
+3. From inside the chroot environment, run the follwing command.
+   mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot <drive ex. /dev/sdb>
+4. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
 
 ## Booting from network via PXE
