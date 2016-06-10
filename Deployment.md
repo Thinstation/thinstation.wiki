@@ -46,8 +46,8 @@ If you plan to boot from either removable media or internal storage devices you 
 2. Identify the drive that you want to be bootable.  
    `fdisk -l |grep -e "Disk /"`  
    Will list all block devices attached to the system.
-3. From inside the chroot environment, run the follwing command.
-   mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot <drive ex. /dev/sdb>
+3. From inside the chroot environment, run the follwing command.  
+   `mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot <drive ex. /dev/sdb>`
 4. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
 
