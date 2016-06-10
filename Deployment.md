@@ -43,8 +43,8 @@ If you plan to boot from either removable media or internal storage devices you 
 
 ### How to
 1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation.
-2. Identify the drive that you want to be bootable.
-   fdisk -l |grep -e "Disk /"
+2. Identify the drive that you want to be bootable.  
+   fdisk -l |grep -e "Disk /"  
    Will list all block devices attached to the system.
 3. From inside the chroot environment, run the follwing command.
    mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot <drive ex. /dev/sdb>
