@@ -5,3 +5,8 @@ git checkout \<Branch Name\>
 ex.  
 `git fetch origin 5.5-Stable:5.5-Stable`  
 `git checkout 5.5-Stable`
+
+You might also need to make sure your working area is compatible with a Factory Reset. Make sure all your changes are backup, then nuke your checkout like this.  
+`cd /thinstation`  
+`rm -rf *`  
+`git checkout -f`
