@@ -10,7 +10,7 @@ Let’s assume you chose the second option from above. Then you need a reasonabl
 
 Start up a shell window and run:
 
-    git clone --depth 1 git://github.com/Thinstation/thinstation.git -b 5.4-Stable
+    git clone --depth 1 git://github.com/Thinstation/thinstation.git -b 5.5-Stable
 
 This will clone the current stable Thinstation branch into a newly created directory `thinstation`.
 
@@ -20,7 +20,7 @@ Enter the [chroot](https://en.wikipedia.org/wiki/Chroot) building environment:
 cd thinstation
 ./setup-chroot
 ```
-This will take a few seconds. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/5.4-Stable/README.md). Leave the pager application by pressing `q`. 
+This will take a few seconds. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/5.5-Stable/README.md). Leave the pager application by pressing `q`. 
 
 Let’s move on with building your first Thinstation boot image:
 ```
