@@ -21,6 +21,7 @@ Location: | Default
 Processors: | 1 (Enable PAE)  
 Cores: | 2  
 Memory: | **minimal value 2 GiB**
+Video Memory: | **minimal value 64MB
 Network Connection: | Bridged  
 SCSI Controller: | Default  
 Disk: | Default  
