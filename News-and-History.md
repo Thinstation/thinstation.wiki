@@ -1,6 +1,6 @@
 ## News
 
-### Jul 2016
+### Jun 2016
 
 **Thinstation 5.5 released**
 
