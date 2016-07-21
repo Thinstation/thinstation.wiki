@@ -1,5 +1,9 @@
 ## News
 
+### Jul 2016
+
+**Thinstation 5.5 released**
+
 ### 4 August 2014
 
 **Thinstation 5.2.3 released**
