@@ -50,9 +50,8 @@ Last but not least: Configuration options will not take effect unless the corres
 The following are a set of usage scenarios for a Thinstation workstation
 with examples of parameters for your thinstation.conf<whatever> file.
 These settings can go in any of the thinstation.conf<whatever> files,
-except where noted. (Please see above or 
-[FAQ\#Configuring\_Thinstation](FAQ#Configuring_Thinstation "wikilink")
-for the order in which thinstation.conf<whatever> files are used).
+except where noted. (Please see above or [[here|FAQ#configuring-thinstation]]
+for the order in which `thinstation.conf*` files are used).
 
 ### Windows Connectivity
 **Thinstation** includes a number of Microsoft Windows connectivity
@@ -82,44 +81,38 @@ For information on all the available rdesktop parameters see the
 
 ### Network Related
 
-#### NO dhcp server
+#### No DHCP server
 **Scenario:** You have a workstation on the network and your network
-does NOT have a dhcp server.\
-These parameters can go in any thinstation.conf<whatever> file as the
+does *not* have a DHCP server.\
+These parameters can go in any `thinstation.conf*` file as the
 network on the workstation is restarted after reading all
-thinstation.conf<whatever> files. If you have **NET\_FILE\_ENABLED=Off**
-you MUST have these in ***thinstation.conf.buildtime*** or
-***thinstation.conf.user*** (as network based files won't get read....).
+`thinstation.conf*` files. If you have `NET_FILE_ENABLED=Off`
+you *must* have these in **thinstation.conf.buildtime** or
+**thinstation.conf.user** (as network based files won’t get read).
 
-`NET_USE_DHCP=Off`\
-`NET_HOSTNAME=`<your hostname>\
-`NET_IP_ADDRESS=`<ip address>\
-`NET_MASK=`<ip mask eg. 255.255.255.0>\
-`NET_DNS1=`<ip address of your first DNS server>\
-`NET_DNS2=`<ip address of your second DNS server>\
-`NET_DNS_SEARCH=`<default domain to search in, eg. mydomain.com>\
-`NET_GATEWAY=`<ip address of your gateway>
+    NET_USE_DHCP=Off
+    NET_HOSTNAME=<your hostname>
+    NET_IP_ADDRESS=<ip address>
+    NET_MASK=<ip mask eg. 255.255.255.0>\
+    NET_DNS1=<ip address of your first DNS server>\
+    NET_DNS2=<ip address of your second DNS server>\
+    NET_DNS_SEARCH=<default domain to search in, eg. mydomain.com>\
+    NET_GATEWAY=<ip address of your gateway>
 
-#### NO tftp or http server for network based configuration files
+#### No TFTP or HTTP server for network based configuration files
 
 **Scenario:** You have a workstation on the network and your network
-does NOT have a tftp/http server (for supplying
-thinstation.conf<whatever> files).\
-Include the following in your ***thinstation.conf.buildtime*** file
-
-`NET_FILE_ENABLED=Off`
-
+does *not* have a TFTP/HTTP server (for supplying `thinstation.conf*` files).
+Include `NET_FILE_ENABLED=Off` in your `thinstation.conf.buildtime` file.
 The workstation will still be able to read a
-***thinstation.conf.user***, if it exists.
+`thinstation.conf.user` if it exists.
 
-#### NO network card (or not connected)
+#### No network card (or not connected)
 
-If your workstation does NOT have a network card at all (or you are not
-connecting to a network), you will need to have the settings for 'NO
-dhcp server' and 'NO tftp or http server for network based configuration
-files' set as above, and built your thinstation image with
+If your workstation does *not* have a network card at all (or you are not
+connecting to a network), you will need to have the settings for the two preceding sections and built your thinstation image with
 
 `param haltonerror false`
 
-in the ***build.conf*** file to ensure that the startup of Thinstation
+in the `build.conf` file to ensure that the startup of Thinstation
 does not stop unexpectedly.
