@@ -54,36 +54,33 @@ except where noted. (Please see above or [[here|FAQ#configuring-thinstation]]
 for the order in which `thinstation.conf*` files are used).
 
 ### Windows Connectivity
-**Thinstation** includes a number of Microsoft Windows connectivity
+Thinstation includes a number of Microsoft Windows connectivity
 options. (rdesktop, Citrix ICA, NX, ThinLinc)
 
 
 #### Automatic - Single Session on Microsoft Server via RDP
 
 **Scenario:** You have a workstation that should automatically connect
-into your Terminal Services server.\
- RECONNECT\_PROMPT=On
+into your Terminal Services server.
 
-`SESSION_0_TYPE=rdesktop`\
-`SESSION_0_AUTOSTART=On`\
-`SESSION_0_RDESKTOP_SERVER=`<ip of terminal services server>
+    RECONNECT_PROMPT=On
+    SESSION_0_TYPE=rdesktop
+    SESSION_0_AUTOSTART=On
+    SESSION_0_RDESKTOP_SERVER=<ip of terminal services server>
 
 If you want to add some default options you need to include them in the
 OPTIONS parameters, eg.
 
-`SESSION_0_RDESKTOP_OPTIONS='-u `<user>` -p " " -d `<domain>`'`
+    SESSION_0_RDESKTOP_OPTIONS='-u `<user>` -p " " -d `<domain>`'
 
-This will pre-populate the <user> and <domain>, and blank the password
-at the Windows logon screen.\
+This will pre-populate the user and domain at the Windows logon screen and blank the password.
 For information on all the available rdesktop parameters see the
 [rdesktop man page](http://linux.die.net/man/1/rdesktop).
 
-
 ### Network Related
-
 #### No DHCP server
 **Scenario:** You have a workstation on the network and your network
-does *not* have a DHCP server.\
+does *not* have a DHCP server.
 These parameters can go in any `thinstation.conf*` file as the
 network on the workstation is restarted after reading all
 `thinstation.conf*` files. If you have `NET_FILE_ENABLED=Off`
