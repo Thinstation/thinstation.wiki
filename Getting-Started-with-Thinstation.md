@@ -1,7 +1,7 @@
 ## Choosing a build environment
 First of all you have to set up a **[Thinstation](https://thinstation.github.io/thinstation/) build environment** for boot images. You can choose between either
 * a pre-configured, dedicated Linux installation called **[[“DevStation”|DevStation setup]]** and
-* a **standard Linux installation** of your choice that meets a few requirements (e.g. [Git]). See below for further instructions.
+* a **standard Linux installation** of your choice. Read on for further instructions.
 
 
 ## Cloning the Thinstation Git repository
