@@ -43,12 +43,19 @@ If you plan to boot from either removable media or internal storage devices you 
 
 ### How to
 1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation.
-2. Identify the drive that you want to be bootable.  
-   `fdisk -l |grep -e "Disk /"`  
-   Will list all block devices attached to the system.
-3. From inside the chroot environment, run the follwing command.  
-   `mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot <drive ex. /dev/sdb>`
-4. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
+2. Is your drive *physically* attached to your development system?
+  - **Yes**: From inside the chroot environment identify the drive that you want to be bootable.
+    `fdisk -l |grep -e "Disk /"`
+    will list all block devices attached to the system (e.g. `/dev/sdb`). 
+    Then run 
+    
+    `mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot <drive ex. /dev/sdb>`
+  - **No**: Create a [FAT16 or FAT32](https://en.wikipedia.org/wiki/File_Allocation_Table) type partition on your drive and format it accordingly. Don't forget to set the boot flag. Mount the newly created partition (e.g. `/dev/sdb1`).
+    
+    Then fetch the files from the subdirectory `build/boot-images/syslinux/boot` of you build environment, copy them onto your mounted partition and *unmount it*.
+    
+    For a Linux machine now run: `syslinux --install /dev/sdb1` where `/dev/sdb1` is the device name of your target partition (see above, change if necessary).
+3. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
 
 ## Booting from network via PXE
