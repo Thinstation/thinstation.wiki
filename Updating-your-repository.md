@@ -14,6 +14,7 @@ Then enter these lines:
 This could take some time, depending on your internet connection and the activity of Thinstation development since your last update. After Git has finished you are free to reenter the chroot environment (`./setup-chroot`), restore your config files and continue development.
 
 **Please note**: Copying config files around is not necessary if you created a new Git branch for your local changes (e.g. on config files). This is highly advisable, but outside the scope of this wiki. You can learn more about this topic from the [Git] homepage.
+[Git]: https://git-scm.com/
 
 ## Changing to a newer branch
 From time to time, a new [Thinstation branch][tsbranches] (e.g. `5.5-Stable`) emerges. If you want to jump to a  branch that was not a part of your [[original clone|Getting-Started-with-Thinstation#cloning-the-thinstation-git-repository]], you can use the following commands to do so.
