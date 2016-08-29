@@ -20,11 +20,13 @@ This could take some time, depending on your internet connection and the activit
 From time to time, a new [Thinstation branch][tsbranches] (e.g. `5.5-Stable`) emerges. If you want to jump to a  branch that was not a part of your [[original clone|Getting-Started-with-Thinstation#cloning-the-thinstation-git-repository]], you can use the following commands to do so.
 
     git fetch origin <Branch Name>:<Branch Name>
+    git branch --set-upstream-to=origin/<Branch Name> <Branch Name>
     git checkout <Branch Name>
 
 For example
 
     git fetch origin 5.5-Stable:5.5-Stable
+    git branch --set-upstream-to=origin/5.5-Stable 5.5-Stable
     git checkout 5.5-Stable
 
 You might also need to make sure your working area is compatible with a “factory reset”. Make sure all your changes are backed-up, then nuke your checkout like this.  
