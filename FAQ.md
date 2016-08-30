@@ -9,63 +9,11 @@ functionality or security.
 
 > Any trademark belongs to the respective owners.
 
-## What is Thinstation
-
-Thinstation is a basic and small yet very powerful Open Source "thin
-client" operating system and some programs which make it possible to
-connect to servers via a network. Thinstation is mainly intended for
-office, company or department use. Being a private individual with just
-one PC you will have little use for Thinstation.
-
-Thinstation is based on Linux, but users may actually never see Linux at
-all if you decide to connect directly to a Microsoft Windows server, a
-Citrix server or a Unix server. The user will feel he/she connects
-directly to the server. But if you want to, you can have a Linux
-interface - a openbox or icewm window manager to be exact.
-
-Thinstation also supports a MS Windows-only environment and REQUIRES NO
-UNIX/Linux KNOWLEDGE (but it doesn't harm :-).
-
-Thinstation runs on ordinary PC hardware (x86) and is based on Linux,
-which itself is Open Source and free. You may either reuse older
-computers or save a lot of time on workstation administration. Or both!
-An old Pentium-II with 64 MB RAM or better will be a perfectly useful
-workstation. And you don't need a hard disk - you can boot off the
-network and even have a fairly silent workstation. Actually this is the
-typical use case.
-
-But even with brand new hardware Thinstation is advantageous, saving a
-lot of administration time (I personally did assamble a new small
-mini-itx PC from its individual boxed components AND connected to Word
-on a Windows server within 19 minutes!). You can save money too, as you
-can just buy entry level computers and still have fast program execution
-(as your server permits). With a new diskless PC without CPU and PSU
-fans you may have a powerful and completely silent workstation (and cool
-too, if you have to think about air conditioning expenses).
-
-### Thinstation is able to connect to
-
--   Citrix servers using the ICA protocol
--   Microsoft Windows Servers using the RDP protocol by rdesktop,
-    freeRDP or nxclient (Windows NT4TSE, W2k Server, W2k3 Server, W2k8,
-    even XP or 7 as single user only)
--   Tarantella servers
--   Unix servers running X or NX (NX highly recommended)
--   VNC servers
--   Telnet and SSH (Secure SHell) servers
-
-You just need a decent server for the users. An ordinary quality PC with
-a \~2 GHz/"2000+" cpu and 1-1.5 GB ram will easily support \~20 users on
-a Windows server with e-mail and Word/Excel or any similar typical
-applications. A couple of cores doesn't harm nor does more RAM. However,
-Thinstation will not work well with Auto-CAD/3D Studio Max or other
-heavy duty graphical or multimedia programs.
-
 ### Thinstation features
 
 -   Linux kernel 3.4 (this is a moving target so this info may already
     be outdated)
--   XOrg 7.6 (moving target too).
+-   XOrg 7.7 (moving target too).
 -   Boot media: etherboot, pxe, CD, hard disk, compact flash
 -   Small image size - typically 30-50 MB or larger with client side web
     browsers
@@ -94,8 +42,7 @@ heavy duty graphical or multimedia programs.
 
 -   i686 class CPU with 64 MB RAM or better.
 -   NIC: Anything supported by the current Linux kernel.
--   VGA: VESA. Who needs more for a terminal anyway? OK then - anything
-    supported by the current X.org version (and that's a lot).
+-   VGA: VESA and anything supported by the current X.org version.
 
 ### Where does Thinstation come from
 
