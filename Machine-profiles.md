@@ -20,7 +20,7 @@ The `machine` directive  abstracts `firmware`, `module` and even `package` direc
 **Short summary:** Create a “fat” boot image, boot it and note which kernel modules were loaded.
 
 1. Uncomment (or add) `package extensions` and `package extensions-x` in `build.conf`, as well as any potential X.org targets (`package xorg7-*`) that may be used by a platform.
-2. Build using the command `./build --allmodules`. This generates a rather big image with everything driverwise.
+2. Build using the command `./build --allmodules`. This generates a rather big image (> 200 MiB) with everything driverwise.
 3. [[Boot|Deployment]] the client with this image (see note below if you have problems) and run `/bin/hwlister.sh`. This will generate one, two or three files:
   - `module.list` (always), 
   - `vbe_modes.list` (probably) and
@@ -31,7 +31,7 @@ The `machine` directive  abstracts `firmware`, `module` and even `package` direc
 
 You probably will want to edit `build.conf` and remove `package extensions` afterwards. Remember to omit `--allmodules` on your next build.
 
-**Note:** The above image includes X.org, has more than 200 MiB in size and boots only if your thin client has at least 512 MiB of RAM. If your thin clients have at least 128 MiB of RAM you can still use an image without X.org. Replace step 1 from above with:
+**Note:** Since the above image includes X.org it requires your thin client to have at least 512 MiB of RAM. If your thin clients have less RAM, but at least 128 MiB, you can still use an image *without* X.org. Replace step 1 from above with:
 
     cd /build
     cp conf/hwlister/* .
