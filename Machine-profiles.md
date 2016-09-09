@@ -31,7 +31,7 @@ The `machine` directive  abstracts `firmware`, `module` and even `package` direc
 
 You probably will want to edit `build.conf` and remove `package extensions` afterwards. Remember to omit `--allmodules` on your next build.
 
-**Note:** The above image includes X.org, has more than 200 MiB in size and boots only if your thin client has at least 512 MiB of RAM. If you don’t meet that requirement you can create an image without X.org. Instead of step 1 above please do the following:
+**Note:** The above image includes X.org, has more than 200 MiB in size and boots only if your thin client has at least 512 MiB of RAM. If your thin clients have at least 128 MiB of RAM you can still use an image without X.org. Replace step 1 from above with:
 
     cd /build
     cp conf/hwlister/* .
