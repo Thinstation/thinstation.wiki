@@ -70,42 +70,57 @@ To avoid problems afterwards, it is best to reset the build environment
 
 before you start with the rebase.
 
+Sometimes you want to tranfer a commit from one branch to another without merging the two branches. Enter (checkout) the destination branch first. Then
+
+    git cherry-pick commit-ID
+
+This is called **“cherry picking”** and will create a new commit by default.
+
 ## Example use of config branches
 Let’s assume you have a powerful development workstation but pretty slow thin clients. For this reason you may *prefer developping and testing your software configuration within a virtual machine*. Only after everything is working as expected in the virtual machine you switch to using real hardware (thin clients).
 
 This could be achieved like this:
 
-1. Start by creating a new config branch (e.g. called `software` or `rdp-client`) on top of the latest Thinstation stable system branch.
+1. Start by creating a new config branch (e.g. called `vbox`) on top of the latest Thinstation stable system branch.
 
         o--o--o  5.5-Stable
                \
-                 software
+                 vbox
 
-2. Depending on your desktop virtualization software (VMware or VirtualBox) tune to the appropriate machine profile and make a first commit. Then develop until finished und make commits whenever you want.
-
-        o--o--o  5.5-Stable
-               \
-                o--o--o--o software
-
-3. Now create a second config branch (e.g. called `hardware`). Switch the machine profile and test. If necessary fix remaining issues. Then commit your changed files.
+2. Depending on your desktop virtualization software (VMware or VirtualBox) tune to the appropriate machine profile and make a first commit. Then develop until you are satisfied with the user facing software configuration. Make commits whenever appropriate.
 
         o--o--o  5.5-Stable
                \
-                o--o--o--o software
+                o--o--o--o vbox
+
+3. Now create a second config branch (e.g. called `myclient`). Switch the machine profile and test. If necessary fix remaining issues. Then commit your changed files.
+
+        o--o--o  5.5-Stable
+               \
+                o--o--o--o vbox
                           \
-                           o--o hardware
+                           o--o myclient
 
-4. If you need to change your software configuration, switch to the branch `software` before developing.
+  Which is equivalent to:
 
-        git checkout software     # note the missing -b
+        o--o--o  5.5-Stable
+               \
+                o--o--o--o--o--o myclient
+                          \
+                           vbox
+
+4. If you need to change your software configuration, switch to the branch `vbox` before developing.
+
+        git checkout vbox     # note the missing -b
         git add …
         git commit
         o--o--o  5.5-Stable
                \
-                o--o--o--o--o software
+                o--o--o--o--o--o myclient
                           \
-                           o--o hardware
+                           o vbox
 
-5. Finally rebase hardware onto software:
+5. Finally cherry-pick (i.e. transfer) the most recent commit into myclient:
 
-        git rebase hardware software
+        git checkout myclient
+        git cherry-pick vbox
