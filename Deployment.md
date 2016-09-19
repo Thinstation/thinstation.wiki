@@ -14,7 +14,7 @@ A comparison:
 Medium  | CD/DVD | removable media | internal storage devices | network 
 :-------|:---------|:--------------------------|:-----------------|:----
 **Initial setup effort** | very low | low | medium | (very) high 
-**effort of boot image update** | medium | medium | high | low 
+**effort of boot image update** | medium | medium | high ([[low|Using-the-hdupdate-package]]) | low 
 **massive parallel booting** | no problem | no problem | no problem | network bottleneck 
 
 No matter which way you deploy Thinstation you can always [[fetch configuration files|Configuration#boot-time-configuration]] through the network.
@@ -39,7 +39,7 @@ If you plan to boot from either removable media or internal storage devices you 
 ### Pros and Cons
 **Pro:** little setup required (only BIOS/UEFI); reliable boot process; scales (works) well for lots of thin clients if you have a stable boot image in place
 
-**Con:** tediuous process of writing the boot image to the drive (USB stick, Compact Flash card, SD card, hard disk)
+**Con:** tediuous process of writing the boot image to the drive (USB stick, Compact Flash card, SD card, hard disk) – To avoid this [[use hdupdate|Using-the-hdupdate-package]].
 
 ### How to
 1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation.
