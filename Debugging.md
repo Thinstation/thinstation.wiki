@@ -156,25 +156,25 @@ have finished.
 ## Where to find information
 The main log files for Thinstation are found in the `/var/log` directory.
 
--   **/var/log/boot.log** contains the Thinstation specific debug
+-   `/var/log/boot.log` contains the Thinstation specific debug
     messages
--   **/var/log/messages** contains the kernel information & degug
+-   `/var/log/messages` contains the kernel information & degug
     messages (and can be quite big)
--   **/var/log/XOrg.0.log** contains the X Window system log, if you
+-   `/var/log/XOrg.0.log` contains the X Window system log, if you
     have already started a graphical system. eg. rdesktop, icewm, etc.
     (also quite big)
 
 What has been picked up from the various thinstation.con<files> can be found in:
 
--   **/etc/thinstation.defaults** contains the contents of
+-   `/etc/thinstation.defaults` contains the contents of
     thinstation.conf.buildtime
--   **/thinstation.buildtime** contains the contents of
+-   `/thinstation.buildtime` contains the contents of
     thinstation.conf.buildtime when built via a TSoM
--   **/etc/thinstation.network** contains the contents of
+-   `/etc/thinstation.network` contains the contents of
     thinstation.conf.network (and other associated network files)
--   **/etc/thinstation.user** contains the contents of
+-   `/etc/thinstation.user` contains the contents of
     thinstation.conf.user
--   **/etc/thinstation.runtime** contains the TS calculated settings
+-   `/etc/thinstation.runtime` contains the TS calculated settings
 
 To look at these files you will need to [get to a console](Console) or use a filemanager.
 
