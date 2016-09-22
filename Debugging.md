@@ -59,15 +59,15 @@ You have been trying to start an application that uses the X Window system and t
 
 As you have AUTOSTART=On, it tries to restart it, so firstly you will need to turn off autostart. In your thinstation.conf<whatever> file set
 
-`AUTOSTART=Off`\
-`SESSION_x_AUTOSTART=Off`
+    `AUTOSTART=Off`
+    `SESSION_x_AUTOSTART=Off`
 
 then continue as per the next topic...
 
 ### I select my application, the screen blinks and I return to the menu
 You have been trying to start an application that uses the X Window system and this has been unable to start.
 
-[Get to a console](Console) and look at the var/log/boot.log file.
+Press Ctrl+Alt+F2 to get a console and look at the var/log/boot.log file.
 
 ### USB drives not auto mounting
 The first thing to check is your build.conf, make sure these two lines are uncommented
