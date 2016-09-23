@@ -27,11 +27,14 @@ The `machine` directive  abstracts `firmware`, `module` and even `package` direc
   - `firmware.list` (maybe).
 4. If you are running a TFTP server with writable root, they’ll automatically get uploaded. Otherwise they’ll be in `/` on the Thinstation client and you’ll have to transfer them manually by a USB stick or network.
 5. On your build computer, go to the `thinstation/build/machine` directory, create a new subdirectory (e.g. `myPC`) and put the above files there.
-6. If you want to include a certain X.org driver in your machine profile, you have to create a `package.list` file containing the appropriate `package` line.
+6. If you want to include a certain X.org driver in your machine profile, you have to create a `package.list` file containing the appropriate `package` line in your new machine profile directory (see 5.).
 
-You probably will want to edit `build.conf` and remove `package extensions` afterwards. Remember to omit `--allmodules` on your next build.
+You probably will want to edit `build.conf` and deactivate `package extensions` afterwards. Remember to omit `--allmodules` on your next build.
 
 **Note:** Since the above image includes X.org it requires your thin client to have at least 512 MiB of RAM. If your thin clients have less RAM, but at least 128 MiB, you can still use an image *without* X.org. Replace step 1 from above with:
 
     cd /build
     cp conf/hwlister/* .
+
+## Advanced usage
+If you create a directory `etc` in your machine profile directory and put arbitrary files in it, these files will be copied into the initial ramdisk under `/etc`. This mechanism can be used as a shortcut for configuration so that you don’t have to create a new package just for a few config files in `/etc`. See machine profile `NT-A3500` for an example.
