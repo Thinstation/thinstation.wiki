@@ -31,10 +31,13 @@ The `machine` directive  abstracts `firmware`, `module` and even `package` direc
 
 You probably will want to edit `build.conf` and deactivate `package extensions` afterwards. Remember to omit `--allmodules` on your next build.
 
-**Note:** Since the above image includes X.org it requires your thin client to have at least 512 MiB of RAM. If your thin clients have less RAM, but at least 128 MiB, you can still use an image *without* X.org. Replace step 1 from above with:
+## Special case: Systems with less than 512 MiB of RAM
+Since the above image includes X it requires your thin client to have at least 512 MiB of RAM. If your thin clients have less RAM (but at least 128 MiB) you can still use an image *without* X. Replace step 1 from above with:
 
     cd /build
     cp conf/hwlister/* .
+
+Be aware of the fact that some kernel modules necessary for running X (e.g. `i915` for Intel graphics devices) will not be loaded if X is not currently running (like in this case). So if you create a machine profile in text only mode you will have to add such modules to the newly created machine profile manually. Otherwise you will not be able to run X properly with this profile. Use this method at your own risk!
 
 ## Advanced usage
 If you create a directory `etc` in your machine profile directory and put arbitrary files in it, these files will be copied into the initial ramdisk under `/etc`. This mechanism can be used as a shortcut for configuration so that you don’t have to create a new package just for a few config files in `/etc`. See machine profile `NT-A3500` for an example.
