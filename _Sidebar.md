@@ -1,6 +1,8 @@
 # Basics
 - [[Getting started|Getting-Started-with-Thinstation]]
 - [[Configuration]]
+  - [[build.conf|build.conf]]
+  - [[thinstation.conf|thinstation.conf]]
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
 - [[Updating Thinstation|Updating-your-repository]]
