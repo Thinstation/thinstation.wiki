@@ -6,9 +6,11 @@
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
 - [[Updating Thinstation|Updating-your-repository]]
+- [[Debugging]]
 - [[FAQ]]
 
-# Advanced topics
-- [[Debugging]]
-- [[Using Git|Using-Git]]
+# Using …
+- [[Git|Using-Git]]
 - [[hdupdate|Using-the-hdupdate-package]]
+- [[Printers|Printer-configuration]]
+- [[Smartcards|Smart-Cards]]
