@@ -1,0 +1,116 @@
+## Motivation
+Let’s assume you want to **include a new application** or a set of special configuration files into Thinstation. For this purpose it is better to create a new package than patching an existing one (already included in Thinstation).
+
+Your newly created package – let’s call it `mypackage` – can be used like an existing one: Simply insert
+
+    package mypackage
+
+into `build.conf`.
+
+**For the impatient:** There is a package called `template` serving as a template for creating your own packages.
+
+## What is a package?
+Technically spoken a package is a **subdirectory of `/build/packages`** containing a set of **directories**
+
+- `bin` for all user facing executables,
+- `build/conf` for Thinstation build configuration,
+- `etc` for your application’s global configuration,
+- `etc/cmd` for startup scripts,
+- `etc/init.d` for initialization scripts,
+- `etc/rc5.d` for a symlink to the latter,
+- `lib` for library files and
+- `lib/menu` for menu entries.
+
+To see where to put your new files read on.
+
+## Dependencies
+to other packages are defined by listing these packages (one per line, `base` should always be listed) in the file `dependencies`.
+
+## Compiling
+If you need to compile your application please refer to [`README.md`](https://github.com/Thinstation/thinstation/blob/master/README.md).
+
+## Configuration
+If you need to add new configuration variables for your package, please add a file `build/conf/99mypackage`. Define the variables in it and comment them verbosely.
+
+This file will be part of the `thinstation.conf.sample` file. Replace 99 with a lower number if you want your variables to appear earlier in `thinstation.conf.sample`.
+
+## Initialization
+To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` postfix, in our example `mypackage.init`. You can use all variables defined in `thinstation.conf.*` files in this script.
+
+Example:
+
+```shell
+#! /bin/sh
+
+. /etc/thinstation.global
+
+case "$1" in
+  init)
+    # run during boot (if symlinked from /etc/rc5.d)
+    if ! pkg_initialized $PACKAGE; then
+      # Your startup instructions go here
+      pkg_set_init_flag $PACKAGE
+    fi
+    ;;
+  console)
+    ;;
+  window)
+    ;;
+  fullscreen)
+    ;;
+  help)
+    echo "Usage: $0 init"
+    ;;
+  *)
+    exit 1
+    ;;
+esac
+
+exit 0
+```
+
+Your script needs to be linked from `etc/rc5.d` like this:
+
+    cd etc/rc5.d
+    ln -s ../init.d/mypackage.init S10mypackage
+
+Replace 10 by a *higher* number if you want your package to be initialized *later* in the boot process.
+
+If you don’t need to do any *special* initialization for your application, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
+
+    cd mypackage/etc/init.d
+    ln -s /etc/thinstation.packages mypackage   # or alternatively
+    ln -s /etc/thinstation.console mypackage
+
+## Startup
+If you use a symlink for initialization (see previous section) then it is necessary to define the exact command for starting your application. This is done in form of shell variable definitions. There can be several files in `etc/cmd`:
+
+- `mypackage.global` This is the *default* file if no others are supplied and is **always required**.
+
+        CMD_GLOBAL="application"
+
+- `mypackage.console` (Optional) Define how to start your application from the console.
+- `mypackage.fullscreen` (Optional) Define how to start your application fullscreen.
+
+        CMD_FULLSCREEN="application --FULLSCREEN"
+
+- `mypackage.menu` (Optional) Define how to start your application from replimenu.
+- `mypackage.window` (Optional) Define how to start your application in an ordinary window.
+
+        CMD_WINDOW="application"
+
+
+## Console (text mode) applications
+If your application runs in text mode, then you should create an empty file in `etc/console`:
+
+    touch etc/console/mypackage
+
+## Libraries
+go into `lib`.
+
+## Menu entries
+for Openbox or IceWM can be defined in the file `lib/menu/mypackage` like this:
+
+    package="mypackage"; needs="x11"; title="Example application"; command="application"
+    package="mypackage"; needs="x11"; title="Example application (fullscreen)"; command="application --FULLSCREEN"
+
