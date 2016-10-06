@@ -24,7 +24,7 @@ Technically spoken a package is a **subdirectory of `/build/packages`** containi
 To see where to put your new files read on.
 
 ## Dependencies
-to other packages are defined by listing these packages (one per line, `base` should always be listed) in the file `dependencies`.
+to other packages are defined by listing these packages (one per line, `base` should always be listed) in the file `dependencies` located in the package’s root directory.
 
 ## Compiling
 If you need to compile your application please refer to [`README.md`](https://github.com/Thinstation/thinstation/blob/master/README.md).
