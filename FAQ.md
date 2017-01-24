@@ -390,7 +390,7 @@ Due to the number of different software packages involved in
 Thinstation, this is a topic that requires it's own
 [[Section|Debugging]].
 
-## How does a thinstation thinclient get bootet?
+## How does a thinstation thinclient get booted?
 1. The kernel gets loaded.
 2. The kernel loads initrd and starts from it.
 3. Busybox init process gets started -- `/etc/inittab`
