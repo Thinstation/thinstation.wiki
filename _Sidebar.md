@@ -1,16 +1,16 @@
 # Basics
-- [[Getting started|Getting-Started-with-Thinstation]]
+- [[Getting started|Getting-Started-with-ThinStation]]
 - [[Configuration]]
   - [[build.conf|build.conf]]
   - [[thinstation.conf|thinstation.conf]]
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
-- [[Updating Thinstation|Updating-your-repository]]
+- [[Updating ThinStation|Updating-your-repository]]
 - [[Debugging]]
 - [[FAQ]]
 
 # Using …
-- [[Git with Thinstation|Using-Git]]
+- [[Git with ThinStation|Using-Git]]
 - [[hdupdate|Using-the-hdupdate-package]]
 - [[Printers|Printer-configuration]]
 - [[Smartcards|Smart-Cards]]

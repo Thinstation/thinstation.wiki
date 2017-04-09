@@ -1,5 +1,5 @@
 ## Motivation
-Let’s assume you want to **include a new application** or a set of special configuration files into Thinstation. For this purpose it is better to create a new package than patching an existing one (already included in Thinstation).
+Let’s assume you want to **include a new application** or a set of special configuration files into ThinStation. For this purpose it is better to create a new package than patching an existing one (already included in ThinStation).
 
 Your newly created package – let’s call it `mypackage` – can be used like an existing one: Simply insert
 
@@ -13,7 +13,7 @@ into `build.conf`.
 Technically spoken a package is a **subdirectory of `/build/packages`** containing a set of **directories**
 
 - `bin` for all user facing executables,
-- `build/conf` for Thinstation build configuration,
+- `build/conf` for ThinStation build configuration,
 - `etc` for your application’s global configuration,
 - `etc/cmd` for startup scripts,
 - `etc/init.d` for initialization scripts,

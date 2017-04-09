@@ -1,4 +1,4 @@
-Thinstation is a linux distribution with a large number of application packages, so the task of identifying problems when they occur can be a complex process.
+ThinStation is a linux distribution with a large number of application packages, so the task of identifying problems when they occur can be a complex process.
 
 Googling and searching the mailing lists is the first point of call. You'd be surprised how many questions have been asked & answered before.
 
@@ -12,7 +12,7 @@ Questions on installation & setup (including which drivers to use or settings fo
 Throughout this section, you may be asked to look at various log files. If you are unable to start your desktop (or don't use one), you won't be able to use any gui tools, so you will need to [get to a console](Console).
 
 ## Common Symptoms
-This is a list of common symptoms that people encounter. It may help you work out what to do, if not you will need to look at [Thinstation doesn't start, so how can I see the debug information?](Debugging).
+This is a list of common symptoms that people encounter. It may help you work out what to do, if not you will need to look at [ThinStation doesn't start, so how can I see the debug information?](Debugging).
 
 ### DHCP server not found! Network not initialized
 This error has probably occurred because you haven't got the correct module loaded for your network card
@@ -23,7 +23,7 @@ If the workstation can't recognise your network card of find your network (maybe
 `This error has probably occurred because you haven't got the correct module loaded for your network card.`
 `Debug not enabled, boot halted`
 
-As the messages indicate, **Thinstation** stops. Thee easiest fix is to make sure that you included the correct module for your network card, but you may not find it that easy to determine.
+As the messages indicate, **ThinStation** stops. Thee easiest fix is to make sure that you included the correct module for your network card, but you may not find it that easy to determine.
 
 To try to work out the module/driver for your network card,
 
@@ -41,9 +41,9 @@ If none of this helps, then you may need to
 -   [Include the debug
     package](Debugging)
     and then investigate the issue
--   [Stop Thinstation from halting too
+-   [Stop ThinStation from halting too
     early](Debugging)
--   Setup you **Thinstation** for [non-network
+-   Setup you **ThinStation** for [non-network
     operation](FAQ)
 
 or any combination of the above :-)
@@ -91,8 +91,8 @@ This will pass through any USB devices that show up in /mnt/mnt/usbdevice/ dynam
 ![USB through xfreerdp](http://i.imgur.com/olJtxkN.png)
 
 
-## Thinstation doesn't start, so how can I see the debug information?
-By default, Thinstation will halt if you have a major error (and it doesn't know what to do). When halted you can't look at anything... :-(
+## ThinStation doesn't start, so how can I see the debug information?
+By default, ThinStation will halt if you have a major error (and it doesn't know what to do). When halted you can't look at anything... :-(
 
 So, there are a couple of things that you can do to help it continue to a stage where you are able to gather the information that you need to find out what the problem is.
 
@@ -138,7 +138,7 @@ or play with the setting to get the level of detail you want.
 
 Combinations can be used eg. 12 (8+4) does Kernel and Init messages
 
-### Stop Thinstation from halting too early
+### Stop ThinStation from halting too early
 Rebuild your image with
 
 `param haltonerror false`
@@ -154,9 +154,9 @@ Rebuild your image with
 have finished.
 
 ## Where to find information
-The main log files for Thinstation are found in the `/var/log` directory.
+The main log files for ThinStation are found in the `/var/log` directory.
 
--   `/var/log/boot.log` contains the Thinstation specific debug
+-   `/var/log/boot.log` contains the ThinStation specific debug
     messages
 -   `/var/log/messages` contains the kernel information & degug
     messages (and can be quite big)

@@ -3,13 +3,13 @@
 > Neither this author nor the project contributors are in any way
 responsible for physical, financial, moral or any other type of damage
 incurred by following the suggestions in this text or using the
-programs. Both this document and the Thinstation program and supporting
+programs. Both this document and the ThinStation program and supporting
 programs are presented "as is" without any warranty concerning
 functionality or security.
 
 > Any trademark belongs to the respective owners.
 
-### Thinstation features
+### ThinStation features
 
 -   Linux kernel 4.6 (this is a moving target so this info may already
     be outdated)
@@ -44,17 +44,17 @@ functionality or security.
 -   NIC: Anything supported by the current Linux kernel.
 -   VGA: VESA and anything supported by the current X.org version.
 
-### Where does Thinstation come from
+### Where does ThinStation come from
 
-Thinstation was founded by Miles Roper as a fork from Francisco Castro's
-Netstation project. With Thinstation 2.0 not much original code resides,
+ThinStation was founded by Miles Roper as a fork from Francisco Castro's
+Netstation project. With ThinStation 2.0 not much original code resides,
 but the concept does. Trevor Batley took over from Miles and from TS-5.x
 Don Cupp Jr. is lead. If this project interests you, so might PXES
 (another Netstation fork) and Diet PC by Paul Whittaker.
 
-### Where to get Thinstation and more information
+### Where to get ThinStation and more information
 
-Thinstation is hosted by www.sourceforge.net as
+ThinStation is hosted by www.sourceforge.net as
 thinstation.sourceforge.net. You'll find two mailing lists there. You
 may download both precompiled images (for use in MS Windows-only
 environments), a fully configurable Linux version and the entire source
@@ -66,7 +66,7 @@ Please press Ctrl Alt F2.
 
 ### boot without a network:
 
-If you want to boot a workstation running **Thinstation** without a
+If you want to boot a workstation running **ThinStation** without a
 network or possibly without the dhcp and/or tftp servers (for network
 configuration files), please see the [Network
 Related](Conf_Example#Network_Related "wikilink") example configuration
@@ -155,7 +155,7 @@ Copy the files in boot-images/syslinux to the storage media and run
 `syslinux /dev/`<device>
 
 More info on [syslinux](http://syslinux.zytor.com/faq.php)\
-Lars Karlslund has contributed a Thinstation [Compact Flash card +
+Lars Karlslund has contributed a ThinStation [Compact Flash card +
 syslinux boot HOWTO](http://thinstation.sourceforge.net/CF-HOWTO.html)
 
 ***loadlin:***
@@ -171,7 +171,7 @@ More on [loadlin](http://en.wikipedia.org/wiki/Loadlin)
 
 ### PKG packages
 
-PKGs are plain Thinstation packages in tgz format that is added after
+PKGs are plain ThinStation packages in tgz format that is added after
 boot of the core system. This allows you to keep the image size small
 and only load packages when you need them (controlled by the
 *thinstation.conf<something>* files. You may load PKGs both from the
@@ -179,7 +179,7 @@ TFTPD and from local media. Most packages may be PKGs. The environment
 variable **PKG\_PATH** in build.conf will let you set a subdirectory to
 store the.pkg files.
 
-Configuring Thinstation
+Configuring ThinStation
 -----------------------
 
 All client configuration is done in a *thinstation.conf<something>*
@@ -253,10 +253,10 @@ address-specific conf file. A few notes about this process:
     one read).
 -   All conf files EXCEPT *thinstation.conf.buildtime* and
     *thinstation.conf.user* are stored on the network:
-    -   *thinstation.conf.buildtime* is part of the Thinstation
+    -   *thinstation.conf.buildtime* is part of the ThinStation
         distribution; it only gets read when the boot image is first
         created. The directives in this file, if included, become the
-        defaults for Thinstation, but will likely be overridden by any
+        defaults for ThinStation, but will likely be overridden by any
         of the other conf files.
     -   *thinstaion.conf.user* is stored on local media (e.g., the hard
         drive of the client computer with the path
@@ -290,7 +290,7 @@ address-specific conf file. A few notes about this process:
 DHCP and TFTP Server configuration
 ----------------------------------
 
-Thinstation normally needs (at least) three servers to work: a DHCP, a
+ThinStation normally needs (at least) three servers to work: a DHCP, a
 TFTP server and one or more application server(s). These may very well
 be the very same computer hardware. But if you boot from local media you
 can avoid the DHCP and/or TFTP server.\
@@ -387,7 +387,7 @@ So how do we find out what has happened and really discover the problem
 (and hopefully the fix)?
 
 Due to the number of different software packages involved in
-Thinstation, this is a topic that requires it's own
+ThinStation, this is a topic that requires it's own
 [[Section|Debugging]].
 
 ## How does a thinstation thinclient get booted?
@@ -399,7 +399,7 @@ Thinstation, this is a topic that requires it's own
 6. `/etc/profile` starts xinit for X GUI.
 7. Window manager comes up.
 
-## Booting Thinstation
+## Booting ThinStation
 
 
 ### Can I have individual configuration files for different clients?
@@ -412,7 +412,7 @@ file named *thinstation.conf-<ip address>* (e.g.
 (e.g. *thinstation.conf-12AB34CD56EF*).
 
 A file just named *thinstation.conf.network* will be the default
-configuration for all Thinstations.
+configuration for all ThinStations.
 
 If you have made a *thinstation.hosts* file (which maps MAC addresses to
 host names) you can name the configuration file
@@ -452,7 +452,7 @@ have put your pxe files in the appropriate directory.
 Sure. Make a small DOS (FAT12 or FAT16) partition and use loadlin or
 [syslinux](http://syslinux.zytor.com/) to boot (loadlin is simple,
 syslinux offers more candy). See [How to install
-Thinstation](FAQ#How_to_install_Thinstation "wikilink").
+ThinStation](FAQ#How_to_install_ThinStation "wikilink").
 
 #### How much disk space do I need then?
 
@@ -467,7 +467,7 @@ boot HOWTO](http://thinstation.sourceforge.net/CF-HOWTO.html).
 
 ### Can I boot off a CD (KNOPPIX style)?
 
-Yes. That's what the Thinstation boot CD does! You can use Thinstation
+Yes. That's what the ThinStation boot CD does! You can use ThinStation
 without ever touching your PC's harddisk.
 
 ### Can I boot off a CD if my BIOS/CD doesn't support boot?
@@ -489,7 +489,7 @@ Follow the instructions on that site to make a net bootable floppy.
 
 Yes, but it requires booting from local media.
 
-If you don't need any reconfiguration of Thinstation once it is built,
+If you don't need any reconfiguration of ThinStation once it is built,
 you just hardwire all configuration within *thinstation.conf.buildtime*
 (ensure that you have NET\_FILE\_ENABLED=Off to avoid looking for
 configs from the server).
@@ -531,7 +531,7 @@ thinstation.conf:\
 
 -   To: X\_MOUSE\_PROTOCOL="IMPS/2"
 
-Remember to hard reboot your Thinstation afterwards
+Remember to hard reboot your ThinStation afterwards
 
 ### How do I get my USB mouse to work?
 
@@ -539,7 +539,7 @@ You will need to use X\_MOUSE\_DEVICE=/dev/input/mice in
 *thinstation.conf* to support a USB mouse, in addition to including the
 "usb-hid" in *build.conf*.
 
-### The Thinstation X server doesn't start - it keeps on trying and trying.
+### The ThinStation X server doesn't start - it keeps on trying and trying.
 
 First make sure you have setup the mouse correctly. A misconfigured
 mouse can prevent X from starting! Go figure...
@@ -553,10 +553,10 @@ don't know). X servers can be very picky about this!
 If you have trouble finding the right modes, have a look at
 <http://www.ibiblio.org/pub/Linux/docs/HOWTO/XFree86-Video-Timings-HOWTO>
 
-### My BFG9000-Pro mk. III-c (or whatever) graphics card ain't supported by Thinstation. But XOrg 6.9 supports it!
+### My BFG9000-Pro mk. III-c (or whatever) graphics card ain't supported by ThinStation. But XOrg 6.9 supports it!
 
 If there is a driver for for your video card and it is for the same XOrg
-version as Thinstation uses (currently 6.9) and if it is compiled with
+version as ThinStation uses (currently 6.9) and if it is compiled with
 GCC 2.95 (this is becoming uncommon), then support it yourself :-)
 
 Create the directory structure
@@ -586,7 +586,7 @@ Often you see thin client users confusing their local floppy and CD-ROM
 drive with the servers drives.
 
 To get around this issue, you simply have to activate Samba support in
-Thinstation and add the following to the MS Windows server logon script:
+ThinStation and add the following to the MS Windows server logon script:
 
 net use a: \\\\%CLIENTNAME%\\floppy net use d: \\\\%CLIENTNAME%\\cdrom
 
@@ -655,8 +655,8 @@ NT4TSE and Windows 2000 Server only support 8 bit (256) colors. Windows
 colors. Make sure to have a "-a 24" or "-a 16" as command line option in
 *thinstation.conf*.
 
-However, make sure you run the Thinstation client at at least 16 bit
-color. You may get strange results if both the Thinstation client and
+However, make sure you run the ThinStation client at at least 16 bit
+color. You may get strange results if both the ThinStation client and
 the MS Windows server use 8 bit color maps (more info
 [below](#Psychadelic "wikilink")).
 
@@ -665,10 +665,10 @@ Windows 2003 support sound redirect (if configured properly). Use the
 
 ### Psychadelic colors when using 8 bit colors with RDP (rdesktop)
 
-This happens when both the Thinstation client and rdesktop is configured
+This happens when both the ThinStation client and rdesktop is configured
 to use 8 bit color. The problem is that with that few colors (256), a
 palette is used to define the color scheme, and this has to be share
-among all applications. The solution is to run the Thinstation client in
+among all applications. The solution is to run the ThinStation client in
 either 15, 16 or 24 bit color depth.
 
 ### Faulty keyboard layout with MS Windows server using RDP (rdesktop)
@@ -692,7 +692,7 @@ McKeever for this one.
 Well, that would be illegal.
 
 In order to connect with terminal services to your Windows server from
-Thinstation, each client must have:
+ThinStation, each client must have:
 
 A CAL (Client Access Licence - you get 5 or 10 CALs for "free" with the
 MS server licence).
@@ -706,7 +706,7 @@ answer:
 Also, Brian Madden has a good page on [Windows 2003
 licensing](http://www.brianmadden.com/content/content.asp?id=154).
 
-So, using Thinstation you save:
+So, using ThinStation you save:
 
 -   The money for the client operating system itself (you just have to
     pay for the CAL and the TS-CAL)
@@ -716,11 +716,11 @@ So, using Thinstation you save:
 
 Add `param icaencryption true` to *build.conf* and `ICA_ENCRYPTION="RC5 (128 bit)"` to a *thinstation.conf*.
 
-## Thinstation as a Workstation
+## ThinStation as a Workstation
 
-### Can Thinstation be a light Linux workstation - or how do I get root access?
+### Can ThinStation be a light Linux workstation - or how do I get root access?
 
-Yes, but Thinstation is a minimal thinclient, so you will have very few
+Yes, but ThinStation is a minimal thinclient, so you will have very few
 tools and no compilers etc,.
 
 The standard XWindows interfaces are icewm or blackbox.
@@ -741,7 +741,7 @@ The password is set in *build.conf* (param rootpassword)
 ### Can the clients have a /etc/hosts file the usual unix style?
 
 Yes and no. There is no traditional editable hosts file, but you may
-tweak the Thinstation setup to support the same functionallity.
+tweak the ThinStation setup to support the same functionallity.
 
 Edit the file packages/base/etc/init.d/network at line 283 (just before
 \# Add Mac Address to .conf file) and add:
@@ -774,11 +774,11 @@ This will name the clients bigboss, daffy and donald.
 
 ### What is the group configs about?
 
-Imagine you have a LOT of Thinstations. Some are old Pentium Classics,
+Imagine you have a LOT of ThinStations. Some are old Pentium Classics,
 some are newer and have a printer attached and some have a good VGA and
 large, new monitors.
 
-Instead of making individual *config-files* for all your Thinstations
+Instead of making individual *config-files* for all your ThinStations
 you can group them with *thinstation.hosts* and create a
 *thinstation.conf.group-<group name>* (e.g
 *thinstation.conf.group-printer*). A
@@ -787,7 +787,7 @@ with a different name (as is *thinstation.conf.buildtime*).
 
 Be careful with all these "thinstation.conf" variants: the latest read
 will overrule an earlier read. See [Configuring
-Thinstation](FAQ#Configuring_Thinstation "wikilink")
+ThinStation](FAQ#Configuring_ThinStation "wikilink")
 
 ## Miscellaneous
 
@@ -806,7 +806,7 @@ Search at the parent package's homepage and get better advice. We have
 links to some of them
 [here](http://sourceforge.net/apps/mediawiki/thinstation/index.php?title=Application_Links).
 
-### Can I add my own package to Thinstation?
+### Can I add my own package to ThinStation?
 
 Yes. It requires some Linux/programming skills, though.
 

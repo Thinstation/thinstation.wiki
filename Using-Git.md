@@ -1,13 +1,13 @@
-*Disclaimer: This is not a general Git introdution. Instead this page is geared towards people who only need Git in combination with Thinstation.*
+*Disclaimer: This is not a general Git introdution. Instead this page is geared towards people who only need Git in combination with ThinStation.*
 
 ## Introduction
-[Git](https://git-scm.com/) is the version control system used to develop Thinstation. It allows you to switch to a different version of Thinstation with ease.
+[Git](https://git-scm.com/) is the version control system used to develop ThinStation. It allows you to switch to a different version of ThinStation with ease.
 
-But you can also use Git to efficiently “save” your Thinstation [[configuration files|Configuration]], for example for different types of hardware or software. This gives you the opportunity to return to a known working state if your development is stuck. Last but not least it allows you to elegantly migrate your personal configuration to a new version of Thinstation.
+But you can also use Git to efficiently “save” your ThinStation [[configuration files|Configuration]], for example for different types of hardware or software. This gives you the opportunity to return to a known working state if your development is stuck. Last but not least it allows you to elegantly migrate your personal configuration to a new version of ThinStation.
 
 ## Git related terms and concepts
 ### Linear development
-When you initially cloned Thinstation you created a **“working directory”**. It contains all Thinstation related files and is under Git’s control, i.e. Git watches over all files.
+When you initially cloned ThinStation you created a **“working directory”**. It contains all ThinStation related files and is under Git’s control, i.e. Git watches over all files.
 
 If you changed (files in) the working directory and want to save certain changes, it’s time to create a **“commit”**. That’s a *recursive* snapshot of all *tracked* files in the working directory. Nevertheless only carefully chosen changes (compared to the previous snapshot) will be part the snapshot.
 
@@ -29,11 +29,11 @@ This leads to a linear line of development:
              -> direction of development ->
 
 ### Branched development
-The above is a simple example for a **branch**. Each branch has a *unique* name refering to the newest commit in a series. In Thinstation branches are used for example to develop different major versions of the framework. That’s why you cloned a certain branch from the Thinstation repository (e.g. `5.5-Stable`). Let’s call these branches “**system branches**” for clarity’s sake.
+The above is a simple example for a **branch**. Each branch has a *unique* name refering to the newest commit in a series. In ThinStation branches are used for example to develop different major versions of the framework. That’s why you cloned a certain branch from the ThinStation repository (e.g. `5.5-Stable`). Let’s call these branches “**system branches**” for clarity’s sake.
 
     o--o--o  5.5-Stable (a system branch)
 
-In addition to system branches you can create personal branches to store tuned configuration files. We will call them “**config branches**” here. A config branch starts at a certain well defined commit, typically the newest in a system branch. This reflects the fact that you based your work on top of Thinstation.
+In addition to system branches you can create personal branches to store tuned configuration files. We will call them “**config branches**” here. A config branch starts at a certain well defined commit, typically the newest in a system branch. This reflects the fact that you based your work on top of ThinStation.
 
     git checkout -b mybranch
     git add …
@@ -47,7 +47,7 @@ leads to
            \
             o--o  mybranch (a config branch)
 
-Note that your own “local” branching does not affect system branches at all. “Official” Thinstation development goes on, i.e. system branches continuously grow by new commits. To locally see the latest changes to Thinstation you have to “fetch” them:
+Note that your own “local” branching does not affect system branches at all. “Official” ThinStation development goes on, i.e. system branches continuously grow by new commits. To locally see the latest changes to ThinStation you have to “fetch” them:
 
     git fetch
     o--o--o--o--o--o--o  5.5-Stable
@@ -81,7 +81,7 @@ Let’s assume you have a powerful development workstation but pretty slow thin 
 
 This could be achieved like this:
 
-1. Start by creating a new config branch (e.g. called `vbox`) on top of the latest Thinstation stable system branch.
+1. Start by creating a new config branch (e.g. called `vbox`) on top of the latest ThinStation stable system branch.
 
         o--o--o  5.5-Stable
                \

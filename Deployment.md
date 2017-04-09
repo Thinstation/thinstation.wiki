@@ -1,5 +1,5 @@
 ## Introduction
-You have to decide which **medium** and appropriate **boot loader** a thin client will use to load the Thinstation boot image (“deployment”). You have three options:
+You have to decide which **medium** and appropriate **boot loader** a thin client will use to load the ThinStation boot image (“deployment”). You have three options:
 
 1. [[CD/DVD|Deployment#booting-from-cd]] with [ISOLINUX][]
 2. [[Removable media or internal storage devices|Deployment#booting-with-syslinux]] with [SYSLINUX][]
@@ -17,10 +17,10 @@ Medium  | CD/DVD | removable media | internal storage devices | network
 **effort of boot image update** | medium | medium | high ([[low|Using-the-hdupdate-package]]) | low 
 **massive parallel booting** | no problem | no problem | no problem | network bottleneck 
 
-No matter which way you deploy Thinstation you can always [[fetch configuration files|Configuration#boot-time-configuration]] through the network.
+No matter which way you deploy ThinStation you can always [[fetch configuration files|Configuration#boot-time-configuration]] through the network.
 
 ## Booting from CD
-A very easy way to boot Thinstation is from CD or DVD.
+A very easy way to boot ThinStation is from CD or DVD.
 
 ### Pros and Cons
 **Pro:** little setup required (only BIOS/UEFI); reliable boot process
@@ -28,7 +28,7 @@ A very easy way to boot Thinstation is from CD or DVD.
 **Con:** tedious process of (erasing and) writing an optical medium; does not scale (work well) for lots of thin clients (lots of CDs have to be written)
 
 ### How to
-Set `param bootimages "iso"` in `build.conf` and rebuild Thinstation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application. Now put this CD/DVD into the thin client optical drive and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
+Set `param bootimages "iso"` in `build.conf` and rebuild ThinStation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application. Now put this CD/DVD into the thin client optical drive and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
 
 ## Booting with SYSLINUX
@@ -42,7 +42,7 @@ If you plan to boot from either removable media or internal storage devices you 
 **Con:** tediuous process of writing the boot image to the drive (USB stick, Compact Flash card, SD card, hard disk) – To avoid this [[use hdupdate|Using-the-hdupdate-package]].
 
 ### How to
-1. Set `param bootimages "syslinux"` in `build.conf` and rebuild Thinstation.
+1. Set `param bootimages "syslinux"` in `build.conf` and rebuild ThinStation.
 2. Is your drive *physically* attached to your development system?
   - **Yes**: From inside the chroot environment identify the drive that you want to be bootable.
     `fdisk -l |grep -e "Disk /"`
@@ -59,13 +59,13 @@ If you plan to boot from either removable media or internal storage devices you 
 
 
 ## Booting from network via PXE
-The easiest and most common method of booting Thinstation from network is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting.
+The easiest and most common method of booting ThinStation from network is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting.
 
 
 Although it would be possible to use [GRUB][] or [Etherboot][] for PXE booting, we recommend that you use [PXELINUX][] for two reasons:
 [Etherboot]: http://www.etherboot.org/wiki/start
 
-1. PXELINUX is the most tried and tested way to do it. Thinstation supports it out of the box. 
+1. PXELINUX is the most tried and tested way to do it. ThinStation supports it out of the box. 
 2. PXELINUX has a flexible [configuration mechanism](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).
 
 ### Pros and Cons
@@ -91,18 +91,18 @@ You also need to set up a [TFTP][] file service to deliver
 2. the PXE boot loader configuration files (optional but *very common*),
 3. the Linux kernel (optional but *very common*),
 4. the initial ramdisk ([initrd](https://en.wikipedia.org/wiki/Initrd)) for system boot up (optional but *very common*) and
-5. [[boot time configuration|Configuration#boot-time-configuration]] files for Thinstation thin clients (optional but *common*).
+5. [[boot time configuration|Configuration#boot-time-configuration]] files for ThinStation thin clients (optional but *common*).
 
 Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This needs special configuration of PXELINUX that is not covered here. See [here](http://www.syslinux.org/wiki/index.php/PXELINUX#HTTP_and_FTP) for a starting point.
 
 All of the above files need to reside in the TFTP server root directory (“TFTP root”) tree that is served to thin clients.
 
 ### How to
-1. Set `param bootimages "pxe"` in `build.conf` and rebuild Thinstation.
+1. Set `param bootimages "pxe"` in `build.conf` and rebuild ThinStation.
 2. Copy the following files from the subdirectory `build/boot-images/pxe/boot` of you build environment into your TFTP root directory:
  - `vmlinuz` (Linux kernel)
  - `initrd` (initial ramdisk)
  - and all files and subdirectories in the subdirectory `pxelinux` (PXELINUX configuration files).
 3. Boot your thin client via PXE.
 
-By default all devices booting via PXE will now load your most recent Thinstation boot image. To change that  behaviour please rename the file `pxelinux/default` in your TFTP root directory to something [more appropriate](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).
+By default all devices booting via PXE will now load your most recent ThinStation boot image. To change that  behaviour please rename the file `pxelinux/default` in your TFTP root directory to something [more appropriate](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).

@@ -1,6 +1,6 @@
 ## Introduction
 
-Thinstation can be tailored to a variety of use cases. To allow for a certain degree of flexibility Thinstation can be configured at build time *and optionally* later at boot time. Sometimes you will also want to [[create a new package|Packaging]] for your special configuration files.
+ThinStation can be tailored to a variety of use cases. To allow for a certain degree of flexibility ThinStation can be configured at build time *and optionally* later at boot time. Sometimes you will also want to [[create a new package|Packaging]] for your special configuration files.
 
 
 ## Build time configuration
@@ -8,15 +8,15 @@ The most basic part of build time configuration is about **hardware support**. M
 
 The **applications** included in the boot image are defined in a file called [[build.conf|build.conf]].
 
-Thinstation is typically used to drive a mass of thin clients that share some configuration details. To increase fault tolerance and minimize individual configuration these **common runtime settings** can be **made default at build time** in a file called `thinstation.conf.buildtime` (by default, the name is set in `param defaultconfig`).
+ThinStation is typically used to drive a mass of thin clients that share some configuration details. To increase fault tolerance and minimize individual configuration these **common runtime settings** can be **made default at build time** in a file called `thinstation.conf.buildtime` (by default, the name is set in `param defaultconfig`).
 
-**A word of advise:** Use a sensible `thinstation.conf.buildtime`. If Thinstation somehow fails to find any other config file, all it has to fall back onto is `thinstation.conf.buildtime`, so it better make sense. Make it as simple as possible in the beginning, and then fine tune it and make it more complete once it basically works.
+**A word of advise:** Use a sensible `thinstation.conf.buildtime`. If ThinStation somehow fails to find any other config file, all it has to fall back onto is `thinstation.conf.buildtime`, so it better make sense. Make it as simple as possible in the beginning, and then fine tune it and make it more complete once it basically works.
 
-All files mentioned above need to be located in your `build` directory. You also need to [[rebuild|Getting-Started-with-Thinstation#building-a-boot-image]] the boot image to make changes effective.
+All files mentioned above need to be located in your `build` directory. You also need to [[rebuild|Getting-Started-with-ThinStation#building-a-boot-image]] the boot image to make changes effective.
 
 
 ## Boot time configuration
-To speed up booting for systems and networks that don’t require it, Thinstation clients stick to the default build time configuration (see above) by default.
+To speed up booting for systems and networks that don’t require it, ThinStation clients stick to the default build time configuration (see above) by default.
 
 ### Enabling
 Nevertheless the *default* configuration can be overwritten at *boot* time to allow for a specialized behaviour for each thin client. These settings are delivered through the network (for exception see [[here|Configuration#Notes]]).
@@ -34,7 +34,7 @@ There are three ways of fetching the config files:
 ### Configuration files and their scope
 You can adress several sets of devices:
 
-- **The whole network.** A file named `thinstation.conf.network` will be read by all Thinstation clients. In a file named `thinstation.hosts` you can define a mapping from MAC adresses to hostnames and **groups**.
+- **The whole network.** A file named `thinstation.conf.network` will be read by all ThinStation clients. In a file named `thinstation.hosts` you can define a mapping from MAC adresses to hostnames and **groups**.
 - **A certain group of devices.** All devices that are part of a certain group (see above) will read their matching `thinstation.conf.group-groupname` files (in the order the groups appear in `thinstation.hosts`). Example: `thinstation.conf.group-terminalserver1`
 - **A certain hostname.** A file named `thinstation.conf-hostname` will only be read by the thin client with the exact same hostname, set either via DHCP or `thinstation.hosts`. Example: `thinstation.conf-client1`
 - **A certain IP adress.** A file named `thinstation.conf-IPaddress` will only be read by the thin client with the exact same IP address. Example: `thinstation.conf-192.168.0.55`
@@ -49,14 +49,14 @@ Last but not least: Configuration options will not take effect unless the corres
 
 ## Examples
 
-The following are a set of usage scenarios for a Thinstation workstation
+The following are a set of usage scenarios for a ThinStation workstation
 with examples of parameters for your thinstation.conf<whatever> file.
 These settings can go in any of the thinstation.conf<whatever> files,
 except where noted. (Please see above or [[here|FAQ#configuring-thinstation]]
 for the order in which `thinstation.conf*` files are used).
 
 ### Windows Connectivity
-Thinstation includes a number of Microsoft Windows connectivity
+ThinStation includes a number of Microsoft Windows connectivity
 options. (rdesktop, Citrix ICA, NX, ThinLinc)
 
 
@@ -113,5 +113,5 @@ connecting to a network), you will need to have the settings for the two precedi
 
 `param haltonerror false`
 
-in the `build.conf` file to ensure that the startup of Thinstation
+in the `build.conf` file to ensure that the startup of ThinStation
 does not stop unexpectedly.

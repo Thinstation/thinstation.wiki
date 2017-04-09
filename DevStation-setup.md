@@ -1,5 +1,5 @@
 ## What is DevStation?
-DevStation is the name of a pre-configured Linux system primarily used for building Thinstation boot images. DevStation is not required in order to use the Thinstation build system, but it's a nice place to start because it helps establish the work flow for building boot images.
+DevStation is the name of a pre-configured Linux system primarily used for building ThinStation boot images. DevStation is not required in order to use the ThinStation build system, but it's a nice place to start because it helps establish the work flow for building boot images.
 
 ## Where to get it
 You can obtain DevStation by downloading the installer disc ISO image at <http://sourceforge.net/projects/thinstation/files/latest/download>.
@@ -61,4 +61,4 @@ Click *Start › DevStation › Build Image*. This will build a default image th
 * All available locales
 
 ## What’s next?
-Please read on [[here|Getting-Started-with-Thinstation#whats-next]].
+Please read on [[here|Getting-Started-with-ThinStation#whats-next]].
