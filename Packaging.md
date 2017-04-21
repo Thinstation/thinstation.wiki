@@ -29,8 +29,7 @@ To see where to put your new files read on.
 In the root of your package directory `/build/packages/<mypackage>`, should be a file called `dependencies`. This file should always exist even if empty, but I'm sure you will at least depend on `base`. You should also define any other packages you depend on, one per line.
 
 ## Compiling
-If you need to compile your application please refer to [`README.md`](https://github.com/Thinstation/thinstation/blob/master/README.md).
-and [[Ports and Packages|Ports and Packages]]
+If you need to compile your application please refer to [`README.md`](https://github.com/Thinstation/thinstation/blob/master/README.md) and [[Ports and Packages|Ports and Packages]].
 
 ## Configuration
 If you need to add new configuration variables for your package, please add a file `build/conf/99mypackage`. Define the variables in it and comment them verbosely.
