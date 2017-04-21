@@ -1,5 +1,5 @@
 ## Motivation
-Let’s assume you want to **include a new application** or a set of special configuration files into ThinStation. For this purpose it is better to create a new package than patching an existing one (already included in ThinStation).
+Let’s assume you want to include a new application or a set of special configuration files into ThinStation. For this purpose it is better to create a new package than patching an existing one (already included in ThinStation).
 
 Your newly created package – let’s call it `mypackage` – can be used like an existing one: Simply insert
 
@@ -10,8 +10,10 @@ into `build.conf`.
 **For the impatient:** There is a package called `template` serving as a template for creating your own packages.
 
 ## What is a package?
-Technically spoken a package is a **subdirectory of `/build/packages`** containing a set of **directories**
+Technically speaking, a package is a subdirectory of `/build/packages` containing a set of files and directories.
 
+- `dependencies` file containing a list of other required packages **Required**
+- `.dna` file containing meta data relationships to Ports System **Required**
 - `bin` for all user facing executables,
 - `build/conf` for ThinStation build configuration,
 - `etc` for your application’s global configuration,
@@ -24,7 +26,7 @@ Technically spoken a package is a **subdirectory of `/build/packages`** containi
 To see where to put your new files read on.
 
 ## Dependencies
-In the root of your package directory /build/packages/<mypackage>, should be a file called dependencies. This file should always exist even if empty, but I'm sure you will at least depend on base. You should also define any other packages you depend on, one per line.
+In the root of your package directory `/build/packages/<mypackage>`, should be a file called `dependencies`. This file should always exist even if empty, but I'm sure you will at least depend on `base`. You should also define any other packages you depend on, one per line.
 
 ## Compiling
 If you need to compile your application please refer to [`README.md`](https://github.com/Thinstation/thinstation/blob/master/README.md).
