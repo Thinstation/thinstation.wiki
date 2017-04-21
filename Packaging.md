@@ -30,7 +30,7 @@ In the root of your package directory `/build/packages/<mypackage>`, should be a
 
 ## Compiling
 If you need to compile your application please refer to [`README.md`](https://github.com/Thinstation/thinstation/blob/master/README.md).
-and [Ports and Packages]
+and [[Ports and Packages|Ports and Packages]]
 
 ## Configuration
 If you need to add new configuration variables for your package, please add a file `build/conf/99mypackage`. Define the variables in it and comment them verbosely.
