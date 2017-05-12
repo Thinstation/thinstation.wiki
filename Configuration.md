@@ -33,7 +33,7 @@ There are three ways of fetching the config files:
 3. Over **SCP**: This can only be used if the `ssh` package is included in `build.conf`. After setting `NET_FILE_METHOD=scp` boot images request configuration files from a directory (specified in `param basepath` in `build.conf`) on the TFTP server (or `NET_FILE_ALTERNATE` if defined) as user `NET_FILE_USER`. Note that all `NET_` directives need to be set in `thinstation.conf.buildtime`.
 
 ### Configuration files and their scope
-You can adress several sets of devices:
+You can address several sets of devices:
 
 - **The whole network.** A file named `thinstation.conf.network` will be read by all ThinStation clients. In a file named `thinstation.hosts` you can define a mapping from MAC adresses to hostnames and **groups**.
 - **A certain group of devices.** All devices that are part of a certain group (see above) will read their matching `thinstation.conf.group-groupname` files (in the order the groups appear in `thinstation.hosts`). Example: `thinstation.conf.group-terminalserver1`
