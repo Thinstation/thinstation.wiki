@@ -1,7 +1,7 @@
 *Disclaimer: This is not a general Git introdution. Instead this page is geared towards people who only need Git in combination with ThinStation.*
 
 ## Introduction
-[Git](https://git-scm.com/) is the version control system used to develop ThinStation. It allows you to switch to a different version of ThinStation with ease.
+[Git](https://git-scm.com/) is the version control system used to develop ThinStation. It also allows you to switch to a different version of ThinStation with ease.
 
 You can also use Git to efficiently “save” your ThinStation [[configuration files|Configuration]]. This gives you the opportunity to return to a known working state if your development is stuck. It allows you to elegantly migrate your personal configuration to a new version of ThinStation.
 
