@@ -6,7 +6,7 @@ You can obtain DevStation by downloading the installer disc ISO image at <http:/
 
 ## Installing DevStation
 Allthough it is possible to install the DevStation image onto real hardware, most find it considerably faster to develop on a workstation capable of hosting multiple virtual machines (servers, clients and other network appliances).
-
+https://youtu.be/9R5eKjE618s
 ### Specifications for creating a new virtual machine
 
 Option | Value
@@ -27,7 +27,7 @@ SCSI Controller: | Default
 Disk: | Default  
 Disk Type: | Default  
 Maximum disk size: | 20 GB for a shallow single branch checkout. Over 40 GB for deep history and branch comparison.  
-Disk File: | Default (Store virtual disk as a single file!)
+Disk File: | Default
 
 ### Installation steps
 1. Power on virtual machine.
