@@ -3,13 +3,13 @@
 ## Introduction
 [Git](https://git-scm.com/) is the version control system used to develop ThinStation. It allows you to switch to a different version of ThinStation with ease.
 
-But you can also use Git to efficiently “save” your ThinStation [[configuration files|Configuration]], for example for different types of hardware or software. This gives you the opportunity to return to a known working state if your development is stuck. Last but not least it allows you to elegantly migrate your personal configuration to a new version of ThinStation.
+You can also use Git to efficiently “save” your ThinStation [[configuration files|Configuration]]. This gives you the opportunity to return to a known working state if your development is stuck. It allows you to elegantly migrate your personal configuration to a new version of ThinStation.
 
 ## Git related terms and concepts
 ### Linear development
 When you initially cloned ThinStation you created a **“working directory”**. It contains all ThinStation related files and is under Git’s control, i.e. Git watches over all files.
 
-If you changed (files in) the working directory and want to save certain changes, it’s time to create a **“commit”**. That’s a *recursive* snapshot of all *tracked* files in the working directory. Nevertheless only carefully chosen changes (compared to the previous snapshot) will be part the snapshot.
+If you changed (files in) the working directory and want to save certain changes, it’s time to create a **“commit”**. That’s a *recursive* snapshot of all *tracked* files in the working directory. Only carefully chosen changes (compared to the previous snapshot) will be a part of the snapshot.
 
 Example: To persist changes in the files `build.conf` and `thinstation.conf.buildtime` type
 
