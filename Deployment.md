@@ -63,6 +63,7 @@ The easiest and most common method of booting ThinStation from network is by usi
 
 
 Although it would be possible to use [GRUB][] or [Etherboot][] for PXE booting, we recommend that you use [PXELINUX][] for two reasons:
+
 [Etherboot]: http://www.etherboot.org/wiki/start
 
 1. PXELINUX is the most tried and tested way to do it. ThinStation supports it out of the box. 
