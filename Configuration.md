@@ -1,6 +1,6 @@
 ## Introduction
 
-ThinStation can be tailored to a variety of use cases. To allow for a certain degree of flexibility ThinStation can be configured at build time *and optionally* later at boot time. Sometimes you will also want to [[create a new package|Packaging]] for your special configuration files.
+ThinStation can be tailored to a variety of use cases. To allow for a certain degree of flexibility, ThinStation can be configured at build time *and optionally* later at boot time. Sometimes you will also want to [[create a new package|Packaging]] for your special configuration files.
 
 
 ## Build time configuration
