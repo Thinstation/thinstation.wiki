@@ -141,7 +141,9 @@ Combinations can be used eg. 12 (8+4) does Kernel and Init messages
 ### Stop ThinStation from halting too early
 Rebuild your image with
 
-`param haltonerror false` in your build.conf and 'NO_SESSION=/bin/sh' in your thinstation.buildtime.conf
+`param haltonerror false` in your build.conf  
+and  
+`NO_SESSION=/bin/sh` in your thinstation.buildtime.conf
 
 This is particularly useful when there are network problems and will allow the workstation to start even when the network doesn't.
 
