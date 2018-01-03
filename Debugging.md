@@ -143,7 +143,7 @@ Rebuild your image with
 
 `param haltonerror false` in your build.conf  
 and  
-`NO_SESSION=/bin/sh` in your thinstation.buildtime.conf
+`NO_SESSION=/bin/sh` in your thinstation.conf.buildtime
 
 This is particularly useful when there are network problems and will allow the workstation to start even when the network doesn't.
 
