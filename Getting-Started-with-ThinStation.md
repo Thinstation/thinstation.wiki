@@ -1,8 +1,8 @@
 ## Choosing a build environment
 First of all you have to set up a **[ThinStation](https://thinstation.github.io/thinstation/) build environment** for boot images. You can choose between either
-* a pre-configured, dedicated Linux installation called **[[“DevStation”|DevStation setup]]** or
-* a **standard Linux installation** of your choice. Read on for further instructions.  
-[Watch the video.](https://youtu.be/9R5eKjE618s)
+* a pre-configured, dedicated Linux installation called **[[“DevStation”|DevStation setup]]** and
+* a **standard Linux installation** of your choice. Read on for further instructions.
+
 
 ## Cloning the ThinStation Git repository
 Let’s assume you chose the second option from above. Then you need a reasonably modern Linux installation with [Git][] installed.
@@ -27,7 +27,7 @@ Let’s move on with building your first ThinStation boot image:
 cd build
 ./build
 ```
-This will again take some time (up to a few minutes, depending on your system). In the subdirectory `boot-images` three flavours of boot images get created. You could now go and [[boot|Deployment]] either of these images, but they probably will be of no real use to you, because the standard configuration is very generic. Most people getting into ThinStation usually need a very specific result, so we really need to edit the configs to make something useful.
+This will again take some time (up to a few minutes, depending on your system). In the subdirectory `boot-images` three flavours of boot images get created. You could now go and [[boot|Deployment]] either of these images, but they probably will be of no real use to you, because the standard configuration will not suite your needs.
 
 If necessary you can use the `--kernel` option of the `build` script to choose a certain Linux kernel. Apart from `SMP` for a [SMP](https://en.wikipedia.org/wiki/Symmetric_multiprocessor_system) kernel (the default) you can choose from `UP` for a uniprocessor kernel or `64` for a 64 bit only kernel. Example: `./build --kernel UP` 
 
