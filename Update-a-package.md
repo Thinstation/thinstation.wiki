@@ -2,7 +2,7 @@ Example update a thinstation packages, tested with ccid, pcsc-lite, ocinventory,
 
 0. ./setup-chroot
 1. Update pkfile with new version number and url (if needed), for example /ts/ports/contrib/rdesktop/PkgFile
-2. cd /ts/ports/contrib/rdesktop
+2. cd /ts/ports/contrib/packagename for example cd /ts/ports/contrib/rdesktop
 3. pkgmk -u -d -um
 4. pkgmk -u
 5. pkgmk -uf
