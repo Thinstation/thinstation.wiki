@@ -14,7 +14,7 @@ Enter the [chroot](https://en.wikipedia.org/wiki/Chroot) building environment:
 cd thinstation
 ./setup-chroot
 ```
-This will take a few seconds. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/5.5-Stable/README.md). Leave the pager application by pressing `q`. 
+This will take a few seconds. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/6.1-Stable/README.md). Leave the pager application by pressing `q`. 
 
 Let’s move on with building your first ThinStation boot image:
 ```
