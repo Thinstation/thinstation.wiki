@@ -1,5 +1,5 @@
 ## Cloning the ThinStation Git repository
-Let’s assume you chose the second option from above. Then you need a reasonably modern Linux installation with [Git][] installed.
+You need a reasonably modern Linux installation with [Git][] installed.
 [Git]: https://git-scm.com/
 
 Start up a shell window and run:
