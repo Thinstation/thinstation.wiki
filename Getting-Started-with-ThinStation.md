@@ -4,7 +4,7 @@ You need a reasonably modern Linux installation with [Git][] installed.
 
 Start up a shell window and run:
 
-    git clone --depth 1 git://github.com/Thinstation/thinstation.git -b 5.5-Stable
+    git clone --depth 1 git://github.com/Thinstation/thinstation.git -b 6.1-Stable
 
 This will clone the current stable ThinStation branch into a newly created directory `thinstation`.
 
