@@ -49,8 +49,7 @@ functionality or security.
 ThinStation was founded by Miles Roper as a fork from Francisco Castro's
 Netstation project. With ThinStation 2.0 not much original code resides,
 but the concept does. Trevor Batley took over from Miles and from TS-5.x
-Don Cupp Jr. is lead. If this project interests you, so might PXES
-(another Netstation fork) and Diet PC by Paul Whittaker.
+Don Cupp Jr. is lead.
 
 ### Where to get ThinStation and more information
 
