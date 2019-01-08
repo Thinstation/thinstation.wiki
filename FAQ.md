@@ -40,7 +40,7 @@ functionality or security.
 
 ### Hardware requirements
 
--   i686 class CPU with 64 MB RAM or better.
+-   i686 class CPU with 64 MB RAM or better. As of TS 6.1 only x86-64 CPUs will be supported.
 -   NIC: Anything supported by the current Linux kernel.
 -   VGA: VESA and anything supported by the current X.org version.
 
