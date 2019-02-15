@@ -58,17 +58,17 @@ This page describes how to add printers:
 1. Only define in thinstation.conf.buildtime or any config group:
 
 ##### Example network printer
-- CUPS_PRINTER_0_NAME="sample network printer 0"
+- CUPS_PRINTER_0_NAME="sample_network_printer_0"
 - CUPS_PRINTER_0_DEVICEURI="socket://ip_address"
 - CUPS_PRINTER_0_DRIVER="drv:///sample.drv/generpcl.ppd"
 
 ##### Example usb printer
-- CUPS_PRINTER_1_NAME="sample usb printer 1"
+- CUPS_PRINTER_1_NAME="sample_usb_printer_1"
 - CUPS_PRINTER_1_DEVICEURI="file:///dev/usb/lp0"
 - CUPS_PRINTER_1_DRIVER="drv:///sample.drv/generpcl.ppd"
 
 ##### Example lpt printer
-- CUPS_PRINTER_2_NAME="sample lpt printer 2"
+- CUPS_PRINTER_2_NAME="sample_lpt_printer_2"
 - CUPS_PRINTER_2_DEVICEURI="file:///dev/lp0"
 - CUPS_PRINTER_2_DRIVER="drv:///sample.drv/generpcl.ppd"
 
