@@ -14,7 +14,7 @@ A comparison:
 Medium  | CD/DVD | removable media | internal storage devices | network 
 :-------|:---------|:--------------------------|:-----------------|:----
 **Initial setup effort** | very low | low | medium | (very) high 
-**effort of boot image update** | medium | medium | high ([[low|Using-the-hdupdate-package]]) | low 
+**effort of boot image update** | medium | medium | high ([[low Using-the-hdupdate-package]]) | low 
 **massive parallel booting** | no problem | no problem | no problem | network bottleneck 
 
 No matter which way you deploy ThinStation you can always [[fetch configuration files|Configuration#boot-time-configuration]] through the network.
