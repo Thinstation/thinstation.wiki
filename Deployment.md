@@ -23,12 +23,12 @@ No matter which way you deploy ThinStation you can always [[fetch configuration 
 A very easy way to boot ThinStation is from CD or DVD.
 
 ### Pros and Cons
-**Pro:** little setup required (only BIOS/UEFI); reliable boot process
+**Pro:** little setup required; reliable boot process
 
 **Con:** tedious process of (erasing and) writing an optical medium; does not scale (work well) for lots of thin clients (lots of CDs have to be written)
 
 ### How to
-Set `param bootimages "iso"` in `build.conf` and rebuild ThinStation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application. Now put this CD/DVD into the thin client optical drive and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
+Set `param bootimages "refind-iso systemd-boot-iso iso"` in `build.conf` and rebuild ThinStation. Then fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation.iso` from the subdirectory `build/boot-images/iso`  of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application. Now put this CD/DVD into the thin client optical drive and boot from it. On the first boot you may have to change your BIOS/UEFI settings accordingly.
 
 
 ## Booting with SYSLINUX
