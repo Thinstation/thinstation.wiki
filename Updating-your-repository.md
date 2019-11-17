@@ -4,7 +4,7 @@ It is **highly advisable to [[use Git|Using-Git]] for managing your local change
 
 ## Staying within the original branch
 Let’s assume you want to stay within the [ThinStation branch][tsbranches] (i.e. line of development) you initially [[cloned|Getting-Started-with-ThinStation#cloning-the-thinstation-git-repository]].
-[tsbranches]: https://github.com/Thinstation/thinstation/branches
+[tsbranches](https://github.com/Thinstation/thinstation/branches)
 Then enter these lines:
 
     cd thinstation
