@@ -3,8 +3,7 @@ After some time you will certainly want to update your clone of the ThinStation 
 It is **highly advisable to [[use Git|Using-Git]] for managing your local changes** (e.g. on config files) instead of copying config files around.
 
 ## Staying within the original branch
-Let’s assume you want to stay within the [ThinStation branch][tsbranches] (i.e. line of development) you initially [[cloned|Getting-Started-with-ThinStation#cloning-the-thinstation-git-repository]].
-[tsbranches](https://github.com/Thinstation/thinstation/branches)
+Let’s assume you want to stay within the [ThinStation branch](https://github.com/Thinstation/thinstation/branches) you initially [[cloned|Getting-Started-with-ThinStation#cloning-the-thinstation-git-repository]].
 Then enter these lines:
 
     cd thinstation
