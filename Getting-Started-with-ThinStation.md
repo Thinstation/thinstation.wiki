@@ -27,14 +27,12 @@ Let’s move on with building your first ThinStation boot image:
 cd build
 ./build
 ```
-This will again take some time (up to a few minutes, depending on your system). In the subdirectory `boot-images` three flavours of boot images get created. You could now go and [[boot|Deployment]] either of these images, but they probably will be of no real use to you, as it is very generic. Most people getting into ThinStation usually need a very specific result, so we really need to edit the configs to make something useful.
-
-If necessary you can use the `--kernel` option of the `build` script to choose a certain Linux kernel. Apart from `SMP` for a [SMP](https://en.wikipedia.org/wiki/Symmetric_multiprocessor_system) kernel (the default) you can choose from `UP` for a uniprocessor kernel or `64` for a 64 bit only kernel. Example: `./build --kernel UP` 
+This will again take some time (up to a few minutes, depending on your system). Afterwards in the subdirectory `boot-images`, multiple flavors of boot images will be available. You could now go and [[boot|Deployment]] any of these images, but they probably will be of no real use to you, as the default config is very generic. Most people getting into ThinStation usually need a very specific result, so we need to edit the configs to make something tailored to your environment.
 
 ## What’s next?
 After having seen how to build ThinStation boot images, it is time for you to adapt the configuration to your requirements. This involves
 * deciding how to **[[deploy|Deployment]]** ThinStation (how to boot up your thin clients),
-* analysing the **target hardware** (where your boot image is intended to be run on),
+* analyzing the **target hardware** (where your boot image is intended to be run on),
 * choosing the **applications** (or protocols) to be used by the end user and
 * for each application defining the **parameters** (details on how it should operate). See [[here|Configuration]] for further instructions.
 
