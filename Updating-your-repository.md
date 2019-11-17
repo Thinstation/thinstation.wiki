@@ -15,7 +15,7 @@ Then enter these lines:
 This could take some time, depending on your internet connection and the activity of ThinStation development since your last update. After Git has finished you are free to reenter the chroot environment (`./setup-chroot`), restore your config files and continue development.
 
 ## Changing to a newer branch
-From time to time, a new [ThinStation branch][tsbranches] (e.g. `5.5-Stable`) emerges. If you want to jump to a  branch that was not a part of your [[original clone|Getting-Started-with-ThinStation#cloning-the-thinstation-git-repository]], you can use the following commands to do so.
+From time to time, a new [ThinStation branch](https://github.com/Thinstation/thinstation/branches) (e.g. `6.3-Stable`) emerges. If you want to jump to a  branch that was not a part of your [[original clone|Getting-Started-with-ThinStation#cloning-the-thinstation-git-repository]], you can use the following commands to do so.
 
     git fetch origin <Branch Name>:<Branch Name>
     git branch --set-upstream-to=origin/<Branch Name> <Branch Name>
