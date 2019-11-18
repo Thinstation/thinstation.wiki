@@ -12,4 +12,4 @@ will help find some of the major applications/packages used by ThinStation.
 -   [idesk](http://idesk.sourceforge.net/) for icons etc. on the desktop (v 2.4 \>)
 -   [NoMachine NX](http://www.nomachine.com/)
 -   [Cendio ThinLinc](http://www.cendio.com/products/thinlinc/)
--   [RDeskTop](http://www.rdesktop.org), [man page](http://linux.die.net/man/1/rdesktop)
+-   [RDesktoP](http://www.rdesktop.org), [man page](http://linux.die.net/man/1/rdesktop)
