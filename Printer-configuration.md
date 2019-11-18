@@ -15,7 +15,7 @@ This page describes how to add printers:
 ### Configuration option A (custom package)
 ***
 
-1. Create a [custom package](https://github.com/Thinstation/thinstation/wiki/Creating-a-Custom-Package). The only files needed are `etc/init.d/your_start_up_script` and the corresponding `rc5.d` symlink.
+1. Create a [custom package](https://github.com/Thinstation/thinstation/wiki/Creating-a-Custom-Package). The only files needed are `etc/init.d/your_start_up_script` and the corresponding systemd service file.
 1. Change the name of `your_start_up_script` to something appropriate (`printers`?).
 1. Add the following line to the `init)` case:
 
