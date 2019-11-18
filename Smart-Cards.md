@@ -1,8 +1,8 @@
 ### Gemalto Smartcards
 
 A brief guide to get smart cards working with thinstation running rdesktop
-connected to a microsoft terminal server. theoretically possible to get
-working with a variety of cards and readers, this guide focuses only on
+connected to a microsoft terminal server. It is theoretically possible to get
+ThinStation working with a variety of cards and readers. This guide focuses only on
 the following:
 
 gemalto v2 .net smartcards:\
