@@ -1,4 +1,4 @@
-ThinStation attempts to parameterise many of the major functions available in those applications, but only covers a small percentage of what each application uses. Other parameters can be passed via the `SESSION_n_<package>_OPTIONS` parameter.
+ThinStation attempts to parameterize many of the major functions available in those applications, but only covers a small percentage of what each application uses. Other parameters can be passed via the `SESSION_n_<package>_OPTIONS` parameter.
 
 For a list of all parameters supported by an application and the general usage of those applications, please refer to the documentation for those parameters and applications on their respective websites. The list below
 will help find some of the major applications/packages used by ThinStation.
