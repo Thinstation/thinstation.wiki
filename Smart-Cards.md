@@ -1,10 +1,6 @@
 ### Gemalto Smartcards
 
-gemalto .net smartcards, gemalto pc twin usb smart card readers,
-thinstation, and rdesktop\
-chris nelson - sleekmountaincat@gmail.com
-
-brief guide to get smart cards working with thinstation running rdesktop
+A brief guide to get smart cards working with thinstation running rdesktop
 connected to a microsoft terminal server. theoretically possible to get
 working with a variety of cards and readers, this guide focuses only on
 the following:
