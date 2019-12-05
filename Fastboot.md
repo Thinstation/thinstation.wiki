@@ -21,4 +21,4 @@ FASTBOOT_URL="http://[dir containing lib.squash]"
 If your kernel and initrd were loaded by tftp, you many need to set  
 SERVER_IP="[IP of Server]"  
 in your thinstation.conf.buildtime
-4. Try and continue from a CD.
+4. Try and continue from a CD. The CD needs to have a label equal to $CDVOLNAME. CDVOLNAME can be set in thinstation.conf.buildtime
