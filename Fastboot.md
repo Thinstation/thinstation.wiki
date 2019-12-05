@@ -22,3 +22,5 @@ If your kernel and initrd were loaded by tftp, you many need to set
 SERVER_IP="[IP of Server]"  
 in your thinstation.conf.buildtime
 4. Try and continue from a CD. The CD needs to have a label equal to $CDVOLNAME. CDVOLNAME can be set in thinstation.conf.buildtime
+
+While it is possible to mix starting and continuation methods, that would be silly. Also, trying to move files from one type of medium to another, like making a thumbdrive out of an ISO is problematic, but not impossible. 
