@@ -12,7 +12,9 @@ It's a little ugly under the covers, but were dealing with embedded here. Having
 
 ### Caveats: The base file-system must have enough modules, firmware and configuration to get to the remainder.
 
- If your having difficulties getting a stable system, or init fails to complete in the way you expect, try setting param fastboot disabled in build.conf
+ If your having difficulties getting a stable system, or init fails to complete in the way you expect, try setting  
+param fastboot disabled  
+in build.conf
 
 The system needs to know how it was booted, so that it can make the right choices in the most secure way to find the remainder of the file-system to load. This is done with the parameter "LM=[2-4]" on the kernel command line.
 
