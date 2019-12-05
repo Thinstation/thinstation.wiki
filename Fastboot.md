@@ -14,7 +14,7 @@ Caveats: The base file-system must have enough modules, firmware and configurati
 
 The system needs to know how it was booted, so that it can make the right choices in the most secure way to find the remainder of the file-system to load. This is done with the parameter "LM=[2-4]" on the kernel command line.
 
-2. Try and continue from a hard drive or thumbdrive. The drive should have a thinstation.conf.buildtime listed as a MOUNT_[0-9], that will be mounted at /boot. For example  
+2. Try and continue from a hard drive or thumbdrive. The drive should have an entry in thinstation.conf.buildtime listed as a MOUNT_[0-9], that will be mounted at /boot. For example  
 MOUNT_0="LABEL=boot     /boot           auto    x-mount.mkdir,defaults  0       0"
 3. Try and continue from the network. You will likely need to use the autonet package instead of network manager. If your kernel and initrd were loaded from http, then lib.squash will also load from http, alternatively, you can set  
 FASTBOOT_URL="http://[dir containing lib.squash]"  
