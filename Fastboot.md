@@ -16,5 +16,5 @@ The system needs to know how it was booted, so that it can make the right choice
 
 2. Try and continue from a hard drive or thumbdrive listed as a MOUNT_[0-9], that will be mounted at /boot
 3. Try and continue from the network. If your kernel and initrd were loaded from http, then lib.squash will also load from http, alternatively, you can set  
-FASTBOOT_URL="http://dir containing lib.squash"  
+FASTBOOT_URL="http://<dir containing lib.squash>"  
 If your kernel and initrd were loaded by tftp, you many need to set SERVER_IP="[IP of Server]" in your thinstation.conf.buildtime
