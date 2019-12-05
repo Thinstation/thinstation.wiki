@@ -21,10 +21,9 @@ The system needs to know how it was booted, so that it can make the right choice
 2. Try and continue from a hard drive or thumbdrive. The drive should have an entry in thinstation.conf.buildtime listed as MOUNT_[0-9], that will be mounted at /boot. For example  
 MOUNT_0="LABEL=boot     /boot           auto    x-mount.mkdir,defaults  0       0"
 3. Try and continue from the network. You will likely need to use the autonet package instead of network manager. If your kernel and initrd were loaded from http, then lib.squash will also load from http, alternatively, you can set  
-FASTBOOT_URL="http://[dir containing lib.squash]"  
+FASTBOOT_URL="http://[dir containing lib.squash]".  
 If your kernel and initrd were loaded by tftp, you many need to set  
-SERVER_IP="[IP of Server]"  
-in your thinstation.conf.buildtime
-4. Try and continue from a CD. The CD needs to have a label equal to $CDVOLNAME. CDVOLNAME can be set in thinstation.conf.buildtime, otherwise it's "ThinStation" by default
+SERVER_IP="[IP of Server]".  
+4. Try and continue from a CD. The CD needs to have a label equal to $CDVOLNAME. CDVOLNAME is "ThinStation" by default.
 
 While it is possible to mix starting and continuation methods, that would be silly. Also, trying to move files from one type of medium to another, like making a thumbdrive out of an ISO is problematic, but not impossible. 
