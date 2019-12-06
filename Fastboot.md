@@ -16,7 +16,7 @@ It's a little ugly under the covers, but were dealing with embedded here. Having
 param fastboot disabled  
 in build.conf
 
-The system needs to know how it was booted, so that it can make the right choices in the most secure way to find the remainder of the file-system to load. This is done with the parameter "LM=[2-4]" on the kernel command line.
+The system needs to know how it was booted, so that it can make the right choices in the most direct way to find the remainder of the file-system to load. This is done with the parameter "LM=[2-4]" on the kernel command line.
 
 2. Try and continue from a hard drive or thumbdrive. The drive should have an entry in thinstation.conf.buildtime listed as MOUNT_[0-9], that will be mounted at /boot. For example  
 MOUNT_0="LABEL=boot     /boot           auto    x-mount.mkdir,defaults  0       0"
