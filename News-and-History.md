@@ -2,6 +2,7 @@
 ### Dec 2019
 
 ** ThinStation 6.2.3 released**
+
 This should be a stable base for 64 bit systems.
 
 ### Jun 2016
