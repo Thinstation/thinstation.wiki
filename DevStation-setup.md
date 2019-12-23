@@ -21,13 +21,13 @@ Name: | DevStation
 Location: | Default  
 Processors: | 1 (Enable PAE)  
 Cores: | 2  
-Memory: | **minimal value 2 GiB**
+Memory: | **minimal value 3 GiB**
 Video Memory: | **minimal value 64 MB**
 Network Connection: | Bridged  
 SCSI Controller: | Default  
 Disk: | Default  
 Disk Type: | Default  
-Maximum disk size: | 20 GB for a shallow single branch checkout. Over 40 GB for deep history and branch comparison.  
+Maximum disk size: | 30 GB for a shallow single branch checkout. Over 40 GB for deep history and branch comparison.  
 Disk File: | Default
 
 ### Installation steps
