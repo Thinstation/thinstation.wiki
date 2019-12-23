@@ -27,7 +27,7 @@ Network Connection: | Bridged
 SCSI Controller: | Default  
 Disk: | Default  
 Disk Type: | Default  
-Maximum disk size: | 30 GB for a shallow single branch checkout. Over 40 GB for deep history and branch comparison.  
+Maximum disk size: | 30 GB for a shallow single branch checkout. Over 60 GB for deep history and branch comparison.  
 Disk File: | Default
 
 ### Installation steps
