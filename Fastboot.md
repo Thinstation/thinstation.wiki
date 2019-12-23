@@ -22,7 +22,7 @@ The system needs to know how it was booted, so that it can make the right choice
 MOUNT_0="LABEL=boot     /boot           auto    x-mount.mkdir,defaults  0       0"
 3. Try and continue from the network. You will likely need to use the autonet package instead of network manager. If your kernel and initrd were loaded from http, then lib.squash will also load from http, alternatively, you can set  
 FASTBOOT_URL="http://[dir containing lib.squash]"  
-If your kernel and initrd were loaded by tftp, you many need to set  
+If your kernel and initrd were loaded by tftp, you may need to set  
 SERVER_IP="[IP of Server]"  
 4. Try and continue from a CD. The CD needs to have a label equal to $CDVOLNAME. CDVOLNAME is "ThinStation" by default.
 
