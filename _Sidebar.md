@@ -3,6 +3,7 @@
 - [[Configuration]]
   - [[build.conf|build.conf]]
   - [[thinstation.conf|thinstation.conf]]
+- [[Certificates]]
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
 - [[Updating ThinStation|Updating-your-repository]]
