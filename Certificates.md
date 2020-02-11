@@ -1,6 +1,6 @@
-# How to add a certificate to a build
+## How to add a certificate to a build
 
-Your certificates will need to be in base64 encoded and suffixed as either .crt or .pem
+Your certificates will need to be base64 encoded and suffixed as either .crt or .pem
 
 You will need to create a folder in /build/packages that contains a certs folder
 
