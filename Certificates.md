@@ -11,6 +11,7 @@ Next create a dependencies file that pulls in ca-bundle
      echo ca-bundle > /build/packages/my-certificates/dependencies
 
 within the certs folder, we can make a folder called ca to hold Certificate Authority certs.
+
      mkdir -p /build/packages/my-certificates/certs/ca
 
 We now need to include our new package in our build
