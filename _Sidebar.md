@@ -3,6 +3,7 @@
 - [[Configuration]]
   - [[build.conf|build.conf]]
   - [[thinstation.conf|thinstation.conf]]
+  - [[Examples|Examples]]
 - [[Certificates]]
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
