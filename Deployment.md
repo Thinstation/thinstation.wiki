@@ -57,6 +57,7 @@ If you plan to boot from either removable media or internal storage devices you 
     For a Linux machine now run: `syslinux --install /dev/sdb1` where `/dev/sdb1` is the device name of your target partition (see above, change if necessary).
 3. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
+When doing a remote install, consider the local-install package or the installer package for an interactive deployment.
 
 ## Booting from network via PXE
 The easiest and most common method of booting ThinStation from network is by using [PXE](https://en.wikipedia.org/wiki/Preboot_Execution_Environment). PXE is implemented in virtually every modern networking card (including onboard devices on mainboards). Thus it is very likely that your thin client supports PXE booting.
