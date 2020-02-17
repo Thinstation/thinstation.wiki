@@ -24,7 +24,7 @@ This will take a few seconds. You will end up reading the file [`README.md`](htt
 Let’s move on with building your first ThinStation boot image:
 ```
 cd build
-./build
+./build --savedir
 ```
 This will again take some time (up to a few minutes, depending on your system). Afterwards in the subdirectory `boot-images`, multiple flavors of boot images will be available. You could now go and [[boot|Deployment]] any of these images, but they probably will be of no real use to you, as the default config is very generic. Most people getting into ThinStation usually need a very specific result, so we need to edit the configs to make something tailored to your environment.
 
