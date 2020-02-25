@@ -9,5 +9,5 @@ This is the profile I use for the DevStation image. You can use it to rebuild yo
 A minimalist build with IceWM and VMView. Use with a machine profile.  
 [VMWare View](https://github.com/Thinstation/thinstation/tree/6.2-Stable/ts/build/conf/vmview)
 
-A minimalist build with freerdp. Use with a machine profile
+A minimalist build with FreeRDP, no WM. Use with a machine profile.  
 [FreeRDP](https://github.com/Thinstation/thinstation/tree/6.2-Stable/ts/build/conf/freerdp)
