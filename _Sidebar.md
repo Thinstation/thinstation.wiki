@@ -1,5 +1,5 @@
 # Basics
-- [[Getting started|Getting-Started-with-ThinStation]]
+- [[Getting Started|Getting-Started-with-ThinStation]]
 - [[Configuration]]
   - [[build.conf|build.conf]]
   - [[thinstation.conf|thinstation.conf]]
