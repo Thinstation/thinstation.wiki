@@ -21,5 +21,9 @@ This time, we want to enroll `enroll-vmlinuz`, select that menu option
 
 After a visual verification that the hashes are the same between the one shown onscreen and the one you recovered from thinstation.us for the enroll-vmlinuz binary, select `OK`
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/7.png)
+
+Finally, select `EXIT`
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/8.png)
+
+If everything went as planned, you will see the following notification. The screen may or may not clear prior to printing this message, but should continue to boot.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/9.png)
