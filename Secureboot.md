@@ -6,6 +6,8 @@ The first screen should come up by default when booting ThinStation on a Secureb
 
 We now need to choose `Enroll Hash` to start the enrolling process.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
+
+The first binary we want to enroll is `loader.efi`, so select it first.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/4.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/5.png)
