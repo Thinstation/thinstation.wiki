@@ -1,3 +1,5 @@
+## ThinStation supports booting via EFI, and SecureBoot
+in the event that you are booting on a secureboot system, it may be necessary for you to enroll some of the components of the ThinStation into your systems security catalog. This is a fairly easy process and it looks much like this.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/1.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
