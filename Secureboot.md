@@ -16,7 +16,7 @@ After a visual verification that the hashes are the same between the one shown o
 Next, we need to select `Enroll Hash`, again
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/5.png)
 
-This time, we want to enroll `enroll-vmlinuz`, select that menu option
+This time, we want to `enroll-vmlinuz`, select it to continue
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/6.png)
 
 After a visual verification that the hashes are the same between the one shown onscreen and the one you recovered from thinstation.us for the enroll-vmlinuz binary, select `Yes`
