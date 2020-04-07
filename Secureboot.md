@@ -10,8 +10,10 @@ We now need to choose `Enroll Hash` to start the enrolling process.
 The first binary we want to enroll is `loader.efi`, so select it first.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
 
-After doing a verify that the hashes are the between the hash shown onscreen and the hash you recovered from thinstation.us, select `OK`
+After a visual verification that the hashes are the same between the one shown onscreen and the one you recovered from thinstation.us, select `OK`
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/4.png)
+
+Next, we need to select `Enroll Hash`, again
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/5.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/6.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/7.png)
