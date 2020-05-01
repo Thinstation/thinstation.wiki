@@ -1,5 +1,5 @@
 ## Here a few examples. 
-The default build. Should work on all VM's, build --allmodules for real hardware
+The default build. Should work on all VM's, build --allmodules for real hardware  
 [default](https://github.com/Thinstation/thinstation/tree/6.2-Stable/ts/build/conf/default)
 
 This is the profile I use for the LiveCD that is distributed from sourceforge. Build with --allmodules  
