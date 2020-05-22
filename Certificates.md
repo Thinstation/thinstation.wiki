@@ -2,10 +2,7 @@
 
 Your certificates will need to be base64(PEM) encoded and suffixed as either .crt or .pem
 
-You will need to create a folder in /build/packages that contains a certs folder
-
-     mkdir -p /build/packages/my-certificates/certs
-
+You will need to create a folder in /build/packages that contains a certs folder, and
 within the certs folder, we can make a folder called ca to hold Certificate Authority certs.
 
      mkdir -p /build/packages/my-certificates/certs/ca
