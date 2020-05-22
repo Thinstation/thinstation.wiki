@@ -11,7 +11,7 @@ Next create a dependencies file that pulls in ca-bundle
 
      echo ca-bundle > /build/packages/my-certificates/dependencies
 
-We now need to include our new package in our build
+We now need to include our new package in the build configuration
 
      echo "package my-certificates" >> /build/build.conf
 
