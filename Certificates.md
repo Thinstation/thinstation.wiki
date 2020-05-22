@@ -15,4 +15,7 @@ We now need to include our new package in our build
 
      echo "package my-certificates" >> /build/build.conf
 
-You can drop any CA certificates you want in the /build/packages/my-certificates/certs/ca, and then run build. This should link your cert into all the right places. Additionally, if you want to specifically trust a webserver without a CA chain, you can drop the server certificate into /build/packages/my-certificates/certs/trusted
+You can drop any CA certificates you want in the /build/packages/my-certificates/certs/ca, and then run build. This should link your cert into all the right places.  
+Additionally, if you want to specifically trust a webserver without a CA chain, you can create the trusted folder and put your Peer certificates in there.
+
+     mkdir -p /build/packages/my-certificates/certs/trusted
