@@ -8,7 +8,7 @@ This will download the kernel source, unpack it and place it in
 /ts/ports/kernel-modules/kernel-TS/work/src/linux-\<version\>  
 Now we can  
 `cd work/src/linux-<version>`  
-we can then run  
+We then need to run  
 `cp ../ts.config .config`  
 This will copy the current kernel configuration into the place that the kernel source expects.
 Next we run  
