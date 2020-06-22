@@ -31,10 +31,19 @@ Now go back to /ts/ports/kernel-modules/kernel-TS
 
 `cd /ts/ports/kernel-modules/kernel-TS`
 
-We need to update the md5sum for the new ts.config, so
-`pkgmk -um`, then
+We need to update the md5sum for the new ts.config, so  
+
+`pkgmk -um`  
+
+To actually build the kernel with the new configuration, we run
+
 `pkgmk -u`
 
-It is very likely that this operation will produce a footprint mismatch, so after the build completes, you will likely have to run
-`pkgmk -uf` then `pkgmk -u` again. 
+It is very likely that this operation will produce a footprint mismatch, so after the build completes, you will likely have to run  
+
+`pkgmk -uf` 
+
+Finally, we install the custom kernel with
+
+`pkgmk -u` 
 
