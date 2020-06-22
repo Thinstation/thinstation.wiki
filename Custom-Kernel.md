@@ -39,7 +39,7 @@ You can now run
 
 `rebuild-kernels`  
 
-That's it. The following is more manual process for the rest of the building process.
+That's it. The following commands will take you through a more manual process for the rest of the building process.
 To actually build the kernel with the new configuration, we run
 
 `pkgmk -u`
