@@ -2,10 +2,11 @@ While I do endeavor to make a kernel that works pretty much anywhere, sometimes 
 
 Make sure you are in the chroot.  
 
+`cd /ts/ports/kernel-modules/kernel-TS`  
+
 This will download the kernel source, unpack it and place it in  
 /ts/ports/kernel-modules/kernel-TS/work/src/linux-\<version\>
 
-`cd /ts/ports/kernel-modules/kernel-TS`  
 `pkgmk -d -f -eo`  
   
 Now we can  
