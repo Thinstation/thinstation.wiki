@@ -16,17 +16,19 @@ This will copy the current kernel configuration into the place that the kernel s
 
 `cp ../ts.config .config`  
 
-Next we run  
+You can now make any changes that you want to the kernel configuration using the kernel menu configuration system.
 
 `make menuconfig`  
 
-You can now make any changes that you want to the kernel configuration using the kernel menu configuration system.
-Save your changes when you are done, and exit the utility.
+Save your changes when you are done, and exit the utility.  
 
-We now need to copy the new config to somewhere the port system will understand, so
+We now need to copy the new config to somewhere the port system will understand, so  
+
 `cp .config ../../../ts.config`
 
-Now go back to /ts/ports/kernel-modules/kernel-TS
+Now go back to /ts/ports/kernel-modules/kernel-TS  
+
+`cd /ts/ports/kernel-modules/kernel-TS`
 
 We need to update the md5sum for the new ts.config, so
 `pkgmk -um`, then
