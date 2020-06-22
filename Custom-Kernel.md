@@ -35,6 +35,11 @@ We need to update the md5sum for the new ts.config, so
 
 `pkgmk -um`  
 
+You can now run  
+
+`rebuild-kernels`  
+
+That's it. The following is more manual process for the rest of the building process.
 To actually build the kernel with the new configuration, we run
 
 `pkgmk -u`
