@@ -5,25 +5,25 @@ The first screen should come up by default when booting ThinStation on a Secureb
 
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/1.png)
 
-This screen will timeout, so it's important to hit any key before it does. Press "Enter" key.
+This screen will timeout, so it's important to hit any key before it does. Press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
 
-Now we want to start the key enrollment process. Select "Enroll key from disk" and then press "Enter" key.
+Now we want to start the key enrollment process. Select "Enroll key from disk" and then press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
 
-"EFI" Should already be selected, press "Enter" key.
+"EFI" Should already be selected, press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/4.png)
 
-Select the "ThinStation-SB-UEFI-CA.cer" certificate, then press "Enter" key.
+Select the "ThinStation-SB-UEFI-CA.cer" certificate, then press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/5.png)
 
-We want to verify the key, so select "View key 0", then press "Enter" key.
+We want to verify the key, so select "View key 0", then press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/6.png)
 
-It's important to make you have recovered the fingerprint for the certificate over a secure connection. After confirming the locked status for the www.thinstation.us site, and after a visual verification that the fingerprints are the same between the one shown onscreen and the one you recovered from thinstation.us, press "Enter" key.
+It's important to make you have recovered the fingerprint for the certificate over a secure connection. After confirming the locked status for the www.thinstation.us site, and after a visual verification that the fingerprints are the same between the one shown onscreen and the one you recovered from thinstation.us, press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/7.png)
 
-Select "Continue", then press "Enter" key.
+Select "Continue", then press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/8.png)
 
 If everything is correct, and the key was successfully verified by you, select "Yes" and then press the "Enter" key.
