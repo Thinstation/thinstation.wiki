@@ -8,23 +8,26 @@ The first screen should come up by default when booting ThinStation on a Secureb
 This screen will timeout, so it's important to hit any key before it does. Press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
 
-The first binary we want to enroll is `loader.efi`, so select it first.
+Now we want to start the key enrollment process. Select "Enroll key from disk" and then press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
 
-After a visual verification that the hashes are the same between the one shown onscreen and the one you recovered from thinstation.us for the loader.efi binary, select `Yes`
+"EFI" Should already be selected, press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/4.png)
 
-Next, we need to select `Enroll Hash`, again
+Select the "ThinStation-SB-UEFI-CA.cer" certificate, then press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/5.png)
 
-This time, we want to `enroll-vmlinuz`, select it to continue
+We want to verify the key, so select "View key 0", then press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/6.png)
 
-After a visual verification that the hashes are the same between the one shown onscreen and the one you recovered from thinstation.us for the enroll-vmlinuz binary, select `Yes`
+It's important to make you have recovered the fingerprint for the certificate over a secure connection. After confirming the locked status for the www.thinstation.us site, and after a visual verification that the fingerprints are the same between the one shown onscreen and the one you recovered from thinstation.us, press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/7.png)
 
-Finally, select `Exit`
+Select "Continue", then press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/8.png)
 
-If everything went as planned, you will see the following notification. The screen may or may not clear prior to printing this message, but should continue to boot.
+If everything is correct, and the key was successfully verified by you, select "Yes" and then press the "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/9.png)
+
+Finally, select "Reboot" and then press the "Enter" key. 
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/10.png)
