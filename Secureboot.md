@@ -1,11 +1,11 @@
 ## ThinStation supports booting via EFI, and SecureBoot
-In the event that you are booting on a secureboot system, it may be necessary for you to enroll some of the components of ThinStation into your systems security catalog. This is a fairly easy process and it looks much like the following screens. You may want to print out https://thinstation.us for reference when going through this process.
+In the event that you are booting on a secureboot system, it may be necessary for you to enroll some of the components of ThinStation into your systems security catalog. This is a fairly easy process and it looks much like the following screens. You may want to print out https://www.thinstation.us for reference when going through this process.
 
-The first screen should come up by default when booting ThinStation on a Secureboot system for the first time. Select `OK` to continue.
+The first screen should come up by default when booting ThinStation on a Secureboot system for the first time. Select `OK` to continue, and press "Enter" key.
 
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/1.png)
 
-We now need to choose `Enroll Hash` to start the enrollment process.
+This will timeout, so it's important to hit any before it does. Press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
 
 The first binary we want to enroll is `loader.efi`, so select it first.
