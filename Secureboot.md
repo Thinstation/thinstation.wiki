@@ -5,7 +5,7 @@ The first screen should come up by default when booting ThinStation on a Secureb
 
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/1.png)
 
-This will timeout, so it's important to hit any before it does. Press "Enter" key.
+This screen will timeout, so it's important to hit any key before it does. Press "Enter" key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
 
 The first binary we want to enroll is `loader.efi`, so select it first.
