@@ -1,14 +1,14 @@
 ## ThinStation supports booting via EFI, and SecureBoot
 In the event that you are booting on a secureboot system, it may be necessary for you to enroll some of the components of ThinStation into your systems security catalog. This is a fairly easy process and it looks much like the following screens. You may want to print out https://www.thinstation.us for reference when going through this process.
 
-The first screen should come up by default when booting ThinStation on a Secureboot system for the first time. Select `OK`, and press the "Enter" key.
+The first screen should come up by default when booting ThinStation on a Secureboot system for the first time. Select `"OK"`, and press the `Enter` key.
 
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/1.png)
 
-This screen will timeout, so it's important to hit any key before it does. Press the "Enter" key.
+This screen will timeout, so it's important to hit any key before it does. Press the `Enter` key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
 
-Now we want to start the key enrollment process. Select `Enroll key from disk` and then press the "Enter" key.
+Now we want to start the key enrollment process. Select `"Enroll key from disk"` and then press the `Enter` key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
 
 `EFI` Should already be selected, press the "Enter" key.
