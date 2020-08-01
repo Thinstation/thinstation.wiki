@@ -20,7 +20,7 @@ Select the `"ThinStation-SB-UEFI-CA.cer"` certificate, then press the `Enter` ke
 We want to verify the key, so select `"View key 0"`, then press the `Enter` key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/6.png)
 
-It's important to make sure you have recovered the fingerprint for the certificate over a secure connection. After confirming the locked status for the www.thinstation.us site, and after a visual verification that the `[Fingerprints]` are the same between the one shown on-screen and the one you recovered from thinstation.us, press the `Enter` key.
+It's important to make sure you have recovered the fingerprint for the certificate over a secure connection. After confirming the locked status for the www.thinstation.us site, and after a visual verification that the `[Fingerprint]` is the same between the one shown on-screen and the one you recovered from thinstation.us, press the `Enter` key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/7.png)
 
 Select `"Continue"`, then press the `Enter` key.
