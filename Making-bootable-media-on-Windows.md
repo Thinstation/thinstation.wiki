@@ -8,7 +8,6 @@
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r6.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r7.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r8.png)
-![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r9.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r10.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r11.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r12.png)
