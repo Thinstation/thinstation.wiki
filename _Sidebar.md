@@ -12,6 +12,7 @@
 - [[FAQ]]
 
 # Using …
+- [[CD to USB disk|Making bootable media on Windows]]
 - [[Git with ThinStation|Using-Git]]
 - [[hdupdate|Using-the-hdupdate-package]]
 - [[Printers|Printer-configuration]]
