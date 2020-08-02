@@ -14,13 +14,14 @@ Technically speaking, a package is a subdirectory of `/build/packages` containin
 
 - `dependencies` file containing a list of other required packages **Required**
 - `.dna` file containing meta data relationships to Ports System **Required**
-- `bin` for all user facing executables,
-- `build/conf` for ThinStation build configuration,
+- `bin` for all standard executables and shortcuts,
+- `sbin` for secure executables and shortcuts,
+- `build/conf` for ThinStation build configuration examples,
 - `etc` for your application’s global configuration,
-- `etc/cmd` for startup scripts,
+- `etc/cmd` for session or shortcut startup scripts,
 - `etc/init.d` for initialization scripts,
 - `etc/systemd/system` for a service file that starts the later,
-- `etc/systemd/system/multi-user.target.wants` for symlink to the later,
+- `etc/systemd/system/multi-user.target.wants` for a symlink to the service file,
 - `lib` for library files and
 - `lib/menu` for menu entries.
 
