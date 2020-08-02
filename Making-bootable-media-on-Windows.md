@@ -42,5 +42,12 @@ Confirm the destruction of the drive contents by clicking `OK`
 You can monitor the progress, but Rufus should be quick with any modern removable drive.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r13.png)
 
+## Considerations for Fastboot
+
+If you are using fastboot, you will need to make sure you put a mount definition in for a removable drive.
 Notice that even though Rufus displays the Volume Label it is going to write as `ThinStation` and afterwards displays `ThinStation` as the Volume Label of the new drive, Windows uses all capitals in it's display. This is important, because Linux will also reference the drive by all capitals.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r14.png)
+
+Before making your build, make sure the a like the following is in your thinstation.conf.buildtime  
+
+MOUNT_0="LABEL=THINSTATION     /boot           auto    x-mount.mkdir,defaults  0       0"
