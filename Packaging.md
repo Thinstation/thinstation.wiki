@@ -72,14 +72,33 @@ esac
 exit 0
 ```
 
-Your script needs to be linked from `etc/rc5.d` like this:
+Your script needs to be started with a systemd unit file placed in `etc/systemd/system`
 
-    cd etc/rc5.d
-    ln -s ../init.d/mypackage.init S10mypackage
+Example: your_start_up_script.service
 
-Replace 10 by a *higher* number if you want your package to be initialized *later* in the boot process.
+```
+[Unit]
+Description=ThinStation your_start_up_script
+After=profile-setup.service pkg.service
+Before=display-manager.service
+ConditionPathIsReadWrite=/etc
 
-If you don’t need to do any *special* initialization for your application, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+EnvironmentFile=/etc/thinstation.env
+ExecStart=/etc/init.d/your_start_up_script init
+SyslogIdentifier=thinstation
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Finally, create a symlink to the service file in etc/systemd/system/multi-user.target.wants/ like
+   ln -sf ../your_start_up_script.service etc/systemd/system/multi-user.target.wants/your_start_up_script.service
+
+
+If you don’t need to do any *special* initialization for your application, and you plan to launch your application as a session for a shortcut, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
 
     cd mypackage/etc/init.d
     ln -s /etc/thinstation.packages mypackage   # or alternatively
