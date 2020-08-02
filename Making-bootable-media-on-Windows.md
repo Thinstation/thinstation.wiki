@@ -5,7 +5,7 @@
 `prt-get install rufus`  
 ### Afterwards, any efi iso will include the utility with your build. On a windows machine you can run the utility to convert an ISO to a bootable thumb drive.
 
-### Double click the iso, and Windows will automatically mount it as a virtual CD-ROM drive.  
+### Once the ISO has been transfered to a Windows machine, Double click the iso, and Windows will automatically mount it as a virtual CD-ROM drive.  
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r1.png)
 
 ### Select the new CD-ROM drive, and you should see it's contents on the right.  
