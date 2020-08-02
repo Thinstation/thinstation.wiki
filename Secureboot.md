@@ -11,7 +11,7 @@ This screen will timeout, so it's important to hit any key before it does. Press
 Now we want to start the key enrollment process. Select `"Enroll key from disk"` and then press the `Enter` key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
 
-Depending on your machine,`"EFI"` may already be selected. If it is not present, also look for a `"THINSTATION"`, press the `Enter` key.
+Depending on your machine,`"EFI"` may already be selected. If it is not present, also look for `"THINSTATION"`, then press the `Enter` key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/4.png)
 
 Select the `"ThinStation-SB-UEFI-CA.cer"` certificate, then press the `Enter` key.
