@@ -1,5 +1,10 @@
 ## You can use the [Rufus][] utility by Pete Batard
 [Rufus]: http://www.rufus.ie
+
+Before you create your ISO, make sure the rufus port is installed in the build environment with the following command.
+prt-get install rufus, afterwards, any efi iso will include the utility with your build.
+On a windows machine you can run the utility to convert an ISO to a bootable thumb drive.
+
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r1.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r2.png)
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r3.png)
