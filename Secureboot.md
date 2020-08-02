@@ -8,7 +8,7 @@ The first screen should come up by default when booting ThinStation on a Secureb
 This screen will timeout, so it's important to hit any key before it does. Press the `Enter` key.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/2.png)
 
-Now we want to start the key enrollment process. Select `"Enroll key from disk"` and then press the `Enter` key.
+Now we want to start the key enrollment process. Select `"Enroll key from disk"` and then press the `Enter` key.  
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/3.png)
 
 Depending on your machine,`"EFI"` may already be selected. If it is not present, also look for `"THINSTATION"`, then press the `Enter` key.
