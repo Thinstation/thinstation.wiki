@@ -94,11 +94,12 @@ SyslogIdentifier=thinstation
 WantedBy=multi-user.target
 ```
 
-Finally, create a symlink to the service file in etc/systemd/system/multi-user.target.wants/ like
-   ln -sf ../your_start_up_script.service etc/systemd/system/multi-user.target.wants/your_start_up_script.service
+Finally, create a symlink to the service file in `etc/systemd/system/multi-user.target.wants/` like
+
+    ln -sf ../your_start_up_script.service etc/systemd/system/multi-user.target.wants/your_start_up_script.service
 
 
-If you don’t need to do any *special* initialization for your application, and you plan to launch your application as a session for a shortcut, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
+If you don’t need to do any *special* initialization for your application, and you plan to launch your application as a session or a shortcut, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
 
     cd mypackage/etc/init.d
     ln -s /etc/thinstation.packages mypackage   # or alternatively
