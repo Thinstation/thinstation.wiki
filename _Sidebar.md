@@ -7,12 +7,12 @@
 - [[Certificates]]
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
+- [[CD to USB disk|Making bootable media on Windows]]
 - [[Updating ThinStation|Updating-your-repository]]
 - [[Debugging]]
 - [[FAQ]]
 
 # Using …
-- [[CD to USB disk|Making bootable media on Windows]]
 - [[Git with ThinStation|Using-Git]]
 - [[hdupdate|Using-the-hdupdate-package]]
 - [[Printers|Printer-configuration]]
