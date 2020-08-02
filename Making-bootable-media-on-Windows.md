@@ -1,3 +1,16 @@
-## You can use the [Rufus][] utility by Pbatard
+## You can use the [Rufus][] utility by Pete Batard
 [Rufus]: http://www.rufus.ie
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r1.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r2.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r3.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r4.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r5.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r6.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r7.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r8.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r9.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r10.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r11.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r12.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r13.png)
+![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r14.png)
