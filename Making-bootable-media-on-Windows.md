@@ -30,8 +30,17 @@ Double click `SELECT` to browse for the ISO we mounted earlier
 Browse for the iso, and select it.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r8.png)
 
+Confirm the settings circled in blue, then click `START`
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r10.png)
+
+The ISO can be written in either mode, but ISO image mode is recommended, click `OK`
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r11.png)
+
+Confirm the destruction of the drive contents by clicking `OK`
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r12.png)
+
+You can monitor the progress, but Rufus should be quick with any modern removable drive.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r13.png)
+
+Notice that even though Rufus displays the Volume Label it is going to write as `ThinStation` and afterwards displays `ThinStation` as the Volume Label of the new drive, Windows uses all capitals in it's display. This is important, because Linux will also reference the drive by all capitals.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r14.png)
