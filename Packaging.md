@@ -14,11 +14,11 @@ Technically speaking, a package is a subdirectory of `/build/packages` containin
 
 - `dependencies` file containing a list of other required packages **Required**
 - `.dna` file containing meta data relationships to Ports System **Required**
-- `bin` for all standard executables and shortcuts,
-- `sbin` for secure executables and shortcuts,
+- `bin` for all standard executables and symlinks,
+- `sbin` for secure executables and symlinks,
 - `build/conf` for ThinStation build configuration examples,
 - `etc` for your application’s global configuration,
-- `etc/cmd` for session or shortcut startup scripts,
+- `etc/cmd` for session or menu startup scripts,
 - `etc/init.d` for initialization scripts,
 - `etc/systemd/system` for a service file that starts the later,
 - `etc/systemd/system/multi-user.target.wants` for a symlink to the service file,
@@ -100,7 +100,7 @@ Finally, create a symlink to the service file in `etc/systemd/system/multi-user.
     ln -sf ../your_start_up_script.service etc/systemd/system/multi-user.target.wants/your_start_up_script.service
 
 
-If you don’t need to do any *special* initialization for your application, and you plan to launch your application as a session or a shortcut, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
+If you don’t need to do any *special* initialization for your application, and you plan to launch your application as a session or a menu entry, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
 
     cd mypackage/etc/init.d
     ln -s /etc/thinstation.packages mypackage   # or alternatively
