@@ -5,6 +5,7 @@
   - [[thinstation.conf|thinstation.conf]]
   - [[Examples|Examples]]
 - [[Certificates]]
+- [[Secureboot]]
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
 - [[CD to USB disk|Making bootable media on Windows]]
