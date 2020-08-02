@@ -19,7 +19,8 @@ Technically speaking, a package is a subdirectory of `/build/packages` containin
 - `etc` for your application’s global configuration,
 - `etc/cmd` for startup scripts,
 - `etc/init.d` for initialization scripts,
-- `etc/rc5.d` for a symlink to the latter,
+- `etc/systemd/system` for a service file,
+- `etc/systemd/system/multi-user.target.wants` for symlink to the later,
 - `lib` for library files and
 - `lib/menu` for menu entries.
 
