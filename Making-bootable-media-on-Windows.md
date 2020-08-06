@@ -23,7 +23,7 @@
 ### Confirm that the media you want to make bootable is selected, or use the drop down to browse for the correct drive.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r6.png)
 
-### Double click `SELECT` to browse for the ISO we mounted earlier
+### Click `SELECT` to browse for the ISO we mounted earlier
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r7.png)
 
 ### Browse for the ISO, and select it.
