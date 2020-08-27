@@ -8,7 +8,7 @@
 ### Once the ISO has been transfered to a Windows machine, Double click the iso, and Windows will automatically mount it as a virtual CD-ROM drive.  
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r1.png)
 
-### Select the new CD-ROM drive, and you should see it's contents on the right.  
+### Select the new CD-ROM drive on the left, and you should see it's contents on the right.  
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r2.png)
 
 ### Double click the rufus folder  
