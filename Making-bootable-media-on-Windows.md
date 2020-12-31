@@ -1,6 +1,6 @@
 ## You can use the [Rufus][] utility by Pete Batard
 [Rufus]: http://www.rufus.ie
-### Please note that due to artificial restrictions of the official release, you must use the modified version that is downloaded during install.
+### Please note that due to artificial restrictions in the official release of Rufus, you must use the modified version that is downloaded during install.
 
 ### Before running build in the development environment, make sure the rufus port is installed with the following command.  
 `prt-get install rufus`  
