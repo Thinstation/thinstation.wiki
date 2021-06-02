@@ -1,4 +1,4 @@
-_These are my notes of the process._
+_These are my notes of the process, sans the dead-ends that I went down before figuring out my mistakes._
 
 ### Environment: 
 * Small school with ~ 35 aging computers, about 10 of those are for staff.
@@ -30,4 +30,22 @@ Per the '[Deployment Page](https://github.com/Thinstation/thinstation/wiki/Deplo
 
 'mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot /dev/sdc'  
 
-I tried this on a ThinkPad W500
+I tried this on a ThinkPad W500, and...success! Next step: try trimming out unnecessary packages, and adding the NoMachine NX client.
+
+If you like Nano for text editing, do this in the chroot building environment; I like Neovim, so I did this from another terminal window:
+
+`cd <path-to-environment>`
+
+`sudo nvim build.conf' [sudo isn't needed in the chroot environment]
+
+Removed (commented out):
+* VMWare, Virtualbox-4.1, and qemu lines (Machine module list)
+* module CIFS
+* all language packages except English-US
+* package freerdp
+* package chrome
+
+Added (uncommented):
+* package networkmanager (for wifi)
+* package nx (NoMachine NX client)
+
