@@ -57,5 +57,6 @@ To Do/Research:
 * Custom-idle
 * https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/xdesktop-kiosk/build/conf/50openbox
 * https://github.com/Thinstation/thinstation/blob/master/ts/build/Documentation/README.local-install OR https://github.com/Thinstation/thinstation/wiki/Using-the-hdupdate-package
+* What about Quickbooks? (Dual-boot? With 8G SATA SSD cards?)
 
 
