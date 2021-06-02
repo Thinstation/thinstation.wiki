@@ -36,7 +36,7 @@ If you like Nano for text editing, do this in the chroot building environment; I
 
 `cd <path-to-environment>`
 
-`sudo nvim build.conf' [sudo isn't needed in the chroot environment]
+`sudo nvim build.conf` [sudo isn't needed in the chroot environment]
 
 Removed (commented out):
 * VMWare, Virtualbox-4.1, and qemu lines (Machine module list)
