@@ -71,6 +71,8 @@ Apparently the NX client version is hard coded in the script? After looking at /
 
 This time, success!
 
+As was noted [here](https://github.com/Thinstation/thinstation/issues/570), the file name comes from /build/build.urls, so I could edit the _param nxurl_, but since I can't feed it the correct download url anyway, it's just as simple to rename the manually downloaded file as I did above.
+
 
 
 ---
