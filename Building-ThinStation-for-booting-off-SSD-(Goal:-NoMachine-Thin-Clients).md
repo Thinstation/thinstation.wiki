@@ -55,7 +55,7 @@ Ran the build again:
 
 `./build --savedir --allmodules`
 
-#NoMachine package won't install# 
+### NoMachine package won't install 
 
 Encountered [this error](https://github.com/Thinstation/thinstation/issues/644); apparently the download link structure at NoMachine has changed. 
 
