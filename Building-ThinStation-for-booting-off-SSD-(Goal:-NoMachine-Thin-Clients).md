@@ -55,6 +55,8 @@ Ran the build again:
 
 `./build --savedir --allmodules`
 
+NoMachine package won't install# 
+
 Encountered [this error](https://github.com/Thinstation/thinstation/issues/644); apparently the download link structure at NoMachine has changed. 
 
 Per Doncuppjr's suggestion, I downloaded the NX client manually, and copied it into /thinstation/downloads (I couldn't use wget for the very reason that the build script failed: no link). The problem package was in there, so I knew I was in the right place.
