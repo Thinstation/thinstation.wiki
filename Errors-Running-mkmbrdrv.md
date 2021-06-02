@@ -1,3 +1,4 @@
+This is a page for errors that I encountered enroute to my NoMachine Terminal Server setup as documented [here](
 [root@TS_chroot]/build# mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot /dev/sdc
 All data on the selected device is about to be overwritten!
 Are you sure you want to do this?
