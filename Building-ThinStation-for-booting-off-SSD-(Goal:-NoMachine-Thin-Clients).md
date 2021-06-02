@@ -44,8 +44,18 @@ Removed (commented out):
 * all language packages except English-US
 * package freerdp
 * package chrome
+* package cups
 
 Added (uncommented):
 * package networkmanager (for wifi)
 * package nx (NoMachine NX client)
+* package custom-idle
+
+To Do/Research:
+* NX config 
+* wifi config
+* Custom-idle
+* https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/xdesktop-kiosk/build/conf/50openbox
+* https://github.com/Thinstation/thinstation/blob/master/ts/build/Documentation/README.local-install OR https://github.com/Thinstation/thinstation/wiki/Using-the-hdupdate-package
+
 
