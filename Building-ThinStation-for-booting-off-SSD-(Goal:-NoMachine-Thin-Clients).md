@@ -73,17 +73,32 @@ This time, success!
 
 As was noted [here](https://github.com/Thinstation/thinstation/issues/570), the file name comes from /build/build.urls, so I could edit the _param nxurl_, but since I can't feed it the correct download url anyway, it's just as simple to rename the manually downloaded file as I did above.
 
-###Fine-Tuning the Configuration
+### Fine-Tuning the Configuration
 
 Now for the details. I want users to get to their desktop sessions with as few clicks as possible, setting as few options as possible. So I want to pass on these parameters:
 * Wifi SSID and key; some of the clients will use wifi
 * NX launches on startup, no option to close it, no access to desktop environment ([possibly this](https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/xdesktop-kiosk/build/conf/50openbox)?)
 * Server IP; there will only be one target server
-* [Update TS on client boot](https://github.com/Thinstation/thinstation/blob/master/ts/build/Documentation/README.local-install); we may migrate to actual thin client hardware (maybe [Chromeboxes](link to chromebox hack script)?) depending on the difference in power consumption over time, but for now, I plan to acquire small (16G or less) SSD's. For our accounting class (which uses QuickBooks), I may need to leave some clients dual-booting into Windows, so I'll set a short BIOS time-out to let users choose the Windows drive if they need a desktop version of QB.
+* [Update TS on client boot](https://github.com/Thinstation/thinstation/blob/master/ts/build/Documentation/README.local-install); we may migrate to actual thin client hardware (maybe [Chromeboxes](link to chromebox hack script)?) depending on the difference in power consumption over time, but for now, I plan to acquire small (16G or less) SSD's. For our accounting class (which uses QuickBooks), I may need to leave some clients dual-booting into Windows, so I'll set a short BIOS time-out to let users choose the Windows drive if they need a desktop version of QB. NOTE: this will also make it trivial to hand out multiple TS images (e.g, one for staff and one for students), if that becomes helpful.
 * Custom-idle; we have trouble getting our student computers turned off at the end of the day. However, I don't want to turn teachers' computers off automatically, unless at a certain time of the day (night), because they may be away from their machines for longer than the time-out I want to set for the student computers.
-
 
 ---
 
-To Do/Research:
+The documentation is detailed, but it took a bit to wrap my brain around the configuration file structure. 
 
+I believe I want to edit the thinstation.conf.buildtime, so I saved a copy as .orig, and will edit this one.
+
+### Local-Install
+
+(From [here](https://github.com/Thinstation/thinstation/blob/master/ts/build/Documentation/README.local-install)
+
+Back in build.conf, I added (uncommented):
+* package local-install
+* package netfiles
+
+I set these parameters to match our situation:
+param basepath       prod
+param baseurl        http://192.168.10.38
+param basename       thinstation
+
+I tested the server (which is an NGINX server that I was able to get files onto via rsync, and off of via wget), but ran into issues. I'm holding off on this until I know for sure it isn't a LAN settings issue.
