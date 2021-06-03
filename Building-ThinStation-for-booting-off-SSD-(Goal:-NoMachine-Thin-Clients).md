@@ -127,33 +127,36 @@ removing (commenting) these lines from thinstation.conf.buildtime:
 
 ...and adding these lines to thinstation.conf.buildtime (make sure to uncomment the relevant lines):
 
-# Setup for a "desktop kiosk" e.g. a desktop without any system menus
-# SESSION_0 and SESSION_1 is MANDATORY. More sessions may be added.
+> # Setup for a "desktop kiosk" e.g. a desktop without any system menus  
+> # SESSION_0 and SESSION_1 is MANDATORY. More sessions may be added.  
+> #ICONMODE=MANUAL  
+> MENU_SHOWABOUT=true    # Have an about box or not  
+>  
+> SESSION_0_TITLE="openbox"  
+> SESSION_0_TYPE=openbox  
+> SESSION_0_AUTOSTART=On  
+>   
+> SESSION_1_TITLE="Exit"  
+> SESSION_1_TYPE=poff  
+> SESSION_1_AUTOSTART=Off  
+> SESSION_1_ICON=On  
+> 
+> # Add any additional package you may want, but keep AUTOSTART=Off and  
+> # ICON=On for each session  
+>  
+> #SESSION_2_TITLE="NX"  
+> #SESSION_2_TYPE=nx  
+> #SESSION_2_NX_GENERAL_SERVER_HOST=192.168.10.10  
+> #SESSION_2_AUTOSTART=Off  
+> #SESSION_2_ICON=On  
+>   
+> # End of desktop kiosk setup
 
-#ICONMODE=MANUAL
-MENU_SHOWABOUT=true    # Have an about box or not
 
-SESSION_0_TITLE="openbox"
-SESSION_0_TYPE=openbox
-SESSION_0_AUTOSTART=On
+ the options set here are those that go in the [.nxs file](https://knowledgebase.nomachine.com/DT11R00186#3)
 
-SESSION_1_TITLE="Exit"
-SESSION_1_TYPE=poff
-SESSION_1_AUTOSTART=Off
-SESSION_1_ICON=On
-
-# Add any additional package you may want, but keep AUTOSTART=Off and
-# ICON=On for each session
-
-#SESSION_2_TITLE="NX"
-#SESSION_2_TYPE=nx
-#SESSION_2_NX_GENERAL_SERVER_HOST=192.168.10.10
-#SESSION_2_AUTOSTART=Off
-#SESSION_2_ICON=On
-
-# End of desktop kiosk setup
-
-### Attempts at leaning the Build
+Questions: what is the 
+### Attempts at Leaning the Build
 
 From build.conf
 * package gnome-control-center
