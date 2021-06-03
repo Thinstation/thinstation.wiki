@@ -102,3 +102,60 @@ param baseurl        http://192.168.10.38
 param basename       thinstation
 
 I tested the server (which is an NGINX server that I was able to get files onto via rsync, and off of via wget), but ran into issues. I'm holding off on this until I know for sure it isn't a LAN settings issue.
+
+### xdesktop-kiosk
+
+Back in build.conf, I added 
+* package xdesktop-kiosk
+
+I couldn't find much help on configuration options, but from [this page](https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/xdesktop-kiosk/build/conf/50openbox), I tried 
+remove from build.conf:
+* #package xfwm4
+#package xfwm4-extra
+#package xfce4-power-manager
+#package terminal       # Terminal emulator for xfwm4 -- Pulls in xfwm4
+#package thunar         # File Manager for xfwm4 -- Pulls in xfwm4
+
+Add:
+package openbox     # A spartin clean/fast window manager.                                                                      
+package xdesktop-kiosk      # A locked down desktop kiosk using the openbox wm (See packages/xdesktop-kiosk/build/conf for                     # more help.
+
+removing (commenting) these lines from thinstation.conf.buildtime:
+
+* #SESSION_0_TYPE=xfwm4
+* #SESSION_0_AUTOSTART=on
+
+...and adding these lines to thinstation.conf.buildtime (make sure to uncomment the relevant lines):
+
+# Setup for a "desktop kiosk" e.g. a desktop without any system menus
+# SESSION_0 and SESSION_1 is MANDATORY. More sessions may be added.
+
+#ICONMODE=MANUAL
+MENU_SHOWABOUT=true    # Have an about box or not
+
+SESSION_0_TITLE="openbox"
+SESSION_0_TYPE=openbox
+SESSION_0_AUTOSTART=On
+
+SESSION_1_TITLE="Exit"
+SESSION_1_TYPE=poff
+SESSION_1_AUTOSTART=Off
+SESSION_1_ICON=On
+
+# Add any additional package you may want, but keep AUTOSTART=Off and
+# ICON=On for each session
+
+#SESSION_2_TITLE="NX"
+#SESSION_2_TYPE=nx
+#SESSION_2_NX_GENERAL_SERVER_HOST=192.168.10.10
+#SESSION_2_AUTOSTART=Off
+#SESSION_2_ICON=On
+
+# End of desktop kiosk setup
+
+### Attempts at leaning the Build
+
+From build.conf
+* package gnome-control-center
+* package volumeicon
+* package xorg7-vmware
