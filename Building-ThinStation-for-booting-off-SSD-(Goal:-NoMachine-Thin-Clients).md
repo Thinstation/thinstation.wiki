@@ -159,7 +159,14 @@ I may be starting to figure this out: I found the nxclient.cfg in the build envi
 
 In recent NoMachine Enterprise Client installs, this corresponds with [player.cfg](https://www.nomachine.com/pdf/The_most_frequently_asked_options_for_pre-configuring_the_client_and_the_session_behavior.pdf). There are decent explanations in this doc.
 
-Also in this doc are instructions about the connection file, which is a config file saved for every connection you set up in the client. In Linux, these are stored at ~/Documents/NoMachine/. Again, this is easy to find, if you know [where](https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/nx/build/conf/50nx) to look. Probably the best way to get the right options set here is to run the client from your desktop, set up a session like you want it (In my case, the connection is called "PCS Terminal Server."), then open the connection file (~/Documents/NoMachine/PCS Terminal Server.nxs), and copy the configuration (or at least the relevant lines/sections) over to 50nx in the build environment.
+Also in this doc are instructions about the connection file, which is a config file saved for every connection you set up in the client. In Linux, these are stored at ~/Documents/NoMachine/. Again, this is easy to find, if you know [where](https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/nx/build/conf/50nx) to look. Probably the best way to get the right options set here is to run the client from your desktop, set up a session like you want it (In my case, the connection is called "PCS Terminal Server."), then open the connection file (~/Documents/NoMachine/PCS Terminal Server.nxs), and adapt the configuration (or at least the relevant lines/sections) to 50nx in the build environment. This isn't a straightforward copy/paste, because the format in 50nx is different, but the instructions are clear. For example, in my connection file (PCS Terminal Server.nxs), I have this line in the <group name="General" > section:
+
+> <option key="Server host" value="192.168.10.10" />
+
+The format in 50nx looks like this:
+
+>  SESSION_#_NX_GENERAL_SERVER_HOST="192.168.10.10"
+
 
 Questions: what is the 
 ### Attempts at Leaning the Build
