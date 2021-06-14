@@ -29,7 +29,7 @@ Per the '[Deployment Page](https://github.com/Thinstation/thinstation/wiki/Deplo
 
 `fdisk -l |grep -e "Disk /"` (my USB thumb drive is on /dev/sdc)
 
-'mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot /dev/sdc'  
+`mkmbrdrv -o /build/boot-images/syslinux -p d:0:boot /dev/sdc`
 
 I tried this on a ThinkPad W500, and...success! Next step: try trimming out unnecessary packages, and adding the NoMachine NX client.
 
