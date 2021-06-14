@@ -16,8 +16,9 @@ _These are my notes of the process, sans the dead-ends that I went down before f
 
 `cd thinstation`
 
-`./setup-chroot`
+`sudo ./setup-chroot`
 
+(NOTE: if you reboot or otherwise leave the build environment, you will need to run the setup again.)
 Went with the default config for the first round:
 
 `cd /build`
