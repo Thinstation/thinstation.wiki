@@ -13,4 +13,4 @@ At this point, the installer GUI pulled up, the server installation completed, a
 >sudo apt install python-dev libldap2-dev libsasl2-dev gcc  
 >pip install python-ldap  
 
-I reran the ThinLinc Setup, but for some reason, it still didn't work. Since I'm not planning to use LDAP, I let it go for now.
+I reran the ThinLinc Setup, but for some reason, it still didn't work. Since I'm not planning to use LDAP, I let it go for now. (*NOTE:* you need to uncheck the option to install this package so that the setup will finish.)
