@@ -6,7 +6,7 @@ _These are my notes of the process, sans the dead-ends that I went down before f
 * Server: Dell r710, 64G RAM, RAID, XCP-NG host; managed over Xen Orchestra
 
 ### Target:
-* A VM running Linux Mint Cinnamon 20.4 and NoMachine NX Terminal Server
+* A VM running Linux Mint Cinnamon 20.4 and ThinLinc Terminal Server. Notes about the server [here](https://github.com/Thinstation/thinstation/wiki/Installing-ThinLinc-Server-for-a-thin-client-environment).
 * Clients (aforementioned aging computers) booting ThinStation from a small SSD, with all NoMachine Client options baked in, leaving no options except choosing another boot device at BIOS. 
 
 ### Steps:
