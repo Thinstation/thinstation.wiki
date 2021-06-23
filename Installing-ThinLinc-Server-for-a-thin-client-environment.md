@@ -19,3 +19,6 @@ Accessing the server via a browser, I get "You are currently running in fallback
 Do you want to restart Cinnamon?
 
 Checking the box didn't help.
+
+Installing VirtualGL made a significant difference
+
