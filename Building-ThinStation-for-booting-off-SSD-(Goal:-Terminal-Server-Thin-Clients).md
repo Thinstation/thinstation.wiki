@@ -7,10 +7,10 @@ _These are my notes of the process, sans the dead-ends that I went down before f
 
 ### Target:
 * A VM running Linux Mint Cinnamon 20.4 and ThinLinc Terminal Server. Notes about the server [here](https://github.com/Thinstation/thinstation/wiki/Installing-ThinLinc-Server-for-a-thin-client-environment).
-* Clients (aforementioned aging computers) booting ThinStation from a small SSD, with all NoMachine Client options baked in, leaving no options except choosing another boot device at BIOS. 
+* Clients (aforementioned aging computers) booting ThinStation from a small SSD, with all ThinLinc Client options baked in, leaving no options except choosing another boot device at BIOS. 
 
 ### Steps:
-* Cloned thinstation.git per 'Getting Started.' onto my ThinkPad W520 (16G RAM, Core i7, OS and home on an SSD, put the Thinstation build environment on an HDD...it was a little slow. My OS is Linux Mint 19.2) [Note: as of v6.2 this takes 11.7 GB of space.]
+* Cloned thinstation.git per 'Getting Started.' onto my ThinkPad W53H0 (16G RAM, Core i7, OS and home on an SSD, put the Thinstation build environment on an HDD...it was a little slow. My OS is Linux Mint 19.2) [Note: as of v6.2 this takes 11.7 GB of space.]
 
 `git clone --depth 1 git://github.com/Thinstation/thinstation.git`
 
@@ -49,7 +49,7 @@ Removed (commented out):
 
 Added (uncommented):
 * package networkmanager (for wifi)
-* package nx (NoMachine NX client)
+* package thinlinc
 * package custom-idle
 
 Ran the build again:
