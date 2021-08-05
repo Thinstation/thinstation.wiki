@@ -64,7 +64,18 @@ The version of the client had changed, so I got an error in the build process. A
 
 Now for the details. I want users to get to their desktop sessions with as few clicks as possible, setting as few options as possible. So I want to pass on these parameters:
 * Wifi SSID and key; some of the clients will use wifi
-* NX launches on startup, no option to close it, no access to desktop environment ([possibly this](https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/xdesktop-kiosk/build/conf/50openbox)?)
+Per [ThinLinc Documentation](https://www.cendio.com/resources/docs/tag-devel/html/thinstation.html), I added these first to the thinstation.conf.network, only to discover that these are only valid for boot time configuration. So I added them to the bottom of thinstation.conf.buildtime: 
+
+`SESSION_0_TYPE=thinlinc`
+`SESSION_0_THINLINC_SERVER=pc.pilgrimcs.org`
+`SESSION_0_THINLINC_CONFIG_NFS_SERVER_ENABLED=0`
+`SESSION_0_THINLINC_CONFIG_NFS_EXPORTS=/mnt/usbdevice,rw,/mnt/cdrom,ro`
+`SESSION_0_THINLINC_CONFIG_NFS_SERVER_ENABLED=1`
+`SESSION_0_THINLINC_CONFIG_SOUND_ENABLED=1`
+`SESSION_0_THINLINC_CONFIG_NFS_ROOT_WARNING=0`
+
+and commented out
+* ThinLinc client launches on startup, no option to close it, no access to desktop environment ([possibly this](https://github.com/Thinstation/thinstation/blob/master/ts/build/packages/xdesktop-kiosk/build/conf/50openbox)?)
 * Server IP; there will only be one target server
 * [Update TS on client boot](https://github.com/Thinstation/thinstation/blob/master/ts/build/Documentation/README.local-install) OR ([HDUPDATE](https://github.com/Thinstation/thinstation/wiki/Using-the-hdupdate-package) (not sure which is preferable?); we may migrate to actual thin client hardware (maybe [Chromeboxes](link to chromebox hack script)?) depending on the difference in power consumption over time, but for now, I plan to acquire small (16G or less) SSD's. For our accounting class (which uses QuickBooks), I may need to leave some clients dual-booting into Windows, so I'll set a short BIOS time-out to let users choose the Windows drive if they need a desktop version of QB. NOTE: this will also make it trivial to hand out multiple TS images (e.g, one for staff and one for students), if that becomes helpful.
 * Custom-idle; we have trouble getting our student computers turned off at the end of the day. However, I don't want to turn teachers' computers off automatically, unless at a certain time of the day (night), because they may be away from their machines for longer than the time-out I want to set for the student computers.
