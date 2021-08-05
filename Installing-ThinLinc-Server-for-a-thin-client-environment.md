@@ -8,6 +8,8 @@ First glitch was that the server installation halted with an error message. In t
 >wget http://archive.ubuntu.com/ubuntu/pool/universe/p/pygtk/python-gtk2_2.24.0-5.1ubuntu2_amd64.deb  
 >sudo apt-get install ./python-gtk2_2.24.0-5.1ubuntu2_amd64.deb
 
+This will give more errors, but following the apt-get suggestion (apt --fix-broken install) should fix it.
+
 At this point, the installer GUI pulled up, the server installation completed, and I clicked through to begin the server setup. Here I hit a glitch with python-ldap. I found [these notes](http://geobib.fr/blog/2020-08-28-python-ldap-ubuntu-20), and after [installing pip](https://linuxhint.com/installing_pip_linux_mint/), I ran these commands to install python-ldap:
 
 >sudo apt install python-dev libldap2-dev libsasl2-dev gcc  
