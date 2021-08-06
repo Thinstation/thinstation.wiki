@@ -17,10 +17,5 @@ At this point, the installer GUI pulled up, the server installation completed, a
 
 I reran the ThinLinc Setup, but for some reason, it still didn't work. Since I'm not planning to use LDAP, I let it go for now. (*NOTE:* you need to uncheck the option to install this package so that the setup will finish.)
 
-Accessing the server via a browser, I get "You are currently running in fallback mode. If you suspect the source fo the crash is a local extension, applet or desklet, you can disable downloaded add-ons using the checkbox below. 
-Do you want to restart Cinnamon?
-
-Checking the box didn't help.
-
 Installing VirtualGL made a significant difference
 
