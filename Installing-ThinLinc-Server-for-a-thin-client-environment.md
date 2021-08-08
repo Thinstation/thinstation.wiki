@@ -17,5 +17,11 @@ At this point, the installer GUI pulled up, the server installation completed, a
 
 I reran the ThinLinc Setup, but for some reason, it still didn't work. Since I'm not planning to use LDAP, I let it go for now. (*NOTE:* you need to uncheck the option to install this package so that the setup will finish.)
 
-Installing VirtualGL made a significant difference
+Installing VirtualGL made a significant difference. Make sure to follow the directions explicitly, especially about when to install proprietary drivers.
+1. Uninstall (or wait to install) nVidia proprietary drivers.
+2. Install the VirtualGL package.
+3. Install nVidia drivers.
+4. Configure VirtualGL (vglserver_config). We said 'No' to all 3 restriction questions because we weren't concerned about the security risks in our situation, and we didn't know for sure that saying 'Yes' would work for us. 
+
+Next problem: VirtualGL doesn't play nicely with KTouch.
 
