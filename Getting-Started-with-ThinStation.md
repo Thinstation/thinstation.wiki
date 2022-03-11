@@ -24,7 +24,7 @@ You'll always laucch this before creating a new build or iso.
  
 This will take a few seconds. You will end up reading the file [`README.md`](https://github.com/Thinstation/thinstation/blob/6.2-Stable/README.md). Leave the pager application by pressing `q`. 
 
-Let’s move on with building your first ThinStation boot image:
+Let’s move on with building your first ThinStation boot image (always as _root_ in chroot environment):
 ```
 cd /build
 ./build --savedir
