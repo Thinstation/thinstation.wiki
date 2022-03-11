@@ -65,8 +65,14 @@ options. (rdesktop, Citrix ICA, NX, ThinLinc)
 
 #### Automatic - Single Session on Microsoft Server via RDP
 
+First of all uncomment this line in **build.conf** file:
+
+`package rdesktop     # X RDP Client for Windows Terminal Services`
+
 **Scenario:** You have a workstation that should automatically connect
 into your Terminal Services server.
+
+Add this lines to file **thinstation.conf.buildtime** :
 
     RECONNECT_PROMPT=On
     SESSION_0_TYPE=rdesktop
