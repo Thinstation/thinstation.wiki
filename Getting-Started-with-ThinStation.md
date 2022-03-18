@@ -1,4 +1,3 @@
-## Русские пошел на хуй.
 ## Choosing a build environment
 First of all you have to set up a **[ThinStation](https://thinstation.org/) build environment** for boot images. You can choose between either
 * a pre-configured, dedicated Linux installation called **[[“DevStation”|DevStation setup]]** or
