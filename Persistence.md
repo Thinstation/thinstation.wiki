@@ -5,7 +5,7 @@ You will need to include the ext4 module in your build, and the following lines 
 `MOUNT_0="LABEL=boot     /boot           auto    x-mount.mkdir,defaults  0	0"`  
 `MOUNT_1="LABEL=home     /home           auto    x-mount.mkdir,defaults  0	0"`
 
-When you partition the drive, you will need at least 2 partitions. One FAT32 called boot, and an ext4 partition called home.
+When you partition the drive, you will need at least 2 partitions. One FAT32 called boot, and an EXT4 partition called home.
 
 /ts/bin/flash will do this for you if the drive is installed in the build system.
 
