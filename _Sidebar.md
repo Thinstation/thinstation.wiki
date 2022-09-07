@@ -9,6 +9,7 @@
 - [[Deployment]]
 - [[Machine profiles|Machine-profiles]]
 - [[CD to USB disk|Making bootable media on Windows]]
+- [[Persistence]]
 - [[Updating ThinStation|Updating-your-repository]]
 - [[Debugging]]
 - [[FAQ]]
