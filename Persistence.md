@@ -7,4 +7,6 @@ You will need to include the ext4 module in your build, and the following lines 
 
 When you partition the drive, you will need at least 2 partitions. One FAT32 called boot, and an ext4 partition called home.
 
+/ts/bin/flash will do this for you if the drive is installed in the build system.
+
 That's it.
