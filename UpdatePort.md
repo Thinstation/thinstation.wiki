@@ -9,7 +9,7 @@ Probably the best is to start with a clear environment just from the beginning.
 
 **git clone --depth 1 https://github.com/Thinstation/thinstation.git** \
 A folder thinstation with the clone is created.
-Start the  ** ./setup-chroot**, so the the base environment is build
+Start the  ** ./setup-chroot**, so the the base environment is build \
 
 cd /ts/ports/core/gcc\
 
