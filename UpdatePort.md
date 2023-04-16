@@ -5,11 +5,11 @@ libstdc++so.6 will be updated also.
 List GLIBC Versions in current environment: \
 **strings /usr/lib/libstdc++.so.6 | grep GLIBC**
 
-Probably the best is to start with a clear environment just from the beginning.\
+Probably the best is to start with a clear environment just from the beginning.
 
-git clone --depth 1 https://github.com/Thinstation/thinstation.git\
-A folder thinstation with the clone is created.\
-Start the ./setup-chroot, so the the base environment is build\
+**git clone --depth 1 https://github.com/Thinstation/thinstation.git\**
+A folder thinstation with the clone is created.
+Start the  ** ./setup-chroot**, so the the base environment is build
 
 cd /ts/ports/core/gcc\
 
