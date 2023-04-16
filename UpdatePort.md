@@ -7,7 +7,7 @@ List GLIBC Versions in current environment: \
 
 Probably the best is to start with a clear environment just from the beginning.
 
-**git clone --depth 1 https://github.com/Thinstation/thinstation.git\**
+**git clone --depth 1 https://github.com/Thinstation/thinstation.git**
 A folder thinstation with the clone is created.
 Start the  ** ./setup-chroot**, so the the base environment is build
 
