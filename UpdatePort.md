@@ -2,7 +2,7 @@ Sometimes an update for a port is needed.\
 Here are the steps, with example gcc 12.2\
 libstdc++so.6 will be updated also.
 
-**List GLIBC Versions in current environment \**
+**List GLIBC Versions in current environment **
 **strings /usr/lib/libstdc++.so.6 | grep GLIBC** \
 
 
