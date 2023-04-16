@@ -54,6 +54,10 @@ Start again, now the package should install. \
 **pkgmk -i -u** \
 
 
+Add the end the new gcc is installed in the build environment, \
+and a new port file is generated. This file and the pkgfile you can use \
+for a new build environment to short up time for compiling and all the \
+neccessary steps.
 
 
 
