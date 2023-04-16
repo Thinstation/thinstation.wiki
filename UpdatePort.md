@@ -13,7 +13,7 @@ Start the  ** ./setup-chroot**, so the the base environment is build \
 
 cd /ts/ports/core/gcc \
 
-Edit the Pkgfile and change the gcc and islversion \
+Edit the Pkgfile and change the gcc and islversion 
 Both needs to fit together, also chck the download links \
 
 _name=gcc_ \
@@ -34,7 +34,7 @@ pkgmk is the needed tool, but you need to modify.
 Comment the line \
 export LC_ALL=POSIX to #export LC_ALL=POSIX \
 
-#Create locale, otherwise bsdtar will fail \
+#Create locale, otherwise bsdtar will fail 
 **localedef -c -f UTF-8 -i en_US en_US.UTF-8**
 **export LC_ALL=en_US.UTF-8**
 
