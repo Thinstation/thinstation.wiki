@@ -39,18 +39,18 @@ export LC_ALL=POSIX to #export LC_ALL=POSIX \
 **export LC_ALL=en_US.UTF-8**
 
 **pkgmk -i -d** \
-#The download for the gcc and isl file should start.
-#But md5sum does not fit to the local stored
-#Reset md5.
-**pkgmk -um**
+#The download for the gcc and isl file should start. \
+#But md5sum does not fit to the local stored \
+#Reset md5. \
+**pkgmk -um** \
 
-#Start the build process, will take hours...
-**pkgmk -i -u**
-======> ERROR: Building '/ts/ports/core/gcc/gcc#12.2.0-1.pkg.tar.xz' failed.
-Reset the footprint
-**pkgmk -uf**
+#Start the build process, will take hours... \
+**pkgmk -i -u** \
+======> ERROR: Building '/ts/ports/core/gcc/gcc#12.2.0-1.pkg.tar.xz' failed. \
+Reset the footprint \
+**pkgmk -uf** \
 
-**pkgmk -i -u**
+**pkgmk -i -u** \
 
 
 
