@@ -11,22 +11,22 @@ Probably the best is to start with a clear environment just from the beginning.
 A folder thinstation with the clone is created.
 Start the  ** ./setup-chroot**, so the the base environment is build \
 
-cd /ts/ports/core/gcc\
+cd /ts/ports/core/gcc \
 
-Edit the Pkgfile and change the gcc and islversion\
-Both needs to fit together, also chck the download links\
+Edit the Pkgfile and change the gcc and islversion \
+Both needs to fit together, also chck the download links \
 
-_name=gcc_
-_version=12.2.0_
-__version=7_
-__islver=0.24_
-_release=1_
-__commit=c2103c17_
-_checkdepends=('dejagnu' 'inetutils')_
-_options=('!emptydirs')_
-_source=(ftp://gcc.gnu.org/pub/gcc/infrastructure/isl-${_islver}.tar.bz2 \_
-        _ftp://gcc.gnu.org/pub/gcc/releases/gcc-$version/$name-$version.tar.xz_
-        _)_
+_name=gcc_ \
+_version=12.2.0_ \
+__version=7_ \
+__islver=0.24_ \
+_release=1_ \
+__commit=c2103c17_ \
+_checkdepends=('dejagnu' 'inetutils')_ \
+_options=('!emptydirs')_ \
+_source=(ftp://gcc.gnu.org/pub/gcc/infrastructure/isl-${_islver}.tar.bz2 \_ \
+        _ftp://gcc.gnu.org/pub/gcc/releases/gcc-$version/$name-$version.tar.xz_ \
+        _)_ \
 
 pkgmk is the needed tool, but you need to modify.
 
