@@ -3,8 +3,7 @@ Here are the steps, with example gcc 12.2\
 libstdc++so.6 will be updated also.
 
 List GLIBC Versions in current environment: \
-**strings /usr/lib/libstdc++.so.6 | grep GLIBC** \
-
+**strings /usr/lib/libstdc++.so.6 | grep GLIBC**
 
 Probably the best is to start with a clear environment just from the beginning.\
 
