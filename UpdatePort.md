@@ -35,22 +35,22 @@ Comment the line \
 export LC_ALL=POSIX to #export LC_ALL=POSIX \
 
 #Create locale, otherwise bsdtar will fail 
-**localedef -c -f UTF-8 -i en_US en_US.UTF-8**
+**localedef -c -f UTF-8 -i en_US en_US.UTF-8** \
 **export LC_ALL=en_US.UTF-8**
 
-**pkgmk -i -d**
-#The download fpr the gcc and isl file should start.
+**pkgmk -i -d** \
+#The download for the gcc and isl file should start.
 #But md5sum does not fit to the local stored
 #Reset md5.
-pkgmk -um
+**pkgmk -um**
 
 #Start the build process, will take hours...
-pkgmk -i -u
+**pkgmk -i -u**
 ======> ERROR: Building '/ts/ports/core/gcc/gcc#12.2.0-1.pkg.tar.xz' failed.
 Reset the footprint
-pkgmk -uf
+**pkgmk -uf**
 
-pkgmk -i -u
+**pkgmk -i -u**
 
 
 
