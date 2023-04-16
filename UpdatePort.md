@@ -50,6 +50,7 @@ export LC_ALL=POSIX to #export LC_ALL=POSIX \
 Reset the footprint \
 **pkgmk -uf** \
 
+Start again, now the package should install. \
 **pkgmk -i -u** \
 
 
