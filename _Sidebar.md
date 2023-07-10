@@ -4,6 +4,7 @@
   - [[build.conf|build.conf]]
   - [[thinstation.conf|thinstation.conf]]
   - [[Examples|Examples]]
+- [[VMWare View & Citrix ICA]]
 - [[Certificates]]
 - [[Secureboot]]
 - [[Deployment]]
