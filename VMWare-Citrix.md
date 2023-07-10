@@ -1,0 +1,3 @@
+## Proprietary Applications
+
+We try and make it easy for you to integrate these kinds of applications into your builds, but we can only go so far. You will need to go the owner of applications like VMWare Horizon View and Citrix ICA, and agree to their terms and conditions for use before downloading the software package necessary for integration. Once downloaded, place the bundle in /downloads of your TS build env. You might need to update `/build/build.urls` with the filename.
