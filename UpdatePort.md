@@ -1,71 +1,94 @@
-Sometimes an update for a port is needed.\
-Here are the steps, with example gcc 12.2\
-libstdc++so.6 will be updated also.
+# Update GCC and libstdc++ in the Environment
 
-List GLIBC Versions in current environment: \
-**strings /usr/lib/libstdc++.so.6 | grep GLIBC**
+This documentation guides you through the process of updating GCC (with an example using GCC 12.2). As part of this update, `libstdc++.so.6` will also be updated.
 
-Probably the best is to start with a clear environment just from the beginning.
+## Prerequisites:
+1. **Verify GLIBC Versions**: 
+    ```bash
+    strings /usr/lib/libstdc++.so.6 | grep GLIBC
+    ```
+2. **Fresh Environment**: To ensure a smooth process, it's recommended to start with a fresh environment.
 
-**git clone --depth 1 https://github.com/Thinstation/thinstation.git** \
-A folder thinstation with the clone is created.
-Start the  ** ./setup-chroot**, so the the base environment is build \
+## Steps:
 
-cd /ts/ports/core/gcc \
+1. **Clone the Repository**:
+    - Clone the Thinstation repository.
+        ```bash
+        git clone --depth 1 https://github.com/Thinstation/thinstation.git
+        ```
+    - This creates a folder named `thinstation`.
 
-Edit the Pkgfile and change the gcc and islversion 
-Both needs to fit together, also chck the download links \
+2. **Initialize Base Environment**:
+    - Navigate to the cloned directory and run the setup.
+        ```bash
+        cd thinstation
+        ./setup-chroot
+        ```
 
-_name=gcc_ \
-_version=12.2.0_ \
-__version=7_ \
-__islver=0.24_ \
-_release=1_ \
-__commit=c2103c17_ \
-_checkdepends=('dejagnu' 'inetutils')_ \
-_options=('!emptydirs')_ \
-_source=(ftp://gcc.gnu.org/pub/gcc/infrastructure/isl-${_islver}.tar.bz2 \_ \
-        _ftp://gcc.gnu.org/pub/gcc/releases/gcc-$version/$name-$version.tar.xz_ \
-        _)_ \
+3. **Navigate to GCC Port**:
+    ```bash
+    cd /ts/ports/core/gcc
+    ```
 
-pkgmk is the needed tool, but you need to modify.
+4. **Edit the Pkgfile**:
+    - Modify the `Pkgfile` to update the GCC and ISL version. Ensure their versions are compatible. Also, verify the download links.
+        ```bash
+        _name=gcc
+        _version=12.2.0
+        __version=7
+        __islver=0.24
+        _release=1
+        __commit=c2103c17
+        _checkdepends=('dejagnu' 'inetutils')
+        _options=('!emptydirs')
+        _source=(ftp://gcc.gnu.org/pub/gcc/infrastructure/isl-${_islver}.tar.bz2 
+                ftp://gcc.gnu.org/pub/gcc/releases/gcc-$_version/$_name-$_version.tar.xz)
+        ```
 
-**vi /usr/bin/pkgmk** \
-Comment the line \
-export LC_ALL=POSIX to #export LC_ALL=POSIX \
+5. **Modify `pkgmk` Tool**:
+    ```bash
+    vi /usr/bin/pkgmk
+    ```
+    - Comment out the line:
+        ```bash
+        #export LC_ALL=POSIX
+        ```
 
-#Create locale, otherwise bsdtar will fail 
-**localedef -c -f UTF-8 -i en_US en_US.UTF-8** \
-**export LC_ALL=en_US.UTF-8**
+6. **Set the Locale**:
+    - This is required to prevent `bsdtar` failures.
+        ```bash
+        localedef -c -f UTF-8 -i en_US en_US.UTF-8
+        export LC_ALL=en_US.UTF-8
+        ```
 
-**pkgmk -i -d** \
-#The download for the gcc and isl file should start. \
-#But md5sum does not fit to the local stored \
-#Reset md5. \
-**pkgmk -um** \
+7. **Initiate Package Download**:
+    ```bash
+    pkgmk -i -d
+    ```
+    - **Note**: If the MD5 checksum of the downloaded file doesn't match the locally stored one, reset the MD5 checksum using:
+        ```bash
+        pkgmk -um
+        ```
 
-#Start the build process, will take hours... \
-**pkgmk -i -u** \
-======> ERROR: Building '/ts/ports/core/gcc/gcc#12.2.0-1.pkg.tar.xz' failed. \
-Reset the footprint \
-**pkgmk -uf** \
+8. **Build the Package**:
+    - Start the build process. This might take a few hours.
+        ```bash
+        pkgmk -i -u
+        ```
+    - If you encounter an error:
+        ```bash
+        ERROR: Building '/ts/ports/core/gcc/gcc#12.2.0-1.pkg.tar.xz' failed.
+        ```
+    - Reset the footprint using:
+        ```bash
+        pkgmk -uf
+        ```
 
-Start again, now the package should install. \
-**pkgmk -i -u** \
+9. **Reattempt the Build**:
+    ```bash
+    pkgmk -i -u
+    ```
 
-
-Add the end the new gcc is installed in the build environment, \
-and a new port file is generated. This file and the pkgfile you can use \
-for a new build environment to short up time for compiling and all the \
-neccessary steps.
-
-
-
-
-
-
-
-
-
-
+10. **Completion**:
+    - At the end of this process, the new GCC version is installed in the build environment. A new port file will also be generated. You can use this file, along with the `Pkgfile`, to set up a new build environment, saving compilation time and bypassing the steps mentioned above.
 
