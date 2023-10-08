@@ -20,4 +20,4 @@
 - [[hdupdate|Using-the-hdupdate-package]]
 - [[Printers|Printer-configuration]]
 - [[Smartcards|Smart-Cards]]
-- [[UpdatePort|UpdatePort]]
+- [[Update a Port|UpdatePort]]
