@@ -33,15 +33,15 @@ This documentation guides you through the process of updating GCC (with an examp
 4. **Edit the Pkgfile**:
     - Modify the `Pkgfile` to update the GCC and ISL version. Ensure their versions are compatible. Also, verify the download links.
         ```bash
-        _name=gcc
-        _version=12.2.0
-        __version=7
-        __islver=0.24
-        _release=1
-        __commit=c2103c17
-        _checkdepends=('dejagnu' 'inetutils')
-        _options=('!emptydirs')
-        _source=(ftp://gcc.gnu.org/pub/gcc/infrastructure/isl-${_islver}.tar.bz2 
+        name=gcc
+        version=12.2.0
+        _version=7
+        _islver=0.24
+        release=1
+        _commit=c2103c17
+        checkdepends=('dejagnu' 'inetutils')
+        options=('!emptydirs')
+        source=(ftp://gcc.gnu.org/pub/gcc/infrastructure/isl-${_islver}.tar.bz2 
                 ftp://gcc.gnu.org/pub/gcc/releases/gcc-$_version/$_name-$_version.tar.xz)
         ```
 
