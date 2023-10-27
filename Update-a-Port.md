@@ -89,6 +89,7 @@ This documentation guides you through the process of updating GCC (with an examp
     pkgmk -i -u
     ```
 10. **Compress the Build**:
+    For this you need memory, 16GB seems to be minimum 
     ```bash
     shrink gcc
     ```
