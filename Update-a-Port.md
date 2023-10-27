@@ -88,7 +88,11 @@ This documentation guides you through the process of updating GCC (with an examp
     ```bash
     pkgmk -i -u
     ```
+10. **Compress the Build**:
+    ```bash
+    shrink gcc
+    ```
 
-10. **Completion**:
+11. **Completion**:
     - At the end of this process, the new GCC version is installed in the build environment. A new port file will also be generated. You can use this file, along with the `Pkgfile`, to set up a new build environment, saving compilation time and bypassing the steps mentioned above.
 
