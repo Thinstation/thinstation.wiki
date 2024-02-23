@@ -4,10 +4,12 @@ You have to decide which **medium** and appropriate **boot loader** a thin clien
 1. [[CD/DVD|Deployment#booting-from-cd]] with [ISOLINUX][]
 2. [[Removable media or internal storage devices|Deployment#booting-with-syslinux]] with [SYSLINUX][]
 3. [[Network|Deployment#booting-from-network-via-pxe]] with [PXELINUX][]
+4. [[Network|Deployment#booting-from-network-via-ipxe]] with [IPXE][]
 
 [ISOLINUX]: http://www.syslinux.org/wiki/index.php/ISOLINUX
 [SYSLINUX]: http://www.syslinux.org/wiki/index.php/SYSLINUX
 [PXELINUX]: http://www.syslinux.org/wiki/index.php/PXELINUX
+[IPXE]: https://ipxe.org/
 
 A comparison:
 
