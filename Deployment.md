@@ -108,3 +108,6 @@ All of the above files need to reside in the TFTP server root directory (“TFTP
 3. Boot your thin client via PXE.
 
 By default all devices booting via PXE will now load your most recent ThinStation boot image. To change that  behaviour please rename the file `pxelinux/default` in your TFTP root directory to something [more appropriate](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).
+## Booting from network via iPXE
+
+### How to
