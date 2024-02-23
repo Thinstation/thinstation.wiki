@@ -108,6 +108,14 @@ All of the above files need to reside in the TFTP server root directory (“TFTP
 3. Boot your thin client via PXE.
 
 By default all devices booting via PXE will now load your most recent ThinStation boot image. To change that  behaviour please rename the file `pxelinux/default` in your TFTP root directory to something [more appropriate](http://www.syslinux.org/wiki/index.php/PXELINUX#Configuration).
+
 ## Booting from network via iPXE
 
+### Prerequisites
+####DHCP Server
+####HTTP Server (Webserver)
 ### How to
+1 . Same as in PXE How to ->  Set `param bootimages "pxe"` in `build.conf` and rebuild ThinStation.
+2. Copy the following files from the subdirectory `build/boot-images/pxe/boot` of you build environment into your HTTP root directory:
+ - `vmlinuz` (Linux kernel)
+ - `initrd` (initial ramdisk)
