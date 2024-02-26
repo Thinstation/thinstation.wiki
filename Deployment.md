@@ -126,4 +126,9 @@ By default all devices booting via PXE will now load your most recent ThinStatio
  - `vmlinuz` (Linux kernel)
  - `initrd` (initial ramdisk).
 3. Create boot entry in your ipxe menu
- - TBD
+
+`#!ipxe`<br>
+`kernel ${boot-url}/thin/boot/vmlinuz splash=silent,theme:default console=tty1 LM=3`<br>
+`initrd ${boot-url}/thin/boot/initrd`<br>
+`boot `
+
