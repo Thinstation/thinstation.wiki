@@ -126,6 +126,9 @@ By default all devices booting via PXE will now load your most recent ThinStatio
  - `vmlinuz` (Linux kernel)
  - `initrd` (initial ramdisk).
 3. Create boot entry in your ipxe menu
+4. If you have fastboot enabled
+ - Copy `lib.squash` somewhere accessible over http (can be along side `vmlinuz`),
+ - You might also need to set `FASTBOOT_URL=` in `thinstation.conf.buildtime` to point to the directory that contains this file.
 
 `#!ipxe`<br>
 `kernel ${boot-url}/thin/boot/vmlinuz splash=silent,theme:default console=tty1 LM=3`<br>
