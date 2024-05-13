@@ -106,7 +106,7 @@ By default all devices booting via PXE will now load your most recent ThinStatio
 ### How to
 
 1. Build ThinStation.
-2. Copy the following files from the subdirectory `build/boot-images/pxe/boot` of you build environment into your HTTP root directory:
+2. Copy the following files from the subdirectory `build/boot-images/grub/efi-source/boot` of you build environment into your HTTP root directory:
  - `vmlinuz` (Linux kernel)
  - `initrd` (initial ramdisk).
 3. Create boot entry in your ipxe menu
