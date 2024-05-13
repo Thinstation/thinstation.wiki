@@ -32,7 +32,7 @@ A very easy way to boot ThinStation is from CD or DVD.
 Fetch the  [ISO](https://en.wikipedia.org/wiki/ISO_9660) image file `thinstation-efi.iso` from the subdirectory `build/boot-images/grub` of you build environment and write it onto a CD or a DVD using any available CD/DVD writing application. Now put this CD/DVD into the thin client optical drive and boot from it. On the first boot you may have to change your BIOS/UEFI settings accordingly.
 
 
-## Booting with GRUB
+## Booting with GRUB from removable media or internal storage
 If you plan to boot from either removable media or internal storage devices you will probably be using the same bootloader: [GRUB][].
 
 [GRUB]: http://www.gnu.org/software/grub/
