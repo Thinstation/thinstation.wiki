@@ -68,9 +68,9 @@ The easiest and most common method of booting ThinStation from network is by usi
 PXE requires you to have a working [DHCP] service for assigning IP adresses to thin clients. In addition to that you have to configure two so called DHCP options for requesting thin clients:
 
 1. To tell a thin client where to boot from you have to set option number 66 to the hostname or the IP address of the TFTP file server (serving the boot loader).
-2. Each thin client has to know which file to request as a boot loader from the TFTP server. You have to set option number 67 to the exact file name of the PXE boot loader on the server. 
+2. Each thin client has to know which file to request as a boot loader from the TFTP server. You have to set option number 67 to the exact file name of the PXE boot loader on the server.
 This is `/boot/grub/pxeboot.img` for BIOS mode.
-This is `/EFI/boot/bootx64.efi for EFI mode
+This is `/EFI/boot/bootx64.efi` for EFI mode.
 
 [DHCP]: https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol
 [TFTP]: https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol
