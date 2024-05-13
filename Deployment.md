@@ -1,5 +1,7 @@
 ## Introduction
-You have to decide which **medium** and appropriate **boot loader** a thin client will use to load the ThinStation boot image (“deployment”). You have three options:
+You have to decide which **medium** a thin client will use to load the ThinStation boot image (“deployment”). You have three options:
+
+Note - All bootloaders besides grub have been deprecated. While many of the concepts written here are still applicable, the only available bootloader is grub, and it supports all booting modes.
 
 1. [[CD/DVD|Deployment#booting-from-cd]] with [ISOLINUX][]
 2. [[Removable media or internal storage devices|Deployment#booting-with-syslinux]] with [SYSLINUX][]
