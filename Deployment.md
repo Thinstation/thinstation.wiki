@@ -85,7 +85,7 @@ You also need to set up a [TFTP][] file service to deliver
 4. the initial ramdisk ([initrd](https://en.wikipedia.org/wiki/Initrd)) for system boot up (optional but *very common*) and
 5. [[boot time configuration|Configuration#boot-time-configuration]] files for ThinStation thin clients (optional but *common*).
 
-Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This needs special configuration of GRB that is not covered here.
+Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This needs special configuration of GRUB that is not covered here.
 
 All of the above files need to reside in the TFTP server root directory (“TFTP root”) tree that is served to thin clients.
 
