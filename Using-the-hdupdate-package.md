@@ -1,4 +1,4 @@
-If you [[use GRUB to boot ThinStation|Deployment#booting-with-syslinux]] it is possible to make thin clients automatically update themselves via network. 
+If you [[use GRUB to boot ThinStation|Deployment#booting-from-removable-media-or-internal-storage]] it is possible to make thin clients automatically update themselves via network. 
 
 In order to do so you have to identify each release of boot files with a version number. If the number on the server is newer than on a client, it will upgrade itself on bootup.
 
