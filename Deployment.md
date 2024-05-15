@@ -4,7 +4,7 @@ You have to decide which **medium** a thin client will use to load the ThinStati
 Note - All bootloaders besides grub have been deprecated. While many of the concepts written here are still applicable, the only available bootloader is grub, and it supports all booting modes.
 
 1. [[CD/DVD|Deployment#booting-from-cd]] with [GRUB][]
-2. [[Removable media or internal storage devices with]] [GRUB][]
+2. [[Removable media or internal storage devices with|Deployment#Booting with GRUB]] [GRUB][]
 3. [[Network|Deployment#booting-from-network-via-pxe]] with [GRUB][]
 4. [[Network|Deployment#booting-from-network-via-ipxe]] with [IPXE][]
 
@@ -49,7 +49,7 @@ If you plan to boot from either removable media or internal storage devices you 
     will list all block devices attached to the system (e.g. `/dev/sdb`). 
     Then run 
     
-    `mkgptdrv -o /build/boot-images/grub/efi-source -p d:0:boot <drive ex. /dev/sdb>`
+    `mkmbrdrv -o /build/boot-images/grub/efi-source -p d:0:boot <drive ex. /dev/sdb>`
    
 2. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
