@@ -52,6 +52,7 @@ If you plan to boot from either removable media or internal storage devices you 
     `mkmbrdrv -o /build/boot-images/grub/efi-source -p d:0:boot <drive ex. /dev/sdb>`\
     or\
     `flash <device ex. sdb>`
+  - **N0**: Maybe use this [[ CD to USB|CD to USB]]
    
 2. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
 
