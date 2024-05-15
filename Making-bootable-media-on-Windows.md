@@ -44,9 +44,9 @@ You can monitor the progress, but Rufus should be quick with any modern removabl
 
 # Considerations for Fastboot
 
-If you are using fastboot, you will need to make sure you put a mount definition in for a removable drive. Before making your build, make sure you have a line like the following in your thinstation.conf.buildtime. It doesn't need to be zero, but that is the safest.
+If you are using fastboot, you might need to define the name of the removable drive volume. If the volume name is anything other than THINSTATION, BOOT or boot, then before making your build, make sure you have a line like the following in your thinstation.conf.buildtime.
 
-MOUNT_0="LABEL=THINSTATION     /boot           auto    x-mount.mkdir,defaults  0       0"
+HDVOLNAME=BILLYBOBBOOT
 
 Notice that even though Rufus displays the Volume Label it is going to write as `ThinStation` and afterwards displays `ThinStation` as the Volume Label of the new drive, Windows uses all capitals in it's display. This is important, because Linux will also reference the drive by all capitals.
 ![](https://raw.githubusercontent.com/wiki/Thinstation/thinstation/r14.png)
