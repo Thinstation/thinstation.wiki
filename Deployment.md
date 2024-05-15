@@ -4,7 +4,7 @@ You have to decide which **medium** a thin client will use to load the ThinStati
 Note - All bootloaders besides grub have been deprecated. While many of the concepts written here are still applicable, the only available bootloader is grub, and it supports all booting modes.
 
 1. [[CD/DVD|Deployment#booting-from-cd]] with [GRUB][]
-2. [[Removable media or internal storage devices with [GRUB][]
+2. [[Removable media or internal storage devices with]] [GRUB][]
 3. [[Network|Deployment#booting-from-network-via-pxe]] with [GRUB][]
 4. [[Network|Deployment#booting-from-network-via-ipxe]] with [IPXE][]
 
