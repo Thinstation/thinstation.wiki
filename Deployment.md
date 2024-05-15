@@ -49,8 +49,8 @@ If you plan to boot from either removable media or internal storage devices you 
     will list all block devices attached to the system (e.g. `/dev/sdb`). 
     Then run 
     
-    `mkmbrdrv -o /build/boot-images/grub/efi-source -p d:0:boot <drive ex. /dev/sdb>`\\
-    or\\
+    `mkmbrdrv -o /build/boot-images/grub/efi-source -p d:0:boot <drive ex. /dev/sdb>`\
+    or\
     `flash <device ex. sdb>`
    
 2. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
