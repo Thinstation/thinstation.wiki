@@ -21,7 +21,7 @@ Name: | DevStation
 Location: | Default  
 Processors: | 1 (Enable PAE)  
 Cores: | 2  
-Memory: | **minimal value 3 GiB**
+Memory: | **minimal value 3 GiB** 16 recommended
 Video Memory: | **minimal value 64 MB**
 Network Connection: | Bridged  
 SCSI Controller: | Default  
