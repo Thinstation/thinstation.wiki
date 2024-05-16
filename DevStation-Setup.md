@@ -32,7 +32,7 @@ Disk File: | Default
 
 ### Installation steps
 1. Power on virtual machine.
-2. Select “Installer for DevStation” menu option. Syslinux will load a little over 100 MB into memory.
+2. Select “Installer for DevStation” menu option. GRUB will load a little over 100 MB into memory.
 3. Read all notes shown after startup. Select OK.
 4. Select Disk to use for installation. Select OK.
 5. Select native resolution of the display. Select OK.
