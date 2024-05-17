@@ -32,7 +32,7 @@ ThinStation supports several booting modes, each with unique characteristics and
 - Longer boot times.
 
 **How to Use:**
-1. In `build.conf`, ensure `overlayfs` is not included.
+1. In `build.conf`, ensure `overlayfs` is 'not' included.
 2. Set `initrdcmd` to `gzip`, `bzip2`, or `xz`.
 
 ## Fastboot Mode
