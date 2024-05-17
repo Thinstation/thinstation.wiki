@@ -19,7 +19,7 @@ ThinStation supports several booting modes, each with unique characteristics and
 2. Set `initrdcmd` to `squashfs`.
 
 ## Initrd Mode
-**Description:** This mode uses a standard `initrd` approach where the entire filesystem is compressed and then decompressed during booting.
+**Description:** This mode uses a standard `initrd` approach where the entire filesystem is compressed during build and then decompressed during booting.
 
 **Pros:**
 - Simple to create.
