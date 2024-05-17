@@ -53,7 +53,8 @@ ThinStation supports several booting modes, each with unique characteristics and
 
 **How to Use:**
 1. In `build.conf`, set `initrdcmd` to `gzip`, `bzip2`, or `xz` and enable `fastboot true`.
-2. In `thinstation.conf.buildtime`, configure a mount entry for booting from removable media or internal storage that targets a volume label at `/boot`.
+2. Optionally include the overlay package.
+3. In `thinstation.conf.buildtime`, configure a mount entry for booting from removable media or internal storage that targets a volume label at `/boot`.
 
 ### Lotsofmem Sub-mode
 - **Process:** Similar to standard mode, but the `squashfs` archive is decompressed into memory rather than mounted, enhancing performance and accessibility.
@@ -67,5 +68,6 @@ ThinStation supports several booting modes, each with unique characteristics and
 - OS dependency on external `squashfs` archive location.
 
 **How to Use:**
-1. Set `initrdcmd` to `gzip`, `bzip2`, or `xz` and enable `fastboot lotsofmem` in `build.conf`.
-2. Configure a mount entry in `thinstation.conf.buildtime` as in standard mode.
+1. In `build.conf`, ensure `overlayfs` is 'not' included.
+2. Set `initrdcmd` to `gzip`, `bzip2`, or `xz` and enable `fastboot lotsofmem` in `build.conf`.
+3. Configure a mount entry in `thinstation.conf.buildtime` as in standard mode.
