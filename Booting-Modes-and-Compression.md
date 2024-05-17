@@ -12,6 +12,7 @@ ThinStation supports several booting modes, each with unique characteristics and
 **Cons:**
 - Filesystem lookup overhead.
 - Moderate boot times.
+- Moderate memory usage.
 
 **How to Use:**
 1. In `build.conf`, ensure the `overlayfs` package is included.
