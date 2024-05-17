@@ -1,36 +1,68 @@
-ThinStation Supports several booting modes, but there are nuances to each that may not be obvious.
+# ThinStation Boot Modes Overview
 
-LiveCD mode: This is how most LiveCD's are made from other projects. It entails creating an initrd file that made up of the filesystem and put into a squashfs archive. During boot, this archive is loaded into memory and the system starts it's boot process. Early in the boot, a tmpfs mount is made to and the RO filesystem and tmpfs are merged together to create a RW filesystem. The system then does a switchroot to this new union filesystem and continues execution.
+ThinStation supports several booting modes, each with unique characteristics and use cases.
 
-Pros: Easy to make, The OS doesn't need to know about any disks.
-Cons: Some overhead related to filesystem lookups, medium boot times
+## LiveCD Mode
+**Description:** LiveCD mode operates similarly to many other projects. It involves an `initrd` file encapsulated in a `squashfs` archive, loaded into memory at boot. An early boot process involves creating a temporary file system (`tmpfs`) which merges with the read-only (RO) filesystem to create a read-write (RW) filesystem. The system then transitions to this new union filesystem to continue operations.
 
-How to use:
+**Pros:**
+- Simple to create.
+- Disk-independent operation.
 
-In build.conf, make sure that the package overlayfs is included in the build, and that the initrdcmd is set to squashfs\
+**Cons:**
+- Filesystem lookup overhead.
+- Moderate boot times.
 
-Initrd mode: This is just a simple initrd mode, where the entire filesystem is compressed into a standard initrd file, and then decompressed during booting.\
+**How to Use:**
+1. In `build.conf`, ensure the `overlayfs` package is included.
+2. Set `initrdcmd` to `squashfs`.
 
-Pros: Easy to make, The OS doesn't need to know about any disks. Very fast application launching, as everything is in memory\
-Cons: Uses lots of memory during booting to decompress the initrd, long boot times\
+## Initrd Mode
+**Description:** This mode uses a standard `initrd` approach where the entire filesystem is compressed and then decompressed during booting.
 
-How to use:\
-In build.conf, make sure that the package overlayfs is 'not' included and the initrdcmd is set to gzip, bzip2 or xz\
+**Pros:**
+- Simple to create.
+- Disk-independent.
+- Very fast application launching.
 
-Fastboot mode: This is a special mode that only ThinStation offers. It involves breaking the filesystem up into two pieces. A simple initrd that contains only what is necessary to start operation, and a remainder that is loaded during init to fill in everything else that the OS needs to do. It offers two sub-modes, standard and lotsofmem.\
+**Cons:**
+- High memory usage during boot.
+- Longer boot times.
 
-In standard mode, during build critical libs and bins are moved to the fastboot subdir of the filesystem and their original locations are replaced with links until /lib is only a pile of links. This mangled filesystem is then compressed into a basic initrd. Everything else that the OS needs is compressed into a squashfs archive. During boot, the initrd is decompressed into memory and execution begins. Early during init, the squashfs archive created earlier is over-mounted from the boot media at /lib and execution continues. We can think of this a switchlib as opposed to the more common switchroot. While the majority of locations within the FS are RW, /lib is RO.\
+**How to Use:**
+1. In `build.conf`, ensure `overlayfs` is not included.
+2. Set `initrdcmd` to `gzip`, `bzip2`, or `xz`.
 
-Pros: Lowest memory usage, fastest booting\
-Cons: The OS needs to know where to fetch the squashfs archive, some parts of the FS are RO\
+## Fastboot Mode
+**Description:** Exclusive to ThinStation, Fastboot mode splits the filesystem into essential early-boot components and additional components loaded later. It includes two sub-modes: standard and `lotsofmem`.
 
-How to use:\
-In build.conf, make sure the initrdcmd is set to either gzip, bzip2 or xz and that param fastboot true is set. In thinstation.conf.buildtime, you need a mount entry if booting from removable media or internal storage that mounts the volume label at /boot.\
+### Standard Sub-mode
+- **Process:** Critical libraries and binaries are relocated to the `fastboot` subdirectory, with their original locations linked until `/lib` contains only links. This modified filesystem is then compressed into an `initrd`. Additional OS requirements are compressed into a `squashfs` archive.
+- **Boot Process:** The `initrd` decompresses into memory, starting execution. The `squashfs` archive is mounted from boot media at `/lib` early during initialization.
 
-In lotsofmem mode, we also make a simple initrd, but instead of moving files around, we just break the FS up into two pieces. Much like standard mode, we make a simple initrd from critical files and also produce a squashfs archive for the remaining files. During boot, the squashfs archive is decompressed into memory as opposed to being mounted. This give the benefit of a small initrd file, full FS RW, and fast application loading.\
+**Pros:**
+- Low memory usage.
+- Fastest booting.
 
-Pros: second fastest booting, fast application launching\
-Cons: The OS needs to know where to fetch the squashfs archive, high memory usage\
+**Cons:**
+- OS dependency on external `squashfs` archive location.
+- Some filesystem parts remain read-only.
 
-How to use:\
-In build.conf, make sure the initrdcmd is set to either gzip, bzip2 or xz and that param fastboot lotsofmem is set. In thinstation.conf.buildtime, you need a mount entry if booting from removable media or internal storage that mounts the volume label at /boot.\
+**How to Use:**
+1. In `build.conf`, set `initrdcmd` to `gzip`, `bzip2`, or `xz` and enable `fastboot true`.
+2. In `thinstation.conf.buildtime`, configure a mount entry for booting from removable media or internal storage that targets the volume label at `/boot`.
+
+### Lotsofmem Sub-mode
+- **Process:** Similar to standard mode, but the `squashfs` archive is decompressed into memory rather than mounted, enhancing performance and accessibility.
+
+**Pros:**
+- Rapid booting and application launching.
+- Full filesystem read-write capability.
+
+**Cons:**
+- High memory consumption.
+- OS dependency on external `squashfs` archive location.
+
+**How to Use:**
+1. Set `initrdcmd` to `gzip`, `bzip2`, or `xz` and enable `fastboot lotsofmem` in `build.conf`.
+2. Configure a mount entry in `thinstation.conf.buildtime` as in standard mode.
