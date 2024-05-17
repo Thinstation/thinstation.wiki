@@ -13,6 +13,7 @@ ThinStation supports several booting modes, each with unique characteristics and
 - Filesystem lookup overhead.
 - Moderate boot times.
 - Moderate memory usage.
+- Squash lag on application launch.
 
 **How to Use:**
 1. In `build.conf`, ensure the `overlayfs` package is included.
@@ -48,6 +49,7 @@ ThinStation supports several booting modes, each with unique characteristics and
 **Cons:**
 - OS dependency on external `squashfs` archive location.
 - Some filesystem parts remain read-only.
+- Squash lag on application launch.
 
 **How to Use:**
 1. In `build.conf`, set `initrdcmd` to `gzip`, `bzip2`, or `xz` and enable `fastboot true`.
