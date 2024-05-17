@@ -4,6 +4,7 @@
   - [[build.conf|build.conf]]
   - [[thinstation.conf|thinstation.conf]]
   - [[Examples|Examples]]
+- [[Booting Modes and Compression|Booting-Modes-and-Compression]]
 - [[VMWare View & Citrix ICA]]
 - [[Certificates]]
 - [[Secureboot]]
