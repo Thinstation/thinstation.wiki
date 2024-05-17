@@ -43,7 +43,7 @@ ThinStation supports several booting modes, each with unique characteristics and
 - **Boot Process:** The `initrd` decompresses into memory, starting execution. The `squashfs` archive is mounted from boot media at `/lib` early during initialization.
 
 **Pros:**
-- Low memory usage.
+- Lowest memory usage.
 - Fastest booting.
 
 **Cons:**
