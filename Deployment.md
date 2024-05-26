@@ -93,7 +93,7 @@ Numbers 3 and 4 from above can be delivered by HTTP or FTP servers too. This nee
 All of the above files need to reside in the TFTP server root directory (“TFTP root”) tree that is served to thin clients.
 
 ### How to
-1. Copy all file from the following files from the subdirectory `build/boot-images/grub/efi-source` of you build environment into your TFTP root directory.
+1. Copy all files from the following subdirectory `build/boot-images/grub/efi-source` of you build environment into your TFTP root directory.
 2. Boot your thin client via PXE.
 
 By default all devices booting via PXE will now load your most recent ThinStation boot image. 
