@@ -54,7 +54,7 @@ If you plan to boot from either removable media or internal storage devices you 
     `flash <device ex. sdb>`
   - **No**: Maybe use this [[ CD to USB|Making-bootable-media-on-Windows]]
    
-2. Put your drive (back) in the thin client and boot from it. On the first boot you have to change your BIOS/UEFI settings accordingly.
+2. Put your drive (back) in the thin client and boot from it.
 
 When doing a remote install, consider the local-install package or the installer package for an interactive deployment.
 
