@@ -10,3 +10,5 @@ When you partition the drive, you will need at least 2 partitions. One FAT32 cal
 /ts/bin/flash will do this for you if the drive is installed in the build system.
 
 That's it.
+
+You can make additional partitions and mount points using the above as a reference. It's fstab syntax.
