@@ -11,7 +11,7 @@ functionality or security.
 
 ### ThinStation features
 
--   Linux kernel 5.3 (this is a moving target so this info may already
+-   Linux kernel 6.1 (this is a moving target so this info may already
     be outdated)
 -   XOrg 7.7 (moving target too).
 -   Boot media: etherboot, pxe, CD, hard disk, compact flash
