@@ -146,7 +146,7 @@ for Openbox or IceWM menu entries can be defined in the file `lib/menu/mypackage
     package="mypackage"; needs="x11"; title="Example application (fullscreen)"; command="pkg fullscreen mypackage"
 
 That will go through the various thinstation functions and run commands that you have defined in /etc/cmd/mypackage.* files.  
-For simple menu entries, you can just call the command directly without "pkg window" or "pkg fullscreen" but they must be valid executables in the path.
+For simple menu entries, you can just call the command directly without `pkg window` or `pkg fullscreen` but they must be valid executables in the path.
 
 
 
