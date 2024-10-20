@@ -39,7 +39,7 @@ If you need to add new configuration variables for your package, please add a fi
 This file will be part of the `thinstation.conf.sample` file. Replace 99 with a lower number if you want your variables to appear earlier in `thinstation.conf.sample`.
 
 ## Initialization
-To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` postfix, in our example `mypackage.init`. You can use all variables defined in `thinstation.conf.*` files in this script.
+To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` suffix, in our example `mypackage.init`. You can use all variables defined in `thinstation.conf.*` files in this script.
 
 Example:
 
@@ -133,8 +133,13 @@ If your application runs in text mode, then you should create an empty file in `
 go into `lib`.
 
 ## Menu entries
-for Openbox or IceWM can be defined in the file `lib/menu/mypackage` like this:
+for Openbox or IceWM menu entries can be defined in the file `lib/menu/mypackage` like this:
 
-    package="mypackage"; needs="x11"; title="Example application"; command="application"
-    package="mypackage"; needs="x11"; title="Example application (fullscreen)"; command="application --FULLSCREEN"
+    package="mypackage"; needs="x11"; title="Example application"; command="pkg window mypackage"
+    package="mypackage"; needs="x11"; title="Example application (fullscreen)"; command="pkg fullscreen mypackage"
+
+That will go through the various thinstation functions and run commands that you have defined in /etc/cmd/mypackage.* files  
+For simple menu entries, you can just call the command directly without "pkg window" or "pkg fullscreen" but they must be valid executables in the path.
+
+
 
