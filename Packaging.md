@@ -88,7 +88,7 @@ Example: mypackage.service
 
 ```
 [Unit]
-Description=ThinStation your_start_up_script
+Description=ThinStation mypackage
 After=profile-setup.service pkg.service
 Before=display-manager.service
 ConditionPathIsReadWrite=/etc
@@ -98,7 +98,7 @@ Type=oneshot
 RemainAfterExit=yes
 EnvironmentFile=/etc/thinstation.env
 ExecStart=/etc/init.d/your_start_up_script init
-SyslogIdentifier=thinstation
+SyslogIdentifier=mypackage
 
 [Install]
 WantedBy=multi-user.target
