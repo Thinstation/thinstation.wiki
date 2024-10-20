@@ -16,7 +16,7 @@ Technically speaking, a package is a subdirectory of `/build/packages` containin
 - `.dna` file containing meta data relationships to Ports System **Required**
 - `build/conf` for ThinStation build configuration examples,
 - `build/finalize` to perform package specific shell commands that will be applied towards the end of build,
-- `/build/pip3.freeze` to download and install python packages,
+- `build/pip3.freeze` to download and install python packages,
 - `bin` for all standard executables and symlinks,
 - `sbin` for secure executables and symlinks,
 - `etc` for your application’s global configuration,
