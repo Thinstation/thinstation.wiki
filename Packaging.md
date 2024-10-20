@@ -17,6 +17,7 @@ Technically speaking, a package is a subdirectory of `/build/packages` containin
 - `bin` for all standard executables and symlinks,
 - `sbin` for secure executables and symlinks,
 - `build/conf` for ThinStation build configuration examples,
+- `build/finalize` to perform package specific shell commands that will be applied towards the end of build,
 - `etc` for your application’s global configuration,
 - `etc/cmd` for session or menu startup scripts,
 - `etc/init.d` for initialization scripts,
@@ -38,8 +39,12 @@ If you need to add new configuration variables for your package, please add a fi
 
 This file will be part of the `thinstation.conf.sample` file. Replace 99 with a lower number if you want your variables to appear earlier in `thinstation.conf.sample`.
 
+## Finalize
+If you need specific shell commands to run during the build process as opposed to during boot, you can add a finalize file with a header like
+`##mypackage 78` and then add shell commands to make specific changes to the filesystem during build. The number at the end is a metric that tries to order the finalize scripts.
+
 ## Initialization
-To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` suffix, in our example `mypackage.init`. You can use all variables defined in `thinstation.conf.*` files in this script.
+To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` suffix, for our example we use `mypackage.init`. You can use any variables defined in `thinstation.conf.*` files in this script.
 
 Example:
 
