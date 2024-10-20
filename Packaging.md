@@ -55,7 +55,7 @@ Example:
 ```shell
 #! /bin/sh
 
-. /etc/thinstation.global
+. `dirname $0`/common
 
 case "$1" in
   init)
