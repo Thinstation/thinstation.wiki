@@ -118,7 +118,6 @@ If you use a symlink for initialization (see previous section) then it is necess
 
         CMD_FULLSCREEN="application --FULLSCREEN"
 
-- `mypackage.menu` (Optional) Define how to start your application from replimenu.
 - `mypackage.window` (Optional) Define how to start your application in an ordinary window.
 
         CMD_WINDOW="application"
