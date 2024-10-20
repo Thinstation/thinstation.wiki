@@ -14,10 +14,11 @@ Technically speaking, a package is a subdirectory of `/build/packages` containin
 
 - `dependencies` file containing a list of other required packages **Required**
 - `.dna` file containing meta data relationships to Ports System **Required**
-- `bin` for all standard executables and symlinks,
-- `sbin` for secure executables and symlinks,
 - `build/conf` for ThinStation build configuration examples,
 - `build/finalize` to perform package specific shell commands that will be applied towards the end of build,
+- `/build/pip3.freeze` to download and install python packages,
+- `bin` for all standard executables and symlinks,
+- `sbin` for secure executables and symlinks,
 - `etc` for your application’s global configuration,
 - `etc/cmd` for session or menu startup scripts,
 - `etc/init.d` for initialization scripts,
@@ -34,17 +35,20 @@ In the root of your package directory `/build/packages/<mypackage>`, should be a
 ## Compiling
 If you need to compile your application please refer to [`README.md`](https://github.com/Thinstation/thinstation/blob/master/README.md) and [[Ports and Packages|Ports and Packages]].
 
-## Configuration
+## Configuration - Optional
 If you need to add new configuration variables for your package, please add a file `build/conf/99mypackage`. Define the variables in it and comment them verbosely.
 
 This file will be part of the `thinstation.conf.sample` file. Replace 99 with a lower number if you want your variables to appear earlier in `thinstation.conf.sample`.
 
-## Finalize
+## Finalize - Optional
 If you need specific shell commands to run during the build process as opposed to during boot, you can add a finalize file with a header like
 `##mypackage 78` and then add shell commands to make specific changes to the filesystem during build. The number at the end is a metric that tries to order the finalize scripts.
 
-## Initialization
-To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` suffix, for our example we use `mypackage.init`. You can use any variables defined in `thinstation.conf.*` files in this script.
+## Python - Optional
+We don't include any package managers in the final build image, that includes pip. However, during build we can call pip within build and feed it a freeze file and it will install those packages into the image. The format is the same as the what the output of `pip freeze` would produce. You can remove the version numbers if you want pip to always grab the latest version, or leave then in to make sure a specific version is installed.
+
+## Initialization - Optional
+This can generate configuration files for a service or application based on variables in the conf files. To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` suffix, for our example we use `mypackage.init`. You can use any variables defined in `thinstation.conf.*` files in this script.
 
 Example:
 
@@ -111,7 +115,7 @@ If you don’t need to do any *special* initialization for your application, and
     ln -s /etc/thinstation.packages mypackage   # or alternatively
     ln -s /etc/thinstation.console mypackage
 
-## Startup
+## Startup 
 If you use a symlink for initialization (see previous section) then it is necessary to define the exact command for starting your application. This is done in form of shell variable definitions. There can be several files in `etc/cmd`:
 
 - `mypackage.global` This is the *default* file if no others are supplied and is **always required**.
