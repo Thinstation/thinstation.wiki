@@ -59,7 +59,7 @@ Example:
 
 case "$1" in
   init)
-    # run during boot (if symlinked from /etc/rc5.d)
+    # run during boot (if started by systemd)
     if ! pkg_initialized $PACKAGE; then
       # Your startup instructions go here
       pkg_set_init_flag $PACKAGE
