@@ -148,5 +148,8 @@ for Openbox or IceWM menu entries can be defined in the file `lib/menu/mypackage
 That will go through the various thinstation functions and run commands that you have defined in /etc/cmd/mypackage.* files.  
 For simple menu entries, you can just call the command directly without `pkg window` or `pkg fullscreen` but they must be valid executables in the path.
 
+## Icons
+If you have an icon that you want displayed in menus, it should be an svg file, and placed at mypackage/lib/icons/hicolor/scalable/apps/mypackage.svg.
+You can then run `icon-gen mypackage`, and any pixmaps should get placed as well.
 
 
