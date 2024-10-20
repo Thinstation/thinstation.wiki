@@ -140,7 +140,7 @@ If your application runs in text mode, then you should create an empty file in `
 go into `lib`.
 
 ## Menu entries
-for Openbox or IceWM menu entries can be defined in the file `lib/menu/mypackage` like this:
+for Openbox, IceWM and XFWM menu entries can be defined in the file `lib/menu/mypackage` like this:
 
     package="mypackage"; needs="x11"; title="Example application"; command="pkg window mypackage"
     package="mypackage"; needs="x11"; title="Example application (fullscreen)"; command="pkg fullscreen mypackage"
