@@ -41,8 +41,7 @@ If you need to add new configuration variables for your package, please add a fi
 This file will be part of the `thinstation.conf.sample` file. Replace 99 with a lower number if you want your variables to appear earlier in `thinstation.conf.sample`.
 
 ## Finalize - Optional
-If you need specific shell commands to run during the build process as opposed to during boot, you can add a finalize file with a header like
-`##mypackage 78` and then add shell commands to make specific changes to the filesystem during build. The number at the end is a metric that tries to order the finalize scripts.
+If you need specific shell commands to run during the build process as opposed to during boot, you can add a finalize file `build/finalize` with a header like `##mypackage 78` and then add shell commands to make specific changes to the filesystem during build. The number at the end is a metric that tries to order the finalize scripts.
 
 ## Python - Optional
 We don't include any package managers in the final build image, that includes pip. However, during build we can call pip within build and feed it a freeze file `build/pip3.freeze` and it will install those packages into the image. The format is the same as the output of `pip freeze` would produce. You can remove the version numbers if you want pip to always grab the latest version, or leave them in to make sure a specific version is installed.
