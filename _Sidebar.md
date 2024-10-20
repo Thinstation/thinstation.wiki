@@ -9,6 +9,7 @@
 - [[Certificates]]
 - [[Secureboot]]
 - [[Deployment]]
+- [[Packaging]]
 - [[Machine profiles|Machine-profiles]]
 - [[CD to USB disk|Making bootable media on Windows]]
 - [[Persistence]]
