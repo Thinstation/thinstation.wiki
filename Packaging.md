@@ -84,7 +84,7 @@ exit 0
 
 Your script needs to be started with a systemd unit file placed in `etc/systemd/system`
 
-Example: your_start_up_script.service
+Example: mypackage.service
 
 ```
 [Unit]
@@ -106,7 +106,7 @@ WantedBy=multi-user.target
 
 Finally, create a symlink to the service file in `etc/systemd/system/multi-user.target.wants/` like
 
-    ln -sf ../your_start_up_script.service etc/systemd/system/multi-user.target.wants/your_start_up_script.service
+    ln -sf ../mypackage.service etc/systemd/system/multi-user.target.wants/mypackage.service
 
 
 If you don’t need to do any *special* initialization for your application, and you plan to launch your application as a session or a menu entry, just create a symlink to `/etc/thinstation.packages` (for GUI applications) or `/etc/thinstation.console` (for textmode applications) like this:
