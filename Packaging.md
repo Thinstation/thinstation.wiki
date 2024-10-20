@@ -45,7 +45,7 @@ If you need specific shell commands to run during the build process as opposed t
 `##mypackage 78` and then add shell commands to make specific changes to the filesystem during build. The number at the end is a metric that tries to order the finalize scripts.
 
 ## Python - Optional
-We don't include any package managers in the final build image, that includes pip. However, during build we can call pip within build and feed it a freeze file and it will install those packages into the image. The format is the same as the what the output of `pip freeze` would produce. You can remove the version numbers if you want pip to always grab the latest version, or leave then in to make sure a specific version is installed.
+We don't include any package managers in the final build image, that includes pip. However, during build we can call pip within build and feed it a freeze file `build/pip3.freeze` and it will install those packages into the image. The format is the same as the output of `pip freeze` would produce. You can remove the version numbers if you want pip to always grab the latest version, or leave them in to make sure a specific version is installed.
 
 ## Initialization - Optional
 This can generate configuration files for a service or application based on variables in the conf files. To initialize your package (e.g. a service) at boot time you have to put a shell script in `etc/init.d` that is named exactly as your package plus a `.init` suffix, for our example we use `mypackage.init`. You can use any variables defined in `thinstation.conf.*` files in this script.
