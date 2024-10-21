@@ -97,7 +97,7 @@ ConditionPathIsReadWrite=/etc
 Type=oneshot
 RemainAfterExit=yes
 EnvironmentFile=/etc/thinstation.env
-ExecStart=/etc/init.d/your_start_up_script init
+ExecStart=/etc/init.d/mypackage.init init
 SyslogIdentifier=mypackage
 
 [Install]
