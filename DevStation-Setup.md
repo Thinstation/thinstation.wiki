@@ -19,9 +19,9 @@ Guest OS: | Linux
 Version: | Other Linux 2.6.x kernel 64-bit  
 Name: | DevStation  
 Location: | Default  
-Processors: | 1 (Enable PAE)  
+Processors: | 1   
 Cores: | **minimal value 2** 8vCPU recommended  
-Memory: | **minimal value 3 GiB** 16 GiB recommended
+Memory: | **minimal value 4 GiB** 16 GiB recommended
 Video Memory: | **minimal value 64 MB**
 Network Connection: | Bridged  
 SCSI Controller: | Default  
