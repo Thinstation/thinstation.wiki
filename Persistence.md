@@ -33,7 +33,7 @@ To configure the required mount points, update your `thinstation.conf.buildtime`
 ```bash
 MOUNT_0="LABEL=boot     /boot           auto    x-mount.mkdir,defaults  0	0"
 MOUNT_1="LABEL=home     /home           auto    x-mount.mkdir,defaults  0	0"
-MOUNT_2="LABEL=prstnt   /var/prstnt     ext4    defaults               0	2"
+MOUNT_2="LABEL=prstnt   /var/prstnt     auto    x-mount.mkdir,defaults  0	0"
 ```
 
 - **Explanation**:
@@ -53,14 +53,12 @@ MOUNT_2="LABEL=prstnt   /var/prstnt     ext4    defaults               0	2"
 ### Step 2: Configuring the Persistent-Files Service
 
 1. **File-Based Persistence**:
-   - The `persistent-files` service requires explicit definitions of files or directories to persist.
-   - Create configuration files under `/etc/persistent-files.d/`, naming them descriptively (e.g., `mypackage.conf`).
+   - The `persistent-files` service requires explicit definitions of files to persist.
+   - Create configuration files under `/build/packages/mypackage/etc/persistent-files.d/`, naming them descriptively (e.g., `mypackage.conf`).
 
-   Example: `/etc/persistent-files.d/mypackage.conf`
+   Example: `/build/packages/mypackage/etc/persistent-files.d/mypackage.conf`
    ```plaintext
    /etc/myapp/config.ini
-   /home/user/.appdata/settings.json
-   /var/log/myapp/session.log
    ```
 
 2. **Granular File Control**:
