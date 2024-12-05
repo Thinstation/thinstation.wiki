@@ -1,6 +1,4 @@
 
-### New in 7.0
-
 #### Persistent Files and Mount Points
 
 Version 7.0 introduces a new **persistent-files** service, enhancing how configurations and data persist across boots. This addition requires a dedicated mount point for `/var/prstnt`, alongside traditional mount points such as `/boot` and `/home`. Below, we outline the differences between earlier versions and 7.0, and provide clear instructions for setting up persistent storage.
@@ -37,12 +35,12 @@ MOUNT_2="LABEL=prstnt   /var/prstnt     auto    x-mount.mkdir,defaults  0	0"
 ```
 
 - **Explanation**:
-  - `LABEL=boot`: For the boot partition (FAT32).
-  - `LABEL=home`: For the home partition (EXT4).
+  - `LABEL=boot`: For the boot partition (FAT32). Needed if booting from flash or hd
+  - `LABEL=home`: For the home partition (EXT4). Needed if you want user settings to persist
   - `LABEL=prstnt`: A new EXT4 partition dedicated to the persistent-files service.
 
 #### Partitioning the Drive
-- At minimum, create three partitions:
+- Example, create three partitions:
   1. **FAT32** labeled `boot`.
   2. **EXT4** labeled `home`.
   3. **EXT4** labeled `prstnt`.
