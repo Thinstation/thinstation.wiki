@@ -1,7 +1,7 @@
 ## Introduction
 Running Linux 4.x and X.org 7.x in 64 MB diskless is not trivial. ThinStation is a minimalist Linux distribution, so it takes more interaction from you than a typical fat “include-everything-and-the-kitchen-sink” type of distribution (like e.g. RedHat). 
 
-In order to keep the boot image small, you have to define which hardware will be supported by it. ThinStation uses so called **machine profiles** to represent hardware configurations. There are a couple of [predefined machine profiles](https://github.com/Thinstation/thinstation/tree/master/ts/build/machine), but you probably have to create your own.
+In order to keep the boot image small, you have to define which hardware will be supported by it. ThinStation uses **machine profiles** to represent hardware configurations. There are a couple of [predefined machine profiles](https://github.com/Thinstation/thinstation/tree/master/ts/build/machine), but you probably have to create your own.
 
 
 ## What is a machine profile and how do I use it?
