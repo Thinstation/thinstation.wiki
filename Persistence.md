@@ -10,7 +10,7 @@ Version 7.0 introduces a new **persistent-files** service, enhancing how configu
 #### Prior to Version 7.0:
 - **Mount Points**:
   - The typical setup included mount points for `/boot` and `/home`.
-  - These mount points functioned as expected, but there was no service to specifically manage persistence for individual files or directories.
+  - These mount points functioned as expected, but there was no service to specifically manage persistence for individual files.
 - **Persistence**:
   - Files persisted implicitly based on the contents of the `/home` directory or other user-defined partitions.
 
